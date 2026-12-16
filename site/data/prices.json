@@ -1,21 +1,7 @@
 {
- "guncel": "2026-12-16T03:54:16.887Z",
+ "guncel": "2026-12-16T04:05:55.358Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
-   {
-    "s": "Klasfoto",
-    "p": 27249,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
-    "s": "Fotocenter",
-    "p": 27999,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
    {
     "s": "Tripodfoto",
     "p": 39999,
@@ -33,6 +19,22 @@
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/viltrox-af-27mm-f-1-2-xf-pro-lens-fujifilm-x"
+   },
+   {
+    "s": "Klasfoto",
+    "p": 27249,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
+   },
+   {
+    "s": "Fotocenter",
+    "p": 27999,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
    }
   ],
   "viltrox-56mm-f1-2-pro": [
@@ -139,13 +141,6 @@
     "url": "https://www.novafotograf.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-43173"
    },
    {
-    "s": "Vizörfoto",
-    "p": 9999,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Tripodfoto",
     "p": 10399,
     "y": true,
@@ -153,6 +148,13 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-24511"
+   },
+   {
+    "s": "Vizörfoto",
+    "p": 9999,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false
    }
   ],
   "viltrox-56mm-f1-4": [
@@ -234,13 +236,6 @@
     "url": "https://fotografium.com/viltrox-af-85mm-f/18-xf-ii-lens-fujifilm-x-uyumlu"
    },
    {
-    "s": "Vizörfoto",
-    "p": 19999,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Nova Fotoğraf",
     "p": 25299,
     "y": true,
@@ -248,6 +243,13 @@
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-85mm-f-1-8-xf-ii-lens-fujifilm-x"
+   },
+   {
+    "s": "Vizörfoto",
+    "p": 19999,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false
    }
   ],
   "viltrox-90mm-f2-2-evo": [
@@ -284,13 +286,6 @@
   ],
   "sirui-aurora-35mm-f1-4": [
    {
-    "s": "Teknosa",
-    "p": 34925,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "ErDijital",
     "p": 35434,
     "y": false,
@@ -298,16 +293,16 @@
     "oto": true,
     "stok": true,
     "url": "https://www.erdijital.com/urun/sirui-aurora-35mm-f1-4-auto-focus-lens-fuji-x-mount-siyah"
-   }
-  ],
-  "sirui-aurora-85mm-f1-4": [
+   },
    {
-    "s": "Foto Zeynep",
-    "p": 23960,
+    "s": "Teknosa",
+    "p": 34925,
     "y": false,
     "on": "2026-12-16",
     "oto": false
-   },
+   }
+  ],
+  "sirui-aurora-85mm-f1-4": [
    {
     "s": "Klasfoto",
     "p": 25099,
@@ -321,6 +316,14 @@
     "y": false,
     "on": "2026-12-16",
     "oto": false
+   },
+   {
+    "s": "Foto Zeynep",
+    "p": 23960,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
    }
   ],
   "sirui-sniper-16mm-f1-2": [
@@ -336,20 +339,6 @@
   ],
   "sirui-sniper-23mm-f1-2": [
    {
-    "s": "Nova Fotoğraf",
-    "p": 14455,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
-    "s": "Klasfoto",
-    "p": 17035,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Ak Elektronik",
     "p": 18920,
     "y": false,
@@ -357,6 +346,22 @@
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/sirui-sniper-23mm-f-1-2-autofocus-lens-fujifilm-x"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 14455,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
+   },
+   {
+    "s": "Klasfoto",
+    "p": 17035,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
    }
   ],
   "sirui-sniper-75mm-f1-2": [
@@ -365,24 +370,11 @@
     "p": 16389,
     "y": false,
     "on": "2026-12-16",
-    "oto": false
+    "oto": false,
+    "stok": false
    }
   ],
   "sirui-sniper-23-33-56mm-f1-2-set": [
-   {
-    "s": "Klasfoto",
-    "p": 43110,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
-    "s": "Nova Fotoğraf",
-    "p": 44882,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
    {
     "s": "Tripodfoto",
     "p": 51956,
@@ -391,6 +383,22 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/sirui-sniper-23mm-33mm-56mm-f-1-2-aps-c-af-lens-seti-fujifilm-x-siyah-23750"
+   },
+   {
+    "s": "Klasfoto",
+    "p": 43110,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 44882,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
    }
   ],
   "sigma-10-18mm-f2-8": [
@@ -431,13 +439,6 @@
   ],
   "sigma-15mm-f1-4": [
    {
-    "s": "Nova Fotoğraf",
-    "p": 24624,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Klasfoto",
     "p": 25560,
     "y": false,
@@ -445,6 +446,13 @@
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 24624,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false
    },
    {
     "s": "Tripodfoto",
@@ -456,13 +464,6 @@
   ],
   "sigma-16mm-f1-4": [
    {
-    "s": "Tripodfoto",
-    "p": 22548,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Klasfoto",
     "p": 25560,
     "y": false,
@@ -470,16 +471,16 @@
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
-   }
-  ],
-  "sigma-30mm-f1-4": [
+   },
    {
     "s": "Tripodfoto",
-    "p": 17304,
+    "p": 22548,
     "y": true,
     "on": "2026-12-16",
     "oto": false
-   },
+   }
+  ],
+  "sigma-30mm-f1-4": [
    {
     "s": "Klasfoto",
     "p": 19681,
@@ -488,6 +489,13 @@
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
+   },
+   {
+    "s": "Tripodfoto",
+    "p": 17304,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false
    }
   ],
   "sigma-56mm-f1-4": [
@@ -514,13 +522,6 @@
   ],
   "sigma-17-40mm-f1-8": [
    {
-    "s": "Nova Fotoğraf",
-    "p": 39489,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Klasfoto",
     "p": 39949,
     "y": false,
@@ -528,6 +529,13 @@
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 39489,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false
    },
    {
     "s": "Tripodfoto",
@@ -602,13 +610,6 @@
   ],
   "tamron-17-70mm-f2-8": [
    {
-    "s": "Vizörfoto",
-    "p": 39799,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
     "s": "Fotografium",
     "p": 41999,
     "y": false,
@@ -616,6 +617,13 @@
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/tamron-17-70mm-f/28-di-iii-a-vc-rxd-lens-fujifilm-uyumlu"
+   },
+   {
+    "s": "Vizörfoto",
+    "p": 39799,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": false
    },
    {
     "s": "Nova Fotoğraf",
@@ -629,6 +637,15 @@
   ],
   "tamron-18-300mm-f3-5-6-3": [
    {
+    "s": "Fotografium",
+    "p": 35299,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fotografium.com/tamron-18-300mm-f"
+   },
+   {
     "s": "Tripodfoto",
     "p": 34499,
     "y": true,
@@ -641,28 +658,21 @@
     "y": false,
     "on": "2026-12-16",
     "oto": false
-   },
-   {
-    "s": "Fotografium",
-    "p": 35299,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": true,
-    "stok": true,
-    "url": "https://fotografium.com/tamron-18-300mm-f"
    }
   ],
   "samyang-af-12mm-f2": [
    {
-    "s": "Foto Çarşı (Teknosa)",
-    "p": 15499,
+    "s": "Fotografium",
+    "p": 30702,
     "y": false,
     "on": "2026-12-16",
-    "oto": false
+    "oto": true,
+    "stok": true,
+    "url": "https://fotografium.com/samyang-af-12mm-f20-fujifilm-x-mount-aps-c"
    },
    {
-    "s": "Foto Zeynep",
-    "p": 15881,
+    "s": "Foto Çarşı (Teknosa)",
+    "p": 15499,
     "y": false,
     "on": "2026-12-16",
     "oto": false
@@ -675,30 +685,15 @@
     "oto": false
    },
    {
-    "s": "Fotografium",
-    "p": 30702,
+    "s": "Foto Zeynep",
+    "p": 15881,
     "y": false,
     "on": "2026-12-16",
-    "oto": true,
-    "stok": true,
-    "url": "https://fotografium.com/samyang-af-12mm-f20-fujifilm-x-mount-aps-c"
+    "oto": false,
+    "stok": false
    }
   ],
   "samyang-af-75mm-f1-8": [
-   {
-    "s": "Klasfoto",
-    "p": 13289,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
-    "s": "Foto Zeynep",
-    "p": 21020,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
    {
     "s": "Nova Fotoğraf",
     "p": 29702,
@@ -707,6 +702,22 @@
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/samyang-af-75mm-f-1-8-x-lens-fujifilm-x"
+   },
+   {
+    "s": "Klasfoto",
+    "p": 13289,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
+   },
+   {
+    "s": "Foto Zeynep",
+    "p": 21020,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": false,
+    "stok": false
    }
   ],
   "fujifilm-xc-35mm-f2": [
