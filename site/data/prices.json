@@ -19,22 +19,6 @@
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/viltrox-af-27mm-f-1-2-xf-pro-lens-fujifilm-x"
-   },
-   {
-    "s": "Klasfoto",
-    "p": 27249,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
-   },
-   {
-    "s": "Fotocenter",
-    "p": 27999,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
   "viltrox-56mm-f1-2-pro": [
@@ -316,14 +300,6 @@
     "y": false,
     "on": "2026-12-16",
     "oto": false
-   },
-   {
-    "s": "Foto Zeynep",
-    "p": 23960,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
   "sirui-sniper-16mm-f1-2": [
@@ -346,34 +322,9 @@
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/sirui-sniper-23mm-f-1-2-autofocus-lens-fujifilm-x"
-   },
-   {
-    "s": "Nova Fotoğraf",
-    "p": 14455,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
-   },
-   {
-    "s": "Klasfoto",
-    "p": 17035,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
-  "sirui-sniper-75mm-f1-2": [
-   {
-    "s": "Foto Zeynep",
-    "p": 16389,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
-   }
-  ],
+  "sirui-sniper-75mm-f1-2": [],
   "sirui-sniper-23-33-56mm-f1-2-set": [
    {
     "s": "Tripodfoto",
@@ -383,22 +334,6 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/sirui-sniper-23mm-33mm-56mm-f-1-2-aps-c-af-lens-seti-fujifilm-x-siyah-23750"
-   },
-   {
-    "s": "Klasfoto",
-    "p": 43110,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
-   },
-   {
-    "s": "Nova Fotoğraf",
-    "p": 44882,
-    "y": true,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
   "sigma-10-18mm-f2-8": [
@@ -683,14 +618,6 @@
     "y": false,
     "on": "2026-12-16",
     "oto": false
-   },
-   {
-    "s": "Foto Zeynep",
-    "p": 15881,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
   "samyang-af-75mm-f1-8": [
@@ -702,22 +629,6 @@
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/samyang-af-75mm-f-1-8-x-lens-fujifilm-x"
-   },
-   {
-    "s": "Klasfoto",
-    "p": 13289,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
-   },
-   {
-    "s": "Foto Zeynep",
-    "p": 21020,
-    "y": false,
-    "on": "2026-12-16",
-    "oto": false,
-    "stok": false
    }
   ],
   "fujifilm-xc-35mm-f2": [
