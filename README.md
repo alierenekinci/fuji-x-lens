@@ -7,7 +7,8 @@ Türkiye'de satılan Fujifilm X uyumlu lensleri karşılaştıran, fiyatları g�
 ## Neler var?
 
 - Lensleri odak uzaklığı ve diyaframa göre gösteren etkileşimli harita
-- Marka, tür ve bütçeye göre filtre, arama ve alışveriş listesi
+- Tüm X-mount lensler: otofokuslu ve manuel, fiyatı bulunamayanlar dahil
+- Kullanım amacı, marka ve seri, tür ve alt tür, diyafram, odak uzaklığı, fiyat, ağırlık ve özelliğe göre filtre; gruplama, karşılaştırma ve alışveriş listesi
 - Her lens için teknik özellikler, kadraj çizimi ve açık lisanslı örnek fotoğraflar
 - Satıcı fiyatları, fiyat geçmişi ve anlık fırsatlar
 
@@ -55,7 +56,7 @@ node scripts/update.mjs
 
 ## Yeni satıcı eklemek
 
-`config/kaynaklar.json` dosyasına lens kimliği, satıcı adı ve ürün adresini ekle. Toplayıcı fiyatı sayfanın yapılandırılmış verisinden okur. Birden çok ürünün bulunduğu sayfalarda `ara` alanına ürün adını bulan bir düzenli ifade yazılır. robots.txt'nin izin vermediği sayfalar okunmaz.
+`config/kaynaklar.json` dosyasına lens kimliği, satıcı adı ve ürün adresini ekle. Toplayıcı fiyatı sayfanın yapılandırılmış verisinden okur. Birden çok ürünün bulunduğu sayfalarda `ara` alanına ürün adını bulan bir düzenli ifade yazılır; eski ve yeni fiyat yan yanaysa `sira` alanı kaçıncı fiyatın okunacağını belirtir. robots.txt'nin izin vermediği sayfalar okunmaz.
 
 ## Sorumluluk
 

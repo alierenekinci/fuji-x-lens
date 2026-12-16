@@ -45,11 +45,12 @@ export function product(h) {
   const p = tag && num(tag.match(/content=["']([^"']+)/i)?.[1] || '');
   return p ? { p, stok: !/stokta yok|tükendi|gelince haber ver/i.test(text(h).slice(0, 6000)) } : null;
 }
-// Liste sayfası: ürün adından hemen sonra gelen ilk TL fiyatı.
-export function listing(h, re) {
+// Liste sayfası: ürün adından hemen sonra gelen TL fiyatı. sira: eski ve yeni fiyat yan yana yazılıyorsa kaçıncısı (varsayılan 1).
+export function listing(h, re, sira = 1) {
   const t = text(h), m = new RegExp(re, 'i').exec(t); if (!m) return null;
-  const p = t.slice(m.index + m[0].length, m.index + m[0].length + 260).match(/(\d{1,3}(?:\.\d{3})+(?:,\d{2})?)\s*(?:TL|₺)/);
-  return p ? { p: num(p[1]), stok: true } : null;
+  const p = t.slice(m.index + m[0].length, m.index + m[0].length + 260).matchAll(/(\d{1,3}(?:\.\d{3})+(?:,\d{2})?)\s*(?:TL|₺)/g);
+  const q = [...p][sira - 1];
+  return q ? { p: num(q[1]), stok: true } : null;
 }
 
 const robots = {}, pages = {}, last = {};
@@ -88,7 +89,7 @@ for (const s of sources) {
     if (!name[s.lens]) throw new Error('lens kimliği bilinmiyor');
     if (!(await allowed(s.url))) throw new Error('robots.txt izin vermiyor');
     pages[s.url] ??= get(s.url);
-    const h = await pages[s.url], r = s.ara ? listing(h, s.ara) : product(h);
+    const h = await pages[s.url], r = s.ara ? listing(h, s.ara, s.sira) : product(h);
     if (!r) throw new Error('fiyat bulunamadı');
     const list = prices.fiyat[s.lens] ??= [], old = list.find(x => x.s === s.satici);
     const key = `${s.lens}|${s.satici}`, H = hist[key] ??= [];
