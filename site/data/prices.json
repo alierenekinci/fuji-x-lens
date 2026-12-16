@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-16T04:13:59.662Z",
+ "guncel": "2026-12-16T04:42:14.950Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -662,6 +662,15 @@
   ],
   "fujifilm-xc-35mm-f2": [
    {
+    "s": "Fujifilm Shop",
+    "p": 11999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
+   {
     "s": "Akakçe, satıcı belirsiz",
     "p": 11999,
     "y": false,
@@ -813,6 +822,15 @@
   ],
   "fujifilm-xf-35mm-f2": [
    {
+    "s": "Fujifilm Shop",
+    "p": 22499,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
+   {
     "s": "Fujifilm (Amazon)",
     "p": 24299,
     "y": true,
@@ -821,6 +839,15 @@
    }
   ],
   "fujifilm-xf-50mm-f1": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 89999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
    {
     "s": "Akakçe, satıcı belirsiz",
     "p": 89999,
@@ -831,6 +858,15 @@
   ],
   "fujifilm-xf-50mm-f2": [
    {
+    "s": "Fujifilm Shop",
+    "p": 24999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
+   {
     "s": "Akakçe, satıcı belirsiz",
     "p": 24999,
     "y": false,
@@ -839,6 +875,15 @@
    }
   ],
   "fujifilm-xf-56mm-f1-2": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 59999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
    {
     "s": "Hepsiburada",
     "p": 61559,
@@ -856,6 +901,15 @@
   ],
   "fujifilm-xf-80mm-f2-8-makro": [
    {
+    "s": "Fujifilm Shop",
+    "p": 69999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
+   {
     "s": "Epey, satıcı belirsiz",
     "p": 75599,
     "y": false,
@@ -864,6 +918,15 @@
    }
   ],
   "fujifilm-xf-90mm-f2": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 56999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
    {
     "s": "Akakçe, satıcı belirsiz",
     "p": 56999,
@@ -953,6 +1016,15 @@
    }
   ],
   "fujifilm-xf-500mm-f5-6": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 179999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   },
    {
     "s": "Akakçe, satıcı belirsiz",
     "p": 179999,
@@ -1072,6 +1144,247 @@
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
+   }
+  ],
+  "ttartisan-af-35mm-f1-8-ii": [
+   {
+    "s": "Nova Fotoğraf",
+    "p": 9234,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/ttartisan-af-35mm-f1-8-ii-lens-fuji-x-siyah"
+   },
+   {
+    "s": "Ak Elektronik",
+    "p": 10199,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.akelektronik.com/urun/ttartisan-af-35mm-f1-8-ii-lens-fujifilm-x-mount"
+   }
+  ],
+  "ttartisan-af-27mm-f2-8": [
+   {
+    "s": "Ak Elektronik",
+    "p": 10404,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.akelektronik.com/urun/ttartisan-af-27mm-f2-8-lens-fujifilm-x-mount"
+   }
+  ],
+  "ttartisan-af-56mm-f1-8": [
+   {
+    "s": "Ak Elektronik",
+    "p": 10199,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.akelektronik.com/urun/ttartisan-af-56mm-f1-8-lens-fujifilm-x-mount"
+   }
+  ],
+  "ttartisan-af-23mm-f1-8": [
+   {
+    "s": "Ak Elektronik",
+    "p": 10710,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.akelektronik.com/urun/ttartisan-af-23mm-f1-8-lens-fujifilm-x-mount"
+   }
+  ],
+  "tokina-atx-m-33mm-f1-4": [
+   {
+    "s": "Nartaş",
+    "p": 23226,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
+   },
+   {
+    "s": "Fotokolik",
+    "p": 28172,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.fotokolik.com/tokina-atx-m-33mm-f1.4-x-lens-fujifilm"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 32595,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/tokina-atx-m-33mm-f-1-4-x-lens-fujifilm"
+   }
+  ],
+  "tokina-atx-m-23mm-f1-4": [
+   {
+    "s": "Nartaş",
+    "p": 26136,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 36727,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/tokina-atx-m-23mm-f-1-4-x-lens-fujifilm"
+   }
+  ],
+  "tokina-atx-m-56mm-f1-4": [
+   {
+    "s": "Nartaş",
+    "p": 22512,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
+   }
+  ],
+  "7artisans-4mm-f2-8-balikgozu-mf": [
+   {
+    "s": "Tripodfoto",
+    "p": 7999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/7artisans-4mm-f2-8-fujifilm-x-25118"
+   }
+  ],
+  "7artisans-35mm-f1-4-mf": [
+   {
+    "s": "Tripodfoto",
+    "p": 4749,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/7artisans-35mm-f1-4-fujifilm-x-25114"
+   }
+  ],
+  "7artisans-35mm-f1-2-ii-mf": [
+   {
+    "s": "Tripodfoto",
+    "p": 6750,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/7artisans-35mm-f1-2-mk-ii-fujifilm-x-25101"
+   }
+  ],
+  "7artisans-50mm-f1-8-mf": [
+   {
+    "s": "Tripodfoto",
+    "p": 5700,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/7artisans-50mm-f1-8-aps-c-manuel-lens-fujifilm-x-10338"
+   }
+  ],
+  "7artisans-10mm-f3-5-mf": [
+   {
+    "s": "Klasfoto",
+    "p": 5999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/7artisans-10mm-f3-5-fuji-fx-mount-mf-aps-c-lens"
+   },
+   {
+    "s": "Tripodfoto",
+    "p": 6000,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/7artisans-mf-10mm-f-3-5-lens-fujifilm-x-29607"
+   }
+  ],
+  "7artisans-af-25mm-f1-8": [
+   {
+    "s": "Tripodfoto",
+    "p": 8000,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-29593"
+   }
+  ],
+  "7artisans-50mm-f1-4-tilt-shift-mf": [
+   {
+    "s": "Foto Zeynep",
+    "p": 14999,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.fotozeynep.com.tr/7artisans-50mm-f-1-4-tilt-shift-lens-fuji-x.html"
+   },
+   {
+    "s": "Tripodfoto",
+    "p": 15000,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/7artisans-tilt-shift-50mm-f1-4-fujifilm-x-25086"
+   }
+  ],
+  "7artisans-af-10mm-f2-8": [
+   {
+    "s": "Klasfoto",
+    "p": 10999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/7artisans-af-10mm-aps-c-f2-8-fuji-fx-mount-lens-siyah"
+   }
+  ],
+  "7artisans-af-35mm-f1-4": [
+   {
+    "s": "Klasfoto",
+    "p": 8999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.klasfoto.com.tr/urun/7artisans-35mm-f-1-4-af-lens-fujifilm-x"
+   }
+  ],
+  "fujifilm-xf-60mm-f2-4-makro": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 39999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
    }
   ]
  }

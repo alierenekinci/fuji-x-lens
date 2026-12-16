@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-16T04:13:59.662Z",
+ "calisma": "2026-12-16T04:42:14.950Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -380,9 +380,190 @@
    "stok": true
   },
   {
-   "lens": "sirui-aurora-85mm-f1-4",
+   "lens": "ttartisan-af-35mm-f1-8-ii",
+   "satici": "Nova Fotoğraf",
+   "p": 9234,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-af-27mm-f2-8",
+   "satici": "Ak Elektronik",
+   "p": 10404,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-af-35mm-f1-8-ii",
+   "satici": "Ak Elektronik",
+   "p": 10199,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-af-56mm-f1-8",
+   "satici": "Ak Elektronik",
+   "p": 10199,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-af-23mm-f1-8",
+   "satici": "Ak Elektronik",
+   "p": 10710,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-33mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 32595,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-23mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 36727,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-33mm-f1-4",
+   "satici": "Fotokolik",
+   "p": 28172,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-23mm-f1-4",
+   "satici": "Nartaş",
+   "p": 26136,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-33mm-f1-4",
+   "satici": "Nartaş",
+   "p": 23226,
+   "stok": true
+  },
+  {
+   "lens": "tokina-atx-m-56mm-f1-4",
+   "satici": "Nartaş",
+   "p": 22512,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-4mm-f2-8-balikgozu-mf",
    "satici": "Tripodfoto",
-   "hata": "HTTP 404"
+   "p": 7999,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-35mm-f1-4-mf",
+   "satici": "Tripodfoto",
+   "p": 4749,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-35mm-f1-2-ii-mf",
+   "satici": "Tripodfoto",
+   "p": 6750,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-50mm-f1-8-mf",
+   "satici": "Tripodfoto",
+   "p": 5700,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-10mm-f3-5-mf",
+   "satici": "Tripodfoto",
+   "p": 6000,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-af-25mm-f1-8",
+   "satici": "Tripodfoto",
+   "p": 8000,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-50mm-f1-4-tilt-shift-mf",
+   "satici": "Tripodfoto",
+   "p": 15000,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-10mm-f3-5-mf",
+   "satici": "Klasfoto",
+   "p": 5999,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-af-10mm-f2-8",
+   "satici": "Klasfoto",
+   "p": 10999,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-af-35mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 8999,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-50mm-f1-4-tilt-shift-mf",
+   "satici": "Foto Zeynep",
+   "p": 14999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-56mm-f1-2",
+   "satici": "Fujifilm Shop",
+   "p": 59999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-50mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 24999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-80mm-f2-8-makro",
+   "satici": "Fujifilm Shop",
+   "p": 69999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-90mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 56999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-35mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 22499,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-500mm-f5-6",
+   "satici": "Fujifilm Shop",
+   "p": 179999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-50mm-f1",
+   "satici": "Fujifilm Shop",
+   "p": 89999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-60mm-f2-4-makro",
+   "satici": "Fujifilm Shop",
+   "p": 39999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xc-35mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 11999,
+   "stok": true
   }
  ]
 }
