@@ -32,7 +32,7 @@ h1{font-size:clamp(36px,6.4vw,52px);max-width:19ch}
 <header class="band top"><div class="in">
 <nav aria-label="Bölümler"><b>Fuji X lens rehberi</b><a href="#oneri">Öneriler</a><a href="#lensler">Lensler</a><a href="#bilgi">Fiyatlar hakkında</a></nav>
 <h1>Fuji X lensleri, açıya ve ışığa göre tek haritada</h1>
-<p>Yukarı çıktıkça lens daha çok ışık alır, sağa gittikçe uzağı yaklaştırır. Noktalar sabit odaklı, çizgiler zoom. İçi boş noktaların Türkiye fiyatı bulunamadı. Harita aşağıdaki filtrelere uyar.</p>
+<p>Yukarı çıktıkça lens daha çok ışık alır, sağa gittikçe uzağı yaklaştırır. Noktalar sabit odaklı, çizgiler zoom. İçi boş noktalar stokta yok veya Türkiye fiyatı bulunamadı. Harita aşağıdaki filtrelere uyar.</p>
 <svg id="map" role="img" aria-label="Lenslerin odak uzaklığı ve en açık diyaframına göre haritası"></svg>
 <div id="read" aria-live="polite"><span>Bir noktaya dokun, lensi ve fiyatını gör.</span></div>
 </div></header>
@@ -125,12 +125,12 @@ const kind=(n,a,z)=>a!==z?'Zoom':/Makro/.test(n)?'Makro':/Balıkgözü/.test(n)?
 const subk=(k,n,a,z)=>k==='Zoom'?(z<=24?'Geniş açı zoom':z/a>=10?'Süper zoom':a>=50?'Tele zoom':'Standart zoom'):k==='Geniş açı'?(a<=12?'Ultra geniş (12 mm ve altı)':'Geniş (13-19 mm)'):k==='Standart'?(a<=25?'Sokak (20-25 mm)':'Normal (26-40 mm)'):k==='Portre'?(a<=60?'Kısa portre (41-60 mm)':'Uzun portre (61-100 mm)'):k==='Tele'?(a<=200?'Orta tele (101-200 mm)':'Uzun tele (200 mm üstü)'):'';
 const ser=(b,n)=>{const m=n.match(/^(XF|XC|Aurora|Sniper|Nokton|Ultron|APO-Ultron|Color-Skopar|Touit|Velvet|Iberit|Ibelux|Speedmaster|Creator|Trioplan|Primoplan|Biotar|Simera)\b/)||(b==='Viltrox'&&n.match(/\b(Pro|Air|EVO)\b/));return m?m[1]:b==='Viltrox'?'Klasik':b==='Sigma'?(/17-40/.test(n)?'Art':'Contemporary'):''};
 const band=a=>a<13?'Ultra geniş, 12 mm ve altı':a<20?'Geniş, 13-19 mm':a<=28?'Sokak ve gezi, 20-28 mm':a<=40?'Normal, 29-40 mm':a<=60?'Kısa portre, 41-60 mm':a<=100?'Uzun portre, 61-100 mm':'Tele, 100 mm üstü',bands=[5,15,25,35,50,80,200].map(band);
-const cost=p=>!p?'Fiyatı bulunamayanlar':p<=10000?'10.000 TL altı':p<=20000?'10.000-20.000 TL':p<=35000?'20.000-35.000 TL':p<=60000?'35.000-60.000 TL':'60.000 TL üstü',costs=[1,11000,21000,36000,61000,0].map(cost);
+const cost=p=>!p?'Stokta olmayan veya fiyatı bulunamayan':p<=10000?'10.000 TL altı':p<=20000?'10.000-20.000 TL':p<=35000?'20.000-35.000 TL':p<=60000?'35.000-60.000 TL':'60.000 TL üstü',costs=[1,11000,21000,36000,61000,0].map(cost);
 const L=cat.map((c,i)=>{const m=c.n.match(/([\d.]+)(?:-(\d+))?mm F([\d.]+)(?:-([\d.]+))?/),all=(pr.fiyat[c.id]||[]).filter(s=>s.stok!==false),sel=all.slice(0,3),a=+m[1],z=+(m[2]||m[1]),set=c.n.includes('+'),k=set?'Set':kind(c.n,a,z);
- return{i,id:c.id,b:c.b,n:c.n,full:c.b+' '+c.n,k,sk:subk(k,c.n,a,z),sr:ser(c.b,c.n),sel,t:c.t,s:c.s,cat:c.cat,af:c.af,old:c.st==='eski',soon:c.st==='yakinda',p:sel[0]?.p??null,y:all.some(s=>s.y),g:c.s?.g||null,a,z,o:+m[3],e:+(m[4]||m[3]),set}});
+ return{i,id:c.id,b:c.b,n:c.n,full:c.b+' '+c.n,k,sk:subk(k,c.n,a,z),sr:ser(c.b,c.n),sel,t:c.t,s:c.s,cat:c.cat,af:c.af,old:c.st==='eski',soon:c.st==='yakinda',p:sel[0]?.p??null,out:sel[0]?null:(pr.fiyat[c.id]||[]).find(s=>s.stok===false)||null,y:all.some(s=>s.y),g:c.s?.g||null,a,z,o:+m[3],e:+(m[4]||m[3]),set}});
 const USE={Portre:l=>!l.set&&l.z>=50&&l.a<=100&&l.o<=2,'Sokak ve günlük':l=>l.a>=15&&l.z<=40&&l.o<=2.8&&(l.g||999)<=300,'Manzara ve mimari':l=>l.a<=14&&l.k!=='Balıkgözü','Gezi, tek lens':l=>l.k==='Zoom'&&l.a<=18&&l.z>=45,'Spor ve doğa':l=>l.z>=140,'Gece ve loş ortam':l=>l.o<=1.4,Makro:l=>/Makro/.test(l.n),'Video':l=>l.af&&(l.s?.ois||/Pro|Aurora|LM PZ|18-120/.test(l.n))},
 AP={'F1.4 veya aydınlık':1.4,'F2':2,'F2.8':2.8,'F4':4},WT={'200 g altı':200,'300 g altı':300,'500 g altı':500},
-FE={'Fiyatı olan':l=>l.p,'Yetkili satıcıda':l=>l.y,'Görüntü sabitlemeli':l=>l.s?.ois,'Hava korumalı':l=>l.s?.wr==='V','Eski modelleri gizle':l=>!l.old,'Yakında çıkacak':l=>l.soon};
+FE={'Stokta olan':l=>l.p,'Yetkili satıcıda':l=>l.y,'Görüntü sabitlemeli':l=>l.s?.ois,'Hava korumalı':l=>l.s?.wr==='V','Eski modelleri gizle':l=>!l.old,'Yakında çıkacak':l=>l.soon};
 const D=()=>({use:'',b:[],sr:[],k:[],sk:[],fo:'',ap:'',wt:'',fe:[],q:'',p0:'',p1:'',f0:'',f1:''});
 let S=D(),pick=new Set(),shown=30,shut=new Set(),V=[];
 try{pick=new Set(JSON.parse(localStorage.getItem('fujix-liste')||'[]').filter(n=>L.some(l=>l.full===n)));const o=JSON.parse(localStorage.getItem('fujix-filtre')||'null');if(o&&Array.isArray(o.fe))S={...D(),...o,q:''}}catch{}
@@ -156,10 +156,10 @@ function controls(){
  $('on').innerHTML=on.map(([k,v,t])=>`<button type="button" data-k="${k}" data-v="${esc(v)}" aria-label="${esc(t)} filtresini kaldır">${esc(t)} &times;</button>`).join('')+(on.length?'<button type="button" class="clr" data-k="all">Tümünü kaldır</button>':'');
  $('ft').textContent='Filtreler'+(on.length?` (${on.length})`:'')}
 const P=l=>l.p??($('sort').value==='d'?-1:1e9),cmpr={p:(x,y)=>P(x)-P(y)||x.a-y.a,d:(x,y)=>P(y)-P(x),f:(x,y)=>x.a-y.a||x.z-y.z,l:(x,y)=>x.o-y.o||P(x)-P(y),g:(x,y)=>(x.g||1e5)-(y.g||1e5)};
-const row=l=>`<li id="l${l.i}"><div><h3>${esc(l.full)}</h3><div class="st">${[l.sk||l.k,l.af?'Otofokus':'Manuel netleme',l.g?l.g.toLocaleString('tr-TR')+' g':'',l.t].filter(Boolean).map(esc).join(' · ')}</div></div><dl class="sel">${l.sel.map(s=>`<div><dt>${url(s.url)?`<a href="${url(s.url)}" rel="noopener">${esc(s.s)}</a>`:esc(s.s)}${s.y?'':'*'}${s.oto?'':' <small>(elle, '+esc(s.on.slice(8)+'.'+s.on.slice(5,7))+')</small>'}</dt><dd>${tl(s.p)}</dd></div>`).join('')||`<div class="np"><dt>${l.soon?'Henüz satışta değil':"Türkiye'de fiyatı bulunamadı"}</dt></div>`}</dl><button type="button" class="add" data-i="${l.i}" aria-pressed="${pick.has(l.full)}" aria-label="${esc(l.full)}: listeme ekle">${pick.has(l.full)?'Listemde':'Ekle'}</button><details data-i="${l.i}"><summary>Özellikler ve örnek fotoğraflar</summary><div class="dt"></div></details></li>`;
+const row=l=>`<li id="l${l.i}"><div><h3>${esc(l.full)}</h3><div class="st">${[l.sk||l.k,l.af?'Otofokus':'Manuel netleme',l.g?l.g.toLocaleString('tr-TR')+' g':'',l.t].filter(Boolean).map(esc).join(' · ')}</div></div><dl class="sel">${l.sel.map(s=>`<div><dt>${url(s.url)?`<a href="${url(s.url)}" rel="noopener">${esc(s.s)}</a>`:esc(s.s)}${s.y?'':'*'}${s.oto?'':' <small>(elle, '+esc(s.on.slice(8)+'.'+s.on.slice(5,7))+')</small>'}</dt><dd>${tl(s.p)}</dd></div>`).join('')||`<div class="np"><dt>${l.soon?'Henüz satışta değil':l.out?(url(l.out.url)?`<a href="${url(l.out.url)}" rel="noopener">${esc(l.out.s)}</a>`:esc(l.out.s))+' (stokta yok)':"Türkiye'de fiyatı bulunamadı"}</dt>${l.out?`<dd style="font:inherit;color:var(--soft)">son ${tl(l.out.p)}</dd>`:''}</div>`}</dl><button type="button" class="add" data-i="${l.i}" aria-pressed="${pick.has(l.full)}" aria-label="${esc(l.full)}: listeme ekle">${pick.has(l.full)?'Listemde':'Ekle'}</button><details data-i="${l.i}"><summary>Özellikler ve örnek fotoğraflar</summary><div class="dt"></div></details></li>`;
 function list(){const G=$('grp').value,key={m:l=>band(Math.sqrt(l.a*l.z)),b:l=>l.b,k:l=>l.k,c:l=>cost(l.p)}[G];
  V=L.filter(l=>pass(l)).sort(cmpr[$('sort').value]);const pn=V.filter(l=>l.p).length;
- $('count').textContent=V.length?`${V.length===L.length?'Tüm liste: ':''}${V.length} lens, ${pn} tanesinin fiyatı var`:'Bu filtrelere uyan lens yok.';
+ $('count').textContent=V.length?`${V.length===L.length?'Tüm liste: ':''}${V.length} lens, ${pn} tanesi stokta`:'Bu filtrelere uyan lens yok.';
  let html='',left=shown;
  if(!key)html=`<ul class="ls">${V.slice(0,left).map(row).join('')}</ul>`;
  else{const M=new Map();for(const l of V){const g=key(l);M.has(g)||M.set(g,[]);M.get(g).push(l)}
@@ -198,7 +198,7 @@ function specs(l){const s=l.s,rows=[['Netleme',l.af?'Otofokus':'Manuel']];
  if(s){if(s.g)rows.push(['Ağırlık',s.g.toLocaleString('tr-TR')+' g'],['Küçük gövdede denge',bal(s.g)]);if(s.d)rows.push(['Çap x boy',s.d.replace('x',' x ')+' mm']);if(s.mf)rows.push(['En yakın netleme',s.mf+' cm']);if(s.flt)rows.push(['Filtre çapı',s.flt+' mm']);
   rows.push(['Sabitleme',s.ois?'Lenste var':'Lenste yok']);if(s.wr!=='-')rows.push(['Hava koruması',{V:'Var',B:'Yalnızca bayonette',Y:'Yok'}[s.wr]])}
  rows.push(['Ne için',use(l)]);return rows}
-$('cmp').addEventListener('click',()=>{const c=L.filter(l=>pick.has(l.full)).slice(0,6),R=c.map(l=>new Map([['En uygun fiyat',l.p?tl(l.p)+', '+l.sel[0].s:'Bulunamadı'],...specs(l)])),K=[...new Set(R.flatMap(m=>[...m.keys()]))];
+$('cmp').addEventListener('click',()=>{const c=L.filter(l=>pick.has(l.full)).slice(0,6),R=c.map(l=>new Map([['En uygun fiyat',l.p?tl(l.p)+', '+l.sel[0].s:l.out?'Stokta yok, son '+tl(l.out.p):'Bulunamadı'],...specs(l)])),K=[...new Set(R.flatMap(m=>[...m.keys()]))];
  $('dt').innerHTML=`<table><thead><tr><th></th>${c.map(l=>`<th>${esc(l.full)}</th>`).join('')}</tr></thead><tbody>${K.map(k=>`<tr><th>${k}</th>${R.map(m=>`<td>${esc(m.get(k)??'Bilinmiyor')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;$('dlg').showModal()});
 function detail(l){const rows=specs(l);
  const n=l.cat?l:near(l),lk='https://commons.wikimedia.org/wiki/Category:'+encodeURIComponent(n.cat.replace(/ /g,'_')),fl='https://www.flickr.com/search/?text='+encodeURIComponent(l.full.replace(/ (Air|EVO|Pro|II|WR|Makro|set)\b/g,''));
@@ -228,7 +228,7 @@ const seg=(p,X,Y)=>{const dx=p.Z-p.X,dy=p.E-p.Y,q=dx*dx+dy*dy,t=q?Math.max(0,Mat
 map.addEventListener('click',e=>{const b=map.getBoundingClientRect(),X=e.clientX-b.left,Y=e.clientY-b.top;
  const near=pts.map(p=>({k:p.k,d:seg(p,X,Y)})).filter(p=>p.d<26).sort((a,c)=>a.d-c.d);if(!near.length)return;
  const at=near.filter(n=>n.d-near[0].d<1).map(n=>n.k);cur=at[(at.indexOf(cur)+1)%at.length];draw();
- $('read').innerHTML=`<span><b>${cur.full}</b><br>${cur.p?tl(cur.p)+', '+esc(cur.sel[0].s)+(cur.sel[0].y?'':'*'):"Türkiye'de fiyatı bulunamadı"}${at.length>1?'. Burada '+at.length+' lens var, tekrar dokun.':''}</span><button type="button" id="go">Listede göster</button>`});
+ $('read').innerHTML=`<span><b>${cur.full}</b><br>${cur.p?tl(cur.p)+', '+esc(cur.sel[0].s)+(cur.sel[0].y?'':'*'):cur.out?'Stokta yok, son '+tl(cur.out.p)+', '+esc(cur.out.s):"Türkiye'de fiyatı bulunamadı"}${at.length>1?'. Burada '+at.length+' lens var, tekrar dokun.':''}</span><button type="button" id="go">Listede göster</button>`});
 $('read').addEventListener('click',e=>{if(e.target.id!=='go')return;shown=999;shut.clear();list();const el=$('l'+cur.i);if(!el)return;el.classList.add('flash');el.scrollIntoView({block:'center'});setTimeout(()=>el.classList.remove('flash'),2500)});
 const ro=new ResizeObserver(draw);ro.observe(map);
 

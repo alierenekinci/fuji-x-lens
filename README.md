@@ -25,6 +25,7 @@ GitHub zamanlanmış çalışmaları geciktirebilir.
 | Dosya | İçerik |
 |---|---|
 | `config/kaynaklar.json` | Okunan satıcı sayfaları |
+| `config/tarama.json` | Fiyatı bulunamayan lensler için satıcı taramasının kaydı |
 | `config/ayarlar.json` | Fırsat eşikleri ve isteğe bağlı hedef fiyatlar |
 | `site/data/lenses.json` | Lensler ve teknik özellikler |
 | `site/data/prices.json` | Güncel fiyatlar |
