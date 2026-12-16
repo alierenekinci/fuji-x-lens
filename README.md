@@ -2,7 +2,7 @@
 
 Türkiye'de satılan Fujifilm X uyumlu lensleri karşılaştıran, fiyatları günde üç kez kendiliğinden güncellenen açık kaynak bir rehber.
 
-**Site:** https://alierenekinci.github.io/fuji-x-lens/
+**Site:** https://fujixlens.alierenekinci.com
 
 ## Neler var?
 
