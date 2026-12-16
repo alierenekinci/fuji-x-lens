@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-16T04:05:55.358Z",
+ "calisma": "2026-12-16T04:13:59.662Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -62,16 +62,6 @@
    "stok": false
   },
   {
-   "lens": "sirui-sniper-23mm-f1-2",
-   "satici": "Nova Fotoğraf",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "sirui-sniper-23-33-56mm-f1-2-set",
-   "satici": "Nova Fotoğraf",
-   "hata": "HTTP 404"
-  },
-  {
    "lens": "samyang-af-75mm-f1-8",
    "satici": "Nova Fotoğraf",
    "p": 29702,
@@ -106,26 +96,6 @@
    "satici": "Tripodfoto",
    "p": 20144,
    "stok": true
-  },
-  {
-   "lens": "viltrox-27mm-f1-2-pro",
-   "satici": "Klasfoto",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "sirui-sniper-23-33-56mm-f1-2-set",
-   "satici": "Klasfoto",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "sirui-sniper-23mm-f1-2",
-   "satici": "Klasfoto",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "samyang-af-75mm-f1-8",
-   "satici": "Klasfoto",
-   "hata": "HTTP 404"
   },
   {
    "lens": "sigma-10-18mm-f2-8",
@@ -218,31 +188,6 @@
    "stok": true
   },
   {
-   "lens": "sirui-sniper-75mm-f1-2",
-   "satici": "Foto Zeynep",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "sirui-aurora-85mm-f1-4",
-   "satici": "Foto Zeynep",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "viltrox-56mm-f1-7-air",
-   "satici": "Foto Zeynep",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "samyang-af-75mm-f1-8",
-   "satici": "Foto Zeynep",
-   "hata": "HTTP 404"
-  },
-  {
-   "lens": "samyang-af-12mm-f2",
-   "satici": "Foto Zeynep",
-   "hata": "HTTP 404"
-  },
-  {
    "lens": "sirui-sniper-23mm-f1-2",
    "satici": "Ak Elektronik",
    "p": 18920,
@@ -253,11 +198,6 @@
    "satici": "ErDijital",
    "p": 35434,
    "stok": true
-  },
-  {
-   "lens": "viltrox-27mm-f1-2-pro",
-   "satici": "Fotocenter",
-   "hata": "HTTP 404"
   },
   {
    "lens": "fujifilm-xc-50-230mm-f4-5-6-7",
@@ -414,6 +354,35 @@
    "satici": "Fujifilm Shop",
    "p": 34999,
    "stok": true
+  },
+  {
+   "lens": "viltrox-56mm-f1-2-pro",
+   "satici": "Tripodfoto",
+   "p": 31999,
+   "stok": false
+  },
+  {
+   "lens": "viltrox-56mm-f1-2-pro",
+   "satici": "Fotografium",
+   "p": 31999,
+   "stok": true
+  },
+  {
+   "lens": "sirui-aurora-85mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 25099,
+   "stok": true
+  },
+  {
+   "lens": "sirui-aurora-85mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 33806,
+   "stok": true
+  },
+  {
+   "lens": "sirui-aurora-85mm-f1-4",
+   "satici": "Tripodfoto",
+   "hata": "HTTP 404"
   }
  ]
 }

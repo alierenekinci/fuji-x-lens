@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-16T04:05:55.358Z",
+ "guncel": "2026-12-16T04:13:59.662Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -23,6 +23,15 @@
   ],
   "viltrox-56mm-f1-2-pro": [
    {
+    "s": "Fotografium",
+    "p": 31999,
+    "y": false,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://fotografium.com/viltrox-af-56mm-f/12-pro-xf-lens-fujifilm-x"
+   },
+   {
     "s": "Vizörfoto",
     "p": 31499,
     "y": false,
@@ -35,6 +44,15 @@
     "y": true,
     "on": "2026-12-16",
     "oto": false
+   },
+   {
+    "s": "Tripodfoto",
+    "p": 31999,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/viltrox-af-56mm-f-1-2-pro-xf-lens-fujifilm-x-27381"
    }
   ],
   "viltrox-75mm-f1-2-pro": [
@@ -292,7 +310,18 @@
     "p": 25099,
     "y": true,
     "on": "2026-12-16",
-    "oto": false
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/sirui-aurora-85mm-f1-4-af-lens-x-mount-black"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 33806,
+    "y": true,
+    "on": "2026-12-16",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/sirui-aurora-85mm-f1-4-af-lens-x-mount-black"
    },
    {
     "s": "Muratazaklı",
