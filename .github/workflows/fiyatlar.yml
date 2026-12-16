@@ -1,0 +1,74 @@
+name: Fiyatları güncelle ve yayınla
+
+on:
+  schedule:
+    # UTC. Türkiye saatiyle 09:10, 14:10 ve 20:10
+    - cron: "10 6,11,17 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: fiyatlar
+  cancel-in-progress: false
+
+jobs:
+  fiyatlar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bu çalışmada fiyat okunacak mı?
+        id: karar
+        # Elle veya zamanlanmış çalışmada her zaman; push'ta yalnızca kaynaklar ya da toplayıcı değiştiyse.
+        run: |
+          if [ "${{ github.event_name }}" != "push" ] || ! git rev-parse -q --verify HEAD~1 >/dev/null || git diff --name-only HEAD~1 HEAD | grep -qE '^(config|scripts)/'; then
+            echo "oku=evet" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fiyatları oku
+        if: steps.karar.outputs.oku == 'evet'
+        id: oku
+        continue-on-error: true
+        run: node scripts/update.mjs
+      - name: Veriyi kaydet
+        if: steps.karar.outputs.oku == 'evet'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Fiyatlar: $(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M')"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Hiç fiyat okunamadıysa hata ver
+        if: steps.oku.outcome == 'failure'
+        run: exit 1
+
+  yayin:
+    needs: fiyatlar
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: yayin

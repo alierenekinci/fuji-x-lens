@@ -1,0 +1,1032 @@
+[
+{
+"id": "viltrox-27mm-f1-2-pro",
+"b": "Viltrox",
+"n": "27mm F1.2 Pro",
+"t": "Pro serisi, 560 g",
+"s": {
+"g": 560,
+"d": "82x92",
+"mf": 28,
+"flt": 67,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "viltrox-56mm-f1-2-pro",
+"b": "Viltrox",
+"n": "56mm F1.2 Pro",
+"t": "Pro serisi, portre",
+"s": {
+"g": 575,
+"d": "78x92",
+"mf": 50,
+"flt": 67,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "viltrox-75mm-f1-2-pro",
+"b": "Viltrox",
+"n": "75mm F1.2 Pro",
+"t": "Pro serisi, uzun portre",
+"s": {
+"g": 670,
+"d": "87x101",
+"mf": 88,
+"flt": 77,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "viltrox-9mm-f2-8-air",
+"b": "Viltrox",
+"n": "9mm F2.8 Air",
+"t": "",
+"s": {
+"g": 175,
+"d": "65x57",
+"mf": 13,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Viltrox AF 9/2.8 XF"
+},
+{
+"id": "viltrox-13mm-f1-4",
+"b": "Viltrox",
+"n": "13mm F1.4",
+"t": "",
+"s": {
+"g": 420,
+"d": "74x90",
+"mf": 22,
+"flt": 67,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Viltrox AF 13/1.4 X"
+},
+{
+"id": "viltrox-15mm-f1-7-air",
+"b": "Viltrox",
+"n": "15mm F1.7 Air",
+"t": "",
+"s": {
+"g": 180,
+"d": null,
+"mf": null,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-23mm-f1-4",
+"b": "Viltrox",
+"n": "23mm F1.4",
+"t": "Fiyat gümüş renk için",
+"s": {
+"g": 260,
+"d": "65x72",
+"mf": 30,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-25mm-f1-7-air",
+"b": "Viltrox",
+"n": "25mm F1.7 Air",
+"t": "",
+"s": {
+"g": 170,
+"d": "64x55",
+"mf": null,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-33mm-f1-4",
+"b": "Viltrox",
+"n": "33mm F1.4",
+"t": "",
+"s": {
+"g": 270,
+"d": "65x72",
+"mf": 40,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-35mm-f1-7-air",
+"b": "Viltrox",
+"n": "35mm F1.7 Air",
+"t": "Hafif ve aydınlık",
+"s": {
+"g": 170,
+"d": "64x55",
+"mf": 33,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-56mm-f1-4",
+"b": "Viltrox",
+"n": "56mm F1.4",
+"t": "",
+"s": {
+"g": 290,
+"d": "65x72",
+"mf": 60,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Viltrox AF 56mm f/1.4"
+},
+{
+"id": "viltrox-56mm-f1-7-air",
+"b": "Viltrox",
+"n": "56mm F1.7 Air",
+"t": "",
+"s": {
+"g": 171,
+"d": "65x55",
+"mf": 55,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "viltrox-75mm-f1-8-evo",
+"b": "Viltrox",
+"n": "75mm F1.8 EVO",
+"t": "",
+"s": {
+"g": 335,
+"d": "69x76",
+"mf": 74,
+"flt": 58,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "viltrox-85mm-f1-8-ii",
+"b": "Viltrox",
+"n": "85mm F1.8 II",
+"t": "",
+"s": {
+"g": 484,
+"d": "80x92",
+"mf": 80,
+"flt": 72,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Viltrox AF 85/1.8 Z"
+},
+{
+"id": "viltrox-90mm-f2-2-evo",
+"b": "Viltrox",
+"n": "90mm F2.2 EVO",
+"t": "",
+"s": {
+"g": 320,
+"d": "69x76",
+"mf": 74,
+"flt": 58,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "viltrox-28mm-f4-5",
+"b": "Viltrox",
+"n": "28mm F4.5",
+"t": "Çok ince, sabit diyafram",
+"s": {
+"g": 60,
+"d": "60x15",
+"mf": 34,
+"flt": null,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "sirui-aurora-35mm-f1-4",
+"b": "Sirui",
+"n": "Aurora 35mm F1.4",
+"t": "",
+"s": {
+"g": 490,
+"d": "76x103",
+"mf": 35,
+"flt": 62,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "sirui-aurora-85mm-f1-4",
+"b": "Sirui",
+"n": "Aurora 85mm F1.4",
+"t": "",
+"s": {
+"g": 540,
+"d": "80x102",
+"mf": 85,
+"flt": 67,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "sirui-sniper-16mm-f1-2",
+"b": "Sirui",
+"n": "Sniper 16mm F1.2",
+"t": "",
+"s": {
+"g": 386,
+"d": "72x85",
+"mf": 30,
+"flt": 67,
+"ois": false,
+"wr": "-"
+}
+},
+{
+"id": "sirui-sniper-23mm-f1-2",
+"b": "Sirui",
+"n": "Sniper 23mm F1.2",
+"t": "",
+"s": {
+"g": 380,
+"d": null,
+"mf": 30,
+"flt": 58,
+"ois": false,
+"wr": "-"
+}
+},
+{
+"id": "sirui-sniper-75mm-f1-2",
+"b": "Sirui",
+"n": "Sniper 75mm F1.2",
+"t": "",
+"s": {
+"g": 466,
+"d": null,
+"mf": 70,
+"flt": null,
+"ois": false,
+"wr": "-"
+}
+},
+{
+"id": "sirui-sniper-23-33-56mm-f1-2-set",
+"b": "Sirui",
+"n": "Sniper 23+33+56mm F1.2 set",
+"t": "3 lens"
+},
+{
+"id": "sigma-10-18mm-f2-8",
+"b": "Sigma",
+"n": "10-18mm F2.8",
+"t": "",
+"s": {
+"g": 250,
+"d": "72x64",
+"mf": 12,
+"flt": 67,
+"ois": false,
+"wr": "B"
+}
+},
+{
+"id": "sigma-12mm-f1-4",
+"b": "Sigma",
+"n": "12mm F1.4",
+"t": "",
+"s": {
+"g": 235,
+"d": "68x70",
+"mf": 17,
+"flt": 62,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "sigma-15mm-f1-4",
+"b": "Sigma",
+"n": "15mm F1.4",
+"t": "",
+"s": {
+"g": 220,
+"d": "64x65",
+"mf": 18,
+"flt": 58,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "sigma-16mm-f1-4",
+"b": "Sigma",
+"n": "16mm F1.4",
+"t": "",
+"s": {
+"g": 405,
+"d": "72x93",
+"mf": 25,
+"flt": 67,
+"ois": false,
+"wr": "B"
+}
+},
+{
+"id": "sigma-30mm-f1-4",
+"b": "Sigma",
+"n": "30mm F1.4",
+"t": "",
+"s": {
+"g": 275,
+"d": "65x74",
+"mf": 30,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Sigma 30mm F1.4 DC DN"
+},
+{
+"id": "sigma-56mm-f1-4",
+"b": "Sigma",
+"n": "56mm F1.4",
+"t": "",
+"s": {
+"g": 280,
+"d": "67x60",
+"mf": 50,
+"flt": 55,
+"ois": false,
+"wr": "B"
+},
+"cat": "Taken with Sigma 56mm f/1.4 DC DN Contemporary"
+},
+{
+"id": "sigma-50-120mm-f2-8",
+"b": "Sigma",
+"n": "50-120mm F2.8",
+"t": "",
+"s": {
+"g": 390,
+"d": null,
+"mf": 23,
+"flt": 55,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "sigma-17-40mm-f1-8",
+"b": "Sigma",
+"n": "17-40mm F1.8",
+"t": "Çok aydınlık zoom",
+"s": {
+"g": 525,
+"d": "67x118",
+"mf": 28,
+"flt": 67,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "sigma-18-50mm-f2-8",
+"b": "Sigma",
+"n": "18-50mm F2.8",
+"t": "",
+"s": {
+"g": 285,
+"d": "62x77",
+"mf": 12,
+"flt": 55,
+"ois": false,
+"wr": "B"
+},
+"cat": "Taken with Sigma 18-50mm F2.8 DC DN"
+},
+{
+"id": "sigma-16-300mm-f3-5-6-7",
+"b": "Sigma",
+"n": "16-300mm F3.5-6.7",
+"t": "Ön sipariş olabilir",
+"s": {
+"g": 615,
+"d": "74x123",
+"mf": 17,
+"flt": 67,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "tamron-11-20mm-f2-8",
+"b": "Tamron",
+"n": "11-20mm F2.8",
+"t": "",
+"s": {
+"g": 335,
+"d": "73x86",
+"mf": 15,
+"flt": 67,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "tamron-150-500mm-f5-6-7",
+"b": "Tamron",
+"n": "150-500mm F5-6.7",
+"t": "",
+"s": {
+"g": 1710,
+"d": "93x210",
+"mf": 60,
+"flt": 82,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "tamron-17-70mm-f2-8",
+"b": "Tamron",
+"n": "17-70mm F2.8",
+"t": "",
+"s": {
+"g": 525,
+"d": "75x119",
+"mf": 19,
+"flt": 67,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Tamron 17-70mm F2.8 Di III-A VC RXD"
+},
+{
+"id": "tamron-18-300mm-f3-5-6-3",
+"b": "Tamron",
+"n": "18-300mm F3.5-6.3",
+"t": "",
+"s": {
+"g": 620,
+"d": "76x126",
+"mf": 15,
+"flt": 67,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Tamron 18-300mm F/3.5-6.3 Di III-A VC VXD Model B061"
+},
+{
+"id": "samyang-af-12mm-f2",
+"b": "Samyang",
+"n": "AF 12mm F2",
+"t": "",
+"s": {
+"g": 213,
+"d": "70x59",
+"mf": 19,
+"flt": 62,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "samyang-af-75mm-f1-8",
+"b": "Samyang",
+"n": "AF 75mm F1.8",
+"t": "",
+"s": {
+"g": 257,
+"d": "70x69",
+"mf": 69,
+"flt": 58,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xc-35mm-f2",
+"b": "Fujifilm",
+"n": "XC 35mm F2",
+"t": "",
+"s": {
+"g": 130,
+"d": "58x47",
+"mf": 35,
+"flt": 43,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Fujinon XC35mm F2"
+},
+{
+"id": "fujifilm-xc-50-230mm-f4-5-6-7",
+"b": "Fujifilm",
+"n": "XC 50-230mm F4.5-6.7",
+"t": "En ucuz tele zoom",
+"s": {
+"g": 375,
+"d": "70x111",
+"mf": 110,
+"flt": 58,
+"ois": true,
+"wr": "Y"
+},
+"cat": "Taken with Fujinon XC50-230mm F4.5-6.7 OIS"
+},
+{
+"id": "fujifilm-xf-8mm-f3-5",
+"b": "Fujifilm",
+"n": "XF 8mm F3.5",
+"t": "",
+"s": {
+"g": 215,
+"d": "68x53",
+"mf": 18,
+"flt": 62,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-8-16mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 8-16mm F2.8",
+"t": "",
+"s": {
+"g": 805,
+"d": "88x122",
+"mf": 25,
+"flt": null,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-10-24mm-f4-wr",
+"b": "Fujifilm",
+"n": "XF 10-24mm F4 WR",
+"t": "",
+"s": {
+"g": 385,
+"d": "78x87",
+"mf": 24,
+"flt": 72,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF10-24mm F4 R OIS"
+},
+{
+"id": "fujifilm-xf-16mm-f1-4",
+"b": "Fujifilm",
+"n": "XF 16mm F1.4",
+"t": "",
+"s": {
+"g": 375,
+"d": "73x73",
+"mf": 15,
+"flt": 67,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF16mm F1.4 R WR"
+},
+{
+"id": "fujifilm-xf-18mm-f1-4",
+"b": "Fujifilm",
+"n": "XF 18mm F1.4",
+"t": "",
+"s": {
+"g": 370,
+"d": "69x76",
+"mf": 20,
+"flt": 62,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF18mm F1.4 R LM WR"
+},
+{
+"id": "fujifilm-xf-18mm-f2",
+"b": "Fujifilm",
+"n": "XF 18mm F2",
+"t": "",
+"s": {
+"g": 116,
+"d": "65x41",
+"mf": 18,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Fujinon XF18mm F2 R"
+},
+{
+"id": "fujifilm-xf-23mm-f1-4",
+"b": "Fujifilm",
+"n": "XF 23mm F1.4",
+"t": "",
+"s": {
+"g": 375,
+"d": "67x78",
+"mf": 19,
+"flt": 58,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-23mm-f2",
+"b": "Fujifilm",
+"n": "XF 23mm F2",
+"t": "",
+"s": {
+"g": 180,
+"d": "60x52",
+"mf": 22,
+"flt": 43,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-33mm-f1-4",
+"b": "Fujifilm",
+"n": "XF 33mm F1.4",
+"t": "",
+"s": {
+"g": 360,
+"d": "67x74",
+"mf": 30,
+"flt": 58,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF33mm F1.4 R LM WR"
+},
+{
+"id": "fujifilm-xf-35mm-f1-4",
+"b": "Fujifilm",
+"n": "XF 35mm F1.4",
+"t": "",
+"s": {
+"g": 187,
+"d": "65x55",
+"mf": 28,
+"flt": 52,
+"ois": false,
+"wr": "Y"
+},
+"cat": "Taken with Fujinon XF35mm F1.4 R"
+},
+{
+"id": "fujifilm-xf-35mm-f2",
+"b": "Fujifilm",
+"n": "XF 35mm F2",
+"t": "",
+"s": {
+"g": 170,
+"d": "60x46",
+"mf": 35,
+"flt": 43,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF35mm F2 R WR"
+},
+{
+"id": "fujifilm-xf-50mm-f1",
+"b": "Fujifilm",
+"n": "XF 50mm F1",
+"t": "",
+"s": {
+"g": 845,
+"d": "87x104",
+"mf": 70,
+"flt": 77,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-50mm-f2",
+"b": "Fujifilm",
+"n": "XF 50mm F2",
+"t": "",
+"s": {
+"g": 200,
+"d": "60x59",
+"mf": 39,
+"flt": 46,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF50mm F2 R WR"
+},
+{
+"id": "fujifilm-xf-56mm-f1-2",
+"b": "Fujifilm",
+"n": "XF 56mm F1.2",
+"t": "",
+"s": {
+"g": 445,
+"d": "79x76",
+"mf": 50,
+"flt": 67,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF56mm F1.2 R"
+},
+{
+"id": "fujifilm-xf-80mm-f2-8-makro",
+"b": "Fujifilm",
+"n": "XF 80mm F2.8 Makro",
+"t": "",
+"s": {
+"g": 750,
+"d": "80x130",
+"mf": 25,
+"flt": 62,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Fujifilm XF80mm F2.8 R LM OIS WR"
+},
+{
+"id": "fujifilm-xf-90mm-f2",
+"b": "Fujifilm",
+"n": "XF 90mm F2",
+"t": "",
+"s": {
+"g": 540,
+"d": "75x105",
+"mf": 60,
+"flt": 62,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF90mm F2 R LM WR"
+},
+{
+"id": "fujifilm-xf-50-140mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 50-140mm F2.8",
+"t": "",
+"s": {
+"g": 995,
+"d": "83x176",
+"mf": 100,
+"flt": 72,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Fujifilm XF50-140mm F2.8 R LM OIS WR"
+},
+{
+"id": "fujifilm-xf-55-200mm-f3-5-4-8",
+"b": "Fujifilm",
+"n": "XF 55-200mm F3.5-4.8",
+"t": "",
+"s": {
+"g": 580,
+"d": "75x118",
+"mf": 110,
+"flt": 62,
+"ois": true,
+"wr": "Y"
+},
+"cat": "Taken with Fujinon XF55-200mm F3.5-4.8 R LM OIS"
+},
+{
+"id": "fujifilm-xf-70-300mm-f4-5-6",
+"b": "Fujifilm",
+"n": "XF 70-300mm F4-5.6",
+"t": "",
+"s": {
+"g": 588,
+"d": "75x133",
+"mf": 83,
+"flt": 67,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Fujifilm X-T50 and Fujinon XF70-300mm F4-5.6 R LM OIS WR"
+},
+{
+"id": "fujifilm-xf-100-400mm-f4-5-5-6",
+"b": "Fujifilm",
+"n": "XF 100-400mm F4.5-5.6",
+"t": "",
+"s": {
+"g": 1375,
+"d": "95x211",
+"mf": 175,
+"flt": 77,
+"ois": true,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF100-400mm F4.5-5.6 R LM OIS WR"
+},
+{
+"id": "fujifilm-xf-150-600mm-f5-6-8",
+"b": "Fujifilm",
+"n": "XF 150-600mm F5.6-8",
+"t": "",
+"s": {
+"g": 1605,
+"d": "99x315",
+"mf": 240,
+"flt": 82,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-400mm-f4-5",
+"b": "Fujifilm",
+"n": "XF 400mm F4.5",
+"t": "",
+"s": {
+"g": 1245,
+"d": "104x240",
+"mf": 275,
+"flt": 95,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-500mm-f5-6",
+"b": "Fujifilm",
+"n": "XF 500mm F5.6",
+"t": "",
+"s": {
+"g": 1335,
+"d": "105x256",
+"mf": 275,
+"flt": 95,
+"ois": true,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-14mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 14mm F2.8",
+"t": "",
+"s": {
+"g": 235,
+"d": "65x48",
+"mf": 18,
+"flt": 58,
+"ois": false,
+"wr": "Y"
+}
+},
+{
+"id": "fujifilm-xf-16mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 16mm F2.8",
+"t": "",
+"s": {
+"g": 155,
+"d": "60x45",
+"mf": 17,
+"flt": 49,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-23mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 23mm F2.8",
+"t": "Cep boyu",
+"s": {
+"g": 90,
+"d": "62x23",
+"mf": 20,
+"flt": 39,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF23mm F2.8 R WR"
+},
+{
+"id": "fujifilm-xf-27mm-f2-8",
+"b": "Fujifilm",
+"n": "XF 27mm F2.8",
+"t": "Cep boyu",
+"s": {
+"g": 84,
+"d": "62x23",
+"mf": 34,
+"flt": 39,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF27mm F2.8"
+},
+{
+"id": "fujifilm-xf-30mm-f2-8-makro",
+"b": "Fujifilm",
+"n": "XF 30mm F2.8 Makro",
+"t": "Makro için mantıklı",
+"s": {
+"g": 195,
+"d": "60x70",
+"mf": 10,
+"flt": 43,
+"ois": false,
+"wr": "V"
+}
+},
+{
+"id": "fujifilm-xf-16-50mm-f2-8-4-8",
+"b": "Fujifilm",
+"n": "XF 16-50mm F2.8-4.8",
+"t": "",
+"s": {
+"g": 240,
+"d": "65x71",
+"mf": 24,
+"flt": 58,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF16-50mm F2.8-4.8 R LM WR"
+},
+{
+"id": "fujifilm-xf-16-55mm-f2-8-ii",
+"b": "Fujifilm",
+"n": "XF 16-55mm F2.8 II",
+"t": "",
+"s": {
+"g": 410,
+"d": "78x95",
+"mf": 30,
+"flt": 72,
+"ois": false,
+"wr": "V"
+},
+"cat": "Taken with Fujinon XF16-55mm F2.8 R LM WR II"
+},
+{
+"id": "fujifilm-xc-13-33mm-f3-5-6-3",
+"b": "Fujifilm",
+"n": "XC 13-33mm F3.5-6.3",
+"t": "",
+"s": {
+"g": 125,
+"d": "62x38",
+"mf": 20,
+"flt": null,
+"ois": true,
+"wr": "Y"
+}
+},
+{
+"id": "fujifilm-xf-18-120mm-f4",
+"b": "Fujifilm",
+"n": "XF 18-120mm F4",
+"t": "",
+"s": {
+"g": 470,
+"d": "77x124",
+"mf": 60,
+"flt": 72,
+"ois": false,
+"wr": "V"
+}
+}
+]

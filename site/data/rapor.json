@@ -1,0 +1,419 @@
+{
+ "calisma": "2026-12-16T03:54:16.887Z",
+ "satirlar": [
+  {
+   "lens": "viltrox-56mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 12999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-75mm-f1-2-pro",
+   "satici": "Nova Fotoğraf",
+   "p": 39999,
+   "stok": false
+  },
+  {
+   "lens": "viltrox-23mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 16999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-85mm-f1-8-ii",
+   "satici": "Nova Fotoğraf",
+   "p": 25299,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-56mm-f1-7-air",
+   "satici": "Nova Fotoğraf",
+   "p": 9499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-33mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 12999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-27mm-f1-2-pro",
+   "satici": "Nova Fotoğraf",
+   "p": 39999,
+   "stok": false
+  },
+  {
+   "lens": "viltrox-35mm-f1-7-air",
+   "satici": "Nova Fotoğraf",
+   "p": 9999,
+   "stok": true
+  },
+  {
+   "lens": "tamron-17-70mm-f2-8",
+   "satici": "Nova Fotoğraf",
+   "p": 39799,
+   "stok": false
+  },
+  {
+   "lens": "tamron-150-500mm-f5-6-7",
+   "satici": "Nova Fotoğraf",
+   "p": 87498,
+   "stok": false
+  },
+  {
+   "lens": "sirui-sniper-23mm-f1-2",
+   "satici": "Nova Fotoğraf",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sirui-sniper-23-33-56mm-f1-2-set",
+   "satici": "Nova Fotoğraf",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "samyang-af-75mm-f1-8",
+   "satici": "Nova Fotoğraf",
+   "p": 29702,
+   "stok": false
+  },
+  {
+   "lens": "viltrox-35mm-f1-7-air",
+   "satici": "Tripodfoto",
+   "p": 10399,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-56mm-f1-7-air",
+   "satici": "Tripodfoto",
+   "p": 10399,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-27mm-f1-2-pro",
+   "satici": "Tripodfoto",
+   "p": 39999,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-23-33-56mm-f1-2-set",
+   "satici": "Tripodfoto",
+   "p": 51956,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-16mm-f1-2",
+   "satici": "Tripodfoto",
+   "p": 20144,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-27mm-f1-2-pro",
+   "satici": "Klasfoto",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sirui-sniper-23-33-56mm-f1-2-set",
+   "satici": "Klasfoto",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sirui-sniper-23mm-f1-2",
+   "satici": "Klasfoto",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "samyang-af-75mm-f1-8",
+   "satici": "Klasfoto",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sigma-10-18mm-f2-8",
+   "satici": "Klasfoto",
+   "p": 35784,
+   "stok": true
+  },
+  {
+   "lens": "sigma-50-120mm-f2-8",
+   "satici": "Klasfoto",
+   "p": 43196,
+   "stok": true
+  },
+  {
+   "lens": "sigma-17-40mm-f1-8",
+   "satici": "Klasfoto",
+   "p": 39949,
+   "stok": true
+  },
+  {
+   "lens": "sigma-15mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 25560,
+   "stok": true
+  },
+  {
+   "lens": "sigma-12mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 28116,
+   "stok": true
+  },
+  {
+   "lens": "sigma-16-300mm-f3-5-6-7",
+   "satici": "Klasfoto",
+   "p": 44730,
+   "stok": true
+  },
+  {
+   "lens": "sigma-30mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 19681,
+   "stok": true
+  },
+  {
+   "lens": "sigma-16mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 25560,
+   "stok": true
+  },
+  {
+   "lens": "sigma-18-50mm-f2-8",
+   "satici": "Klasfoto",
+   "p": 31183,
+   "stok": true
+  },
+  {
+   "lens": "sigma-56mm-f1-4",
+   "satici": "Klasfoto",
+   "p": 25560,
+   "stok": true
+  },
+  {
+   "lens": "tamron-18-300mm-f3-5-6-3",
+   "satici": "Fotografium",
+   "p": 35299,
+   "stok": true
+  },
+  {
+   "lens": "tamron-17-70mm-f2-8",
+   "satici": "Fotografium",
+   "p": 41999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-33mm-f1-4",
+   "satici": "Fotografium",
+   "p": 12799,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-85mm-f1-8-ii",
+   "satici": "Fotografium",
+   "p": 17999,
+   "stok": true
+  },
+  {
+   "lens": "samyang-af-12mm-f2",
+   "satici": "Fotografium",
+   "p": 30702,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-75mm-f1-2",
+   "satici": "Foto Zeynep",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sirui-aurora-85mm-f1-4",
+   "satici": "Foto Zeynep",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "viltrox-56mm-f1-7-air",
+   "satici": "Foto Zeynep",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "samyang-af-75mm-f1-8",
+   "satici": "Foto Zeynep",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "samyang-af-12mm-f2",
+   "satici": "Foto Zeynep",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "sirui-sniper-23mm-f1-2",
+   "satici": "Ak Elektronik",
+   "p": 18920,
+   "stok": true
+  },
+  {
+   "lens": "sirui-aurora-35mm-f1-4",
+   "satici": "ErDijital",
+   "p": 35434,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-27mm-f1-2-pro",
+   "satici": "Fotocenter",
+   "hata": "HTTP 404"
+  },
+  {
+   "lens": "fujifilm-xc-50-230mm-f4-5-6-7",
+   "satici": "Fujifilm Shop",
+   "p": 21999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-8-16mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 87999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-10-24mm-f4-wr",
+   "satici": "Fujifilm Shop",
+   "p": 59999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-50-140mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 89999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-55-200mm-f3-5-4-8",
+   "satici": "Fujifilm Shop",
+   "p": 42499,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-70-300mm-f4-5-6",
+   "satici": "Fujifilm Shop",
+   "p": 46999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-100-400mm-f4-5-5-6",
+   "satici": "Fujifilm Shop",
+   "p": 112999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-150-600mm-f5-6-8",
+   "satici": "Fujifilm Shop",
+   "p": 119999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-16-50mm-f2-8-4-8",
+   "satici": "Fujifilm Shop",
+   "p": 39999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-16-55mm-f2-8-ii",
+   "satici": "Fujifilm Shop",
+   "p": 69999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xc-13-33mm-f3-5-6-3",
+   "satici": "Fujifilm Shop",
+   "p": 16999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-18-120mm-f4",
+   "satici": "Fujifilm Shop",
+   "p": 49999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-8mm-f3-5",
+   "satici": "Fujifilm Shop",
+   "p": 44999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-14mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 46999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-16mm-f1-4",
+   "satici": "Fujifilm Shop",
+   "p": 59999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-16mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 22499,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-18mm-f1-4",
+   "satici": "Fujifilm Shop",
+   "p": 59999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-18mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 34999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-23mm-f1-4",
+   "satici": "Fujifilm Shop",
+   "p": 52999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-23mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 24999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-23mm-f2",
+   "satici": "Fujifilm Shop",
+   "p": 24999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-400mm-f4-5",
+   "satici": "Fujifilm Shop",
+   "p": 159999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-27mm-f2-8",
+   "satici": "Fujifilm Shop",
+   "p": 22499,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-30mm-f2-8-makro",
+   "satici": "Fujifilm Shop",
+   "p": 34999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-33mm-f1-4",
+   "satici": "Fujifilm Shop",
+   "p": 46999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-35mm-f1-4",
+   "satici": "Fujifilm Shop",
+   "p": 34999,
+   "stok": true
+  }
+ ]
+}
