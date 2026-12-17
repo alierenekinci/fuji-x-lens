@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-16T23:25:22.655Z",
+ "calisma": "2026-12-17T00:25:43.589Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -564,6 +564,108 @@
    "satici": "Fujifilm Shop",
    "p": 11999,
    "stok": true
+  },
+  {
+   "lens": "viltrox-9mm-f2-8-air",
+   "satici": "Nova Fotoğraf",
+   "p": 12999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-9mm-f2-8-air",
+   "satici": "Klasfoto",
+   "p": 12999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-13mm-f1-4",
+   "satici": "Nova Fotoğraf",
+   "p": 34499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-13mm-f1-4",
+   "satici": "Tripodfoto",
+   "p": 26099,
+   "stok": false
+  },
+  {
+   "lens": "viltrox-13mm-f1-4",
+   "satici": "Fotografium",
+   "p": 31999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-15mm-f1-7-air",
+   "satici": "Tripodfoto",
+   "p": 13499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-25mm-f1-7-air",
+   "satici": "Nova Fotoğraf",
+   "p": 11999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-75mm-f1-8-evo",
+   "satici": "Tripodfoto",
+   "p": 16999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-75mm-f1-8-evo",
+   "satici": "Klasfoto",
+   "p": 16999,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-90mm-f2-2-evo",
+   "satici": "Nova Fotoğraf",
+   "p": 18499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-90mm-f2-2-evo",
+   "satici": "Tripodfoto",
+   "p": 18499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-90mm-f2-2-evo",
+   "satici": "Klasfoto",
+   "p": 18499,
+   "stok": true
+  },
+  {
+   "lens": "viltrox-28mm-f4-5",
+   "satici": "Fotografium",
+   "p": 5499,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-75mm-f1-2",
+   "satici": "Ak Elektronik",
+   "p": 22021,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-75mm-f1-2",
+   "satici": "ErDijital",
+   "p": 23817,
+   "stok": true
+  },
+  {
+   "lens": "tamron-11-20mm-f2-8",
+   "satici": "Tripodfoto",
+   "p": 46499,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-18-135mm-f3-5-5-6",
+   "satici": "Fujifilm Shop",
+   "p": 49999,
+   "stok": false
   }
  ]
 }

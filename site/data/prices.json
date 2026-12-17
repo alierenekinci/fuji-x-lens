@@ -1,12 +1,12 @@
 {
- "guncel": "2026-12-16T23:25:22.655Z",
+ "guncel": "2026-12-17T00:25:43.589Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
     "s": "Tripodfoto",
     "p": 39999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-27mm-f-1-2-pro-xf-lens-fujifilm-x-23480"
@@ -15,7 +15,7 @@
     "s": "Nova Fotoğraf",
     "p": 39999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/viltrox-af-27mm-f-1-2-xf-pro-lens-fujifilm-x"
@@ -26,7 +26,7 @@
     "s": "Fotografium",
     "p": 31999,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/viltrox-af-56mm-f/12-pro-xf-lens-fujifilm-x"
@@ -49,7 +49,7 @@
     "s": "Tripodfoto",
     "p": 31999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-56mm-f-1-2-pro-xf-lens-fujifilm-x-27381"
@@ -60,7 +60,7 @@
     "s": "Nova Fotoğraf",
     "p": 39999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/viltrox-af-75mm-f-1-2-xf-pro-lens-fujifilm-x"
@@ -71,23 +71,64 @@
     "s": "Klasfoto",
     "p": 12999,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/viltrox-af-9mm-f2-8-air-xf-fujifilm-aps-c-lens"
+   },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 12999,
+    "y": true,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/viltrox-af-9mm-f2-8-xf-fujifilm-aps-c-lens-48089"
    }
   ],
-  "viltrox-13mm-f1-4": [],
-  "viltrox-15mm-f1-7-air": [
+  "viltrox-13mm-f1-4": [
    {
-    "s": "Vizörfoto",
-    "p": 11899,
+    "s": "Fotografium",
+    "p": 31999,
     "y": false,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://fotografium.com/viltrox-af-13mm-f14-xf-lens-fujifilm-x"
    },
+   {
+    "s": "Nova Fotoğraf",
+    "p": 34499,
+    "y": true,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/viltrox-af-13mm-f-1-4-xf-lens-fujifilm-x"
+   },
+   {
+    "s": "Tripodfoto",
+    "p": 26099,
+    "y": true,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": false,
+    "url": "https://www.tripodfoto.com/urun/viltrox-af-13mm-f-1-4-xf-lens-fujifilm-x-22240"
+   }
+  ],
+  "viltrox-15mm-f1-7-air": [
    {
     "s": "Tripodfoto",
     "p": 13499,
     "y": true,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-27386"
+   },
+   {
+    "s": "Vizörfoto",
+    "p": 11899,
+    "y": false,
     "on": "2026-12-16",
     "oto": false
    }
@@ -97,7 +138,7 @@
     "s": "Nova Fotoğraf",
     "p": 16999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-23mm-f-1-4-xf-lens-fujifilm-x-silver"
@@ -108,8 +149,10 @@
     "s": "Nova Fotoğraf",
     "p": 11999,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/viltrox-af-25mm-f1-7-air-xf-fujifilm-aps-c-lens-47784"
    }
   ],
   "viltrox-33mm-f1-4": [
@@ -117,7 +160,7 @@
     "s": "Fotografium",
     "p": 12799,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/viltrox-af-33mm-f/14-xf-lens-fujifilm-x-siyah"
@@ -126,7 +169,7 @@
     "s": "Nova Fotoğraf",
     "p": 12999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-33mm-f-1-4-xf-lens-fujifilm-x"
@@ -137,7 +180,7 @@
     "s": "Nova Fotoğraf",
     "p": 9999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-43173"
@@ -146,7 +189,7 @@
     "s": "Tripodfoto",
     "p": 10399,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-24511"
@@ -164,7 +207,7 @@
     "s": "Nova Fotoğraf",
     "p": 12999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-56mm-f-1-4-xf-lens-fuji-x"
@@ -182,7 +225,7 @@
     "s": "Nova Fotoğraf",
     "p": 9499,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x"
@@ -191,7 +234,7 @@
     "s": "Tripodfoto",
     "p": 10399,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-23802"
@@ -209,15 +252,19 @@
     "s": "Klasfoto",
     "p": 16999,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/viltrox-af-75mm-f1-8-evo-xf-fujifilm-aps-c-lens"
    },
    {
     "s": "Tripodfoto",
     "p": 16999,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/viltrox-75mm-f-1-8-evo-af-lens-fujifilm-x-30320"
    },
    {
     "s": "Vizörfoto",
@@ -232,7 +279,7 @@
     "s": "Fotografium",
     "p": 17999,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/viltrox-af-85mm-f/18-xf-ii-lens-fujifilm-x-uyumlu"
@@ -241,7 +288,7 @@
     "s": "Nova Fotoğraf",
     "p": 25299,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/viltrox-af-85mm-f-1-8-xf-ii-lens-fujifilm-x"
@@ -259,25 +306,40 @@
     "s": "Klasfoto",
     "p": 18499,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.klasfoto.com.tr/urun/viltrox-90mm-f-2-2-evo-af-lens-fujifilm-x"
    },
    {
     "s": "Nova Fotoğraf",
     "p": 18499,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.novafotograf.com/urun/viltrox-af-90mm-f2-2-evo-xf-fujifilm-aps-c-lens-49512"
    },
    {
     "s": "Tripodfoto",
     "p": 18499,
     "y": true,
-    "on": "2026-12-16",
-    "oto": false
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/viltrox-90mm-f-2-2-evo-af-lens-fujifilm-x-30323"
    }
   ],
   "viltrox-28mm-f4-5": [
+   {
+    "s": "Fotografium",
+    "p": 5499,
+    "y": false,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://fotografium.com/viltrox-af-28mm-f/45-xf-lens-fujifilm-x"
+   },
    {
     "s": "Hepsikamera",
     "p": 6499,
@@ -291,7 +353,7 @@
     "s": "ErDijital",
     "p": 35434,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.erdijital.com/urun/sirui-aurora-35mm-f1-4-auto-focus-lens-fuji-x-mount-siyah"
@@ -309,7 +371,7 @@
     "s": "Klasfoto",
     "p": 25099,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/urun/sirui-aurora-85mm-f1-4-af-lens-x-mount-black"
@@ -318,7 +380,7 @@
     "s": "Nova Fotoğraf",
     "p": 33806,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/sirui-aurora-85mm-f1-4-af-lens-x-mount-black"
@@ -336,7 +398,7 @@
     "s": "Tripodfoto",
     "p": 20154,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/sirui-sniper-16mm-f-1-2-aps-c-s35-af-lens-fujifilm-x-25065"
@@ -347,19 +409,38 @@
     "s": "Ak Elektronik",
     "p": 18920,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/sirui-sniper-23mm-f-1-2-autofocus-lens-fujifilm-x"
    }
   ],
-  "sirui-sniper-75mm-f1-2": [],
+  "sirui-sniper-75mm-f1-2": [
+   {
+    "s": "Ak Elektronik",
+    "p": 22021,
+    "y": false,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.akelektronik.com/urun/sirui-sniper-75mm-f-1-2-otomatik-odakli-lens-fujifilm-x-siyah"
+   },
+   {
+    "s": "ErDijital",
+    "p": 23817,
+    "y": false,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.erdijital.com/urun/sirui-sniper-75mm-f1-2-aps-c-s35-auto-focus-lens-x-mount-siyah"
+   }
+  ],
   "sirui-sniper-23-33-56mm-f1-2-set": [
    {
     "s": "Tripodfoto",
     "p": 51982,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/sirui-sniper-23mm-33mm-56mm-f-1-2-aps-c-af-lens-seti-fujifilm-x-siyah-23750"
@@ -370,7 +451,7 @@
     "s": "Klasfoto",
     "p": 35784,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -381,7 +462,7 @@
     "s": "Klasfoto",
     "p": 28116,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -406,7 +487,7 @@
     "s": "Klasfoto",
     "p": 25560,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -431,7 +512,7 @@
     "s": "Klasfoto",
     "p": 25560,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -449,7 +530,7 @@
     "s": "Klasfoto",
     "p": 19681,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -467,7 +548,7 @@
     "s": "Klasfoto",
     "p": 25560,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -478,7 +559,7 @@
     "s": "Klasfoto",
     "p": 43196,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -489,7 +570,7 @@
     "s": "Klasfoto",
     "p": 39949,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -514,7 +595,7 @@
     "s": "Klasfoto",
     "p": 31183,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -525,7 +606,7 @@
     "s": "Klasfoto",
     "p": 44730,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/marka/sigma"
@@ -533,16 +614,18 @@
   ],
   "tamron-11-20mm-f2-8": [
    {
+    "s": "Tripodfoto",
+    "p": 46499,
+    "y": false,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": true,
+    "url": "https://www.tripodfoto.com/urun/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-23128"
+   },
+   {
     "s": "Klasfoto",
     "p": 38949,
     "y": false,
-    "on": "2026-12-16",
-    "oto": false
-   },
-   {
-    "s": "Tripodfoto",
-    "p": 46499,
-    "y": true,
     "on": "2026-12-16",
     "oto": false
    }
@@ -566,7 +649,7 @@
     "s": "Nova Fotoğraf",
     "p": 87498,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/tamron-150-500mm-f-5-6-7-di-iii-vxd-lens-fujifilm-x"
@@ -577,7 +660,7 @@
     "s": "Fotografium",
     "p": 41999,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/tamron-17-70mm-f/28-di-iii-a-vc-rxd-lens-fujifilm-uyumlu"
@@ -593,7 +676,7 @@
     "s": "Nova Fotoğraf",
     "p": 39799,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/tamron-17-70mm-f-2-8-di-iii-a-vc-rxd-lens-fujifilm-x"
@@ -604,7 +687,7 @@
     "s": "Fotografium",
     "p": 35299,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/tamron-18-300mm-f"
@@ -629,7 +712,7 @@
     "s": "Fotografium",
     "p": 30717,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fotografium.com/samyang-af-12mm-f20-fujifilm-x-mount-aps-c"
@@ -654,7 +737,7 @@
     "s": "Nova Fotoğraf",
     "p": 29702,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.novafotograf.com/urun/samyang-af-75mm-f-1-8-x-lens-fujifilm-x"
@@ -665,7 +748,7 @@
     "s": "Fujifilm Shop",
     "p": 11999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -683,7 +766,7 @@
     "s": "Fujifilm Shop",
     "p": 21999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -694,7 +777,7 @@
     "s": "Fujifilm Shop",
     "p": 44999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -705,7 +788,7 @@
     "s": "Fujifilm Shop",
     "p": 87999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -716,7 +799,7 @@
     "s": "Fujifilm Shop",
     "p": 59999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -734,7 +817,7 @@
     "s": "Fujifilm Shop",
     "p": 59999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -745,7 +828,7 @@
     "s": "Fujifilm Shop",
     "p": 59999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -756,7 +839,7 @@
     "s": "Fujifilm Shop",
     "p": 34999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -767,7 +850,7 @@
     "s": "Fujifilm Shop",
     "p": 52999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -778,7 +861,7 @@
     "s": "Fujifilm Shop",
     "p": 24999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -803,7 +886,7 @@
     "s": "Fujifilm Shop",
     "p": 46999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -814,7 +897,7 @@
     "s": "Fujifilm Shop",
     "p": 34999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -825,7 +908,7 @@
     "s": "Fujifilm Shop",
     "p": 22499,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -843,7 +926,7 @@
     "s": "Fujifilm Shop",
     "p": 89999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -861,7 +944,7 @@
     "s": "Fujifilm Shop",
     "p": 24999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -879,7 +962,7 @@
     "s": "Fujifilm Shop",
     "p": 59999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -904,7 +987,7 @@
     "s": "Fujifilm Shop",
     "p": 69999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -922,7 +1005,7 @@
     "s": "Fujifilm Shop",
     "p": 56999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -940,7 +1023,7 @@
     "s": "Fujifilm Shop",
     "p": 89999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -951,7 +1034,7 @@
     "s": "Fujifilm Shop",
     "p": 42499,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -962,7 +1045,7 @@
     "s": "Fujifilm Shop",
     "p": 46999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -987,7 +1070,7 @@
     "s": "Fujifilm Shop",
     "p": 112999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -998,7 +1081,7 @@
     "s": "Fujifilm Shop",
     "p": 119999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -1009,7 +1092,7 @@
     "s": "Fujifilm Shop",
     "p": 159999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1020,7 +1103,7 @@
     "s": "Fujifilm Shop",
     "p": 179999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
@@ -1038,7 +1121,7 @@
     "s": "Fujifilm Shop",
     "p": 46999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1049,7 +1132,7 @@
     "s": "Fujifilm Shop",
     "p": 22499,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1067,7 +1150,7 @@
     "s": "Fujifilm Shop",
     "p": 24999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1085,7 +1168,7 @@
     "s": "Fujifilm Shop",
     "p": 22499,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1096,7 +1179,7 @@
     "s": "Fujifilm Shop",
     "p": 34999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)"
@@ -1107,7 +1190,7 @@
     "s": "Fujifilm Shop",
     "p": 39999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -1118,7 +1201,7 @@
     "s": "Fujifilm Shop",
     "p": 69999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -1129,7 +1212,7 @@
     "s": "Fujifilm Shop",
     "p": 16999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -1140,7 +1223,7 @@
     "s": "Fujifilm Shop",
     "p": 49999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_degisken_odakli_(zoom)"
@@ -1151,7 +1234,7 @@
     "s": "Nova Fotoğraf",
     "p": 9234,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/ttartisan-af-35mm-f1-8-ii-lens-fuji-x-siyah"
@@ -1160,7 +1243,7 @@
     "s": "Ak Elektronik",
     "p": 10199,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/ttartisan-af-35mm-f1-8-ii-lens-fujifilm-x-mount"
@@ -1171,7 +1254,7 @@
     "s": "Ak Elektronik",
     "p": 10404,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/ttartisan-af-27mm-f2-8-lens-fujifilm-x-mount"
@@ -1182,7 +1265,7 @@
     "s": "Ak Elektronik",
     "p": 10199,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/ttartisan-af-56mm-f1-8-lens-fujifilm-x-mount"
@@ -1193,7 +1276,7 @@
     "s": "Ak Elektronik",
     "p": 10710,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.akelektronik.com/urun/ttartisan-af-23mm-f1-8-lens-fujifilm-x-mount"
@@ -1204,7 +1287,7 @@
     "s": "Nartaş",
     "p": 23226,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
@@ -1213,7 +1296,7 @@
     "s": "Fotokolik",
     "p": 28172,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.fotokolik.com/tokina-atx-m-33mm-f1.4-x-lens-fujifilm"
@@ -1222,7 +1305,7 @@
     "s": "Nova Fotoğraf",
     "p": 32595,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/tokina-atx-m-33mm-f-1-4-x-lens-fujifilm"
@@ -1233,7 +1316,7 @@
     "s": "Nartaş",
     "p": 26136,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
@@ -1242,7 +1325,7 @@
     "s": "Nova Fotoğraf",
     "p": 36727,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.novafotograf.com/urun/tokina-atx-m-23mm-f-1-4-x-lens-fujifilm"
@@ -1253,7 +1336,7 @@
     "s": "Nartaş",
     "p": 22512,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://nartas.com.tr/index.php?route=product/category&path=331"
@@ -1264,7 +1347,7 @@
     "s": "Tripodfoto",
     "p": 7999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.tripodfoto.com/urun/7artisans-4mm-f2-8-fujifilm-x-25118"
@@ -1275,7 +1358,7 @@
     "s": "Tripodfoto",
     "p": 4749,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.tripodfoto.com/urun/7artisans-35mm-f1-4-fujifilm-x-25114"
@@ -1286,7 +1369,7 @@
     "s": "Tripodfoto",
     "p": 6750,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.tripodfoto.com/urun/7artisans-35mm-f1-2-mk-ii-fujifilm-x-25101"
@@ -1297,7 +1380,7 @@
     "s": "Tripodfoto",
     "p": 5700,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.tripodfoto.com/urun/7artisans-50mm-f1-8-aps-c-manuel-lens-fujifilm-x-10338"
@@ -1308,7 +1391,7 @@
     "s": "Klasfoto",
     "p": 5999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/urun/7artisans-10mm-f3-5-fuji-fx-mount-mf-aps-c-lens"
@@ -1317,7 +1400,7 @@
     "s": "Tripodfoto",
     "p": 6000,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/7artisans-mf-10mm-f-3-5-lens-fujifilm-x-29607"
@@ -1328,7 +1411,7 @@
     "s": "Tripodfoto",
     "p": 8000,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-29593"
@@ -1339,7 +1422,7 @@
     "s": "Foto Zeynep",
     "p": 14999,
     "y": false,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.fotozeynep.com.tr/7artisans-50mm-f-1-4-tilt-shift-lens-fuji-x.html"
@@ -1348,7 +1431,7 @@
     "s": "Tripodfoto",
     "p": 15000,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/7artisans-tilt-shift-50mm-f1-4-fujifilm-x-25086"
@@ -1359,7 +1442,7 @@
     "s": "Klasfoto",
     "p": 10999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://www.klasfoto.com.tr/urun/7artisans-af-10mm-aps-c-f2-8-fuji-fx-mount-lens-siyah"
@@ -1370,7 +1453,7 @@
     "s": "Klasfoto",
     "p": 8999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": false,
     "url": "https://www.klasfoto.com.tr/urun/7artisans-35mm-f-1-4-af-lens-fujifilm-x"
@@ -1381,10 +1464,21 @@
     "s": "Fujifilm Shop",
     "p": 39999,
     "y": true,
-    "on": "2026-12-16",
+    "on": "2026-12-17",
     "oto": true,
     "stok": true,
     "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2"
+   }
+  ],
+  "fujifilm-xf-18-135mm-f3-5-5-6": [
+   {
+    "s": "Fujifilm Shop",
+    "p": 49999,
+    "y": true,
+    "on": "2026-12-17",
+    "oto": true,
+    "stok": false,
+    "url": "https://fujifilmshop.com/katalog/urun/xf18-135mm_f3,5-5,6_r_lm_ois_wr"
    }
   ]
  }
