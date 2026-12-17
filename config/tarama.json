@@ -1,4 +1,53 @@
 {
  "aciklama": "Fiyatı bulunamayan lensler için satıcı taraması. lens kimliği: son tarama tarihi ve sonucu.",
- "lensler": {}
+ "lensler": {
+  "fujifilm-xf-18-135mm-f3-5-5-6": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "sirui-sniper-75mm-f1-2": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "tamron-11-20mm-f2-8": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-13mm-f1-4": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-15mm-f1-7-air": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-25mm-f1-7-air": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-28mm-f4-5": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-75mm-f1-8-evo": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-90mm-f2-2-evo": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "viltrox-9mm-f2-8-air": {
+   "tarih": "2026-12-17",
+   "sonuc": "eklendi"
+  },
+  "fujifilm-xf-18-55mm-f2-8-4": {
+   "tarih": "2026-12-17",
+   "sonuc": "bulunamadi"
+  },
+  "fujifilm-xf-200mm-f2": {
+   "tarih": "2026-12-17",
+   "sonuc": "bulunamadi"
+  }
+ }
 }

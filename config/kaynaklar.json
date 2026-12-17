@@ -613,5 +613,107 @@
   "url": "https://fujifilmshop.com/katalog/objektifler/x_sistem_sabit_odakli_(prime)?sayfa=2",
   "yetkili": true,
   "ara": "Fujinon XC ?35mm"
+ },
+ {
+  "lens": "viltrox-9mm-f2-8-air",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/viltrox-af-9mm-f2-8-xf-fujifilm-aps-c-lens-48089",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-9mm-f2-8-air",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/viltrox-af-9mm-f2-8-air-xf-fujifilm-aps-c-lens",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-13mm-f1-4",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/viltrox-af-13mm-f-1-4-xf-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-13mm-f1-4",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/viltrox-af-13mm-f-1-4-xf-lens-fujifilm-x-22240",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-13mm-f1-4",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/viltrox-af-13mm-f14-xf-lens-fujifilm-x",
+  "yetkili": false
+ },
+ {
+  "lens": "viltrox-15mm-f1-7-air",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-27386",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-25mm-f1-7-air",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/viltrox-af-25mm-f1-7-air-xf-fujifilm-aps-c-lens-47784",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-75mm-f1-8-evo",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/viltrox-75mm-f-1-8-evo-af-lens-fujifilm-x-30320",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-75mm-f1-8-evo",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/viltrox-af-75mm-f1-8-evo-xf-fujifilm-aps-c-lens",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-90mm-f2-2-evo",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/viltrox-af-90mm-f2-2-evo-xf-fujifilm-aps-c-lens-49512",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-90mm-f2-2-evo",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/viltrox-90mm-f-2-2-evo-af-lens-fujifilm-x-30323",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-90mm-f2-2-evo",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/viltrox-90mm-f-2-2-evo-af-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "viltrox-28mm-f4-5",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/viltrox-af-28mm-f/45-xf-lens-fujifilm-x",
+  "yetkili": false
+ },
+ {
+  "lens": "sirui-sniper-75mm-f1-2",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/sirui-sniper-75mm-f-1-2-otomatik-odakli-lens-fujifilm-x-siyah",
+  "yetkili": false
+ },
+ {
+  "lens": "sirui-sniper-75mm-f1-2",
+  "satici": "ErDijital",
+  "url": "https://www.erdijital.com/urun/sirui-sniper-75mm-f1-2-aps-c-s35-auto-focus-lens-x-mount-siyah",
+  "yetkili": false
+ },
+ {
+  "lens": "tamron-11-20mm-f2-8",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-23128",
+  "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-18-135mm-f3-5-5-6",
+  "satici": "Fujifilm Shop",
+  "url": "https://fujifilmshop.com/katalog/urun/xf18-135mm_f3,5-5,6_r_lm_ois_wr",
+  "yetkili": true
  }
 ]
