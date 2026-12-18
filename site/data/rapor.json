@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-17T21:10:30.483Z",
+ "calisma": "2026-12-18T00:25:51.864Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -665,6 +665,48 @@
    "lens": "fujifilm-xf-18-135mm-f3-5-5-6",
    "satici": "Fujifilm Shop",
    "p": 49999,
+   "stok": false
+  },
+  {
+   "lens": "sigma-23mm-f1-4",
+   "satici": "Fotografium",
+   "p": 28680,
+   "stok": false
+  },
+  {
+   "lens": "sigma-23mm-f1-4",
+   "satici": "Fotokolik",
+   "p": 25695,
+   "stok": false
+  },
+  {
+   "lens": "sigma-23mm-f1-4",
+   "satici": "Ak Elektronik",
+   "p": 29120,
+   "stok": true
+  },
+  {
+   "lens": "sigma-100-400mm-f5-6-3",
+   "satici": "Ak Elektronik",
+   "p": 51415,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-33mm-f1-2",
+   "satici": "Foto Zeynep",
+   "p": 20772,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-56mm-f1-2",
+   "satici": "ErDijital",
+   "p": 21369,
+   "stok": true
+  },
+  {
+   "lens": "sirui-sniper-56mm-f1-2",
+   "satici": "Fotokolik",
+   "p": 20336,
    "stok": false
   }
  ]
