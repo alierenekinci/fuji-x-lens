@@ -757,5 +757,35 @@
   "satici": "Fotokolik",
   "url": "https://www.fotokolik.com/sirui-sniper-56mm-f1.2-autofocus-lens-fujifilm-x-black",
   "yetkili": false
+ },
+ {
+  "lens": "yongnuo-50mm-f1-8-da-dsm",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/yongnuo-50mm-f/18x-da-dsm-fujifilm-x-mount-uyumlu-otofokus-prime-lens",
+  "yetkili": true
+ },
+ {
+  "lens": "yongnuo-50mm-f1-8-da-dsm-pro",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/yongnuo-50mm-f/18x-da-dsm-pro-fujifilm-x-mount-uyumlu-otofokus-prime-lens",
+  "yetkili": true
+ },
+ {
+  "lens": "samyang-8mm-f2-8-ii-balikgozu-mf",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/samyang-8mm-f-2-8-umc-fisheye-lens-fujifilm-x-uyumlu",
+  "yetkili": true
+ },
+ {
+  "lens": "samyang-21mm-f1-4-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/samyang-21mm-f1.4-ed-as-umc-cs-lens-fuji-x",
+  "yetkili": false
+ },
+ {
+  "lens": "samyang-16mm-f2-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/samyang-16mm-f2.0-ed-as-umc-cs-lens-fuji-x",
+  "yetkili": false
  }
 ]
