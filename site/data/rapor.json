@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-19T11:54:40.465Z",
+ "calisma": "2026-12-19T20:13:54.542Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -196,8 +196,7 @@
   {
    "lens": "sirui-aurora-35mm-f1-4",
    "satici": "ErDijital",
-   "p": 35434,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "fujifilm-xc-50-230mm-f4-5-6-7",
@@ -622,14 +621,12 @@
   {
    "lens": "viltrox-90mm-f2-2-evo",
    "satici": "Nova Fotoğraf",
-   "p": 18499,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "viltrox-90mm-f2-2-evo",
    "satici": "Tripodfoto",
-   "p": 18499,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "viltrox-90mm-f2-2-evo",
@@ -646,14 +643,12 @@
   {
    "lens": "sirui-sniper-75mm-f1-2",
    "satici": "Ak Elektronik",
-   "p": 22237,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sirui-sniper-75mm-f1-2",
    "satici": "ErDijital",
-   "p": 23817,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "tamron-11-20mm-f2-8",
@@ -700,8 +695,7 @@
   {
    "lens": "sirui-sniper-56mm-f1-2",
    "satici": "ErDijital",
-   "p": 21369,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sirui-sniper-56mm-f1-2",
