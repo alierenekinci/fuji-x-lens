@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-18T21:06:04.935Z",
+ "calisma": "2026-12-19T00:26:12.115Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -196,7 +196,8 @@
   {
    "lens": "sirui-aurora-35mm-f1-4",
    "satici": "ErDijital",
-   "hata": "The operation was aborted due to timeout"
+   "p": 35434,
+   "stok": true
   },
   {
    "lens": "fujifilm-xc-50-230mm-f4-5-6-7",
@@ -489,7 +490,7 @@
   {
    "lens": "7artisans-10mm-f3-5-mf",
    "satici": "Klasfoto",
-   "p": 5999,
+   "p": 6250,
    "stok": true
   },
   {
@@ -501,8 +502,8 @@
   {
    "lens": "7artisans-af-35mm-f1-4",
    "satici": "Klasfoto",
-   "p": 8999,
-   "stok": false
+   "p": 9750,
+   "stok": true
   },
   {
    "lens": "7artisans-50mm-f1-4-tilt-shift-mf",
@@ -651,7 +652,8 @@
   {
    "lens": "sirui-sniper-75mm-f1-2",
    "satici": "ErDijital",
-   "hata": "The operation was aborted due to timeout"
+   "p": 23817,
+   "stok": true
   },
   {
    "lens": "tamron-11-20mm-f2-8",
@@ -698,12 +700,43 @@
   {
    "lens": "sirui-sniper-56mm-f1-2",
    "satici": "ErDijital",
-   "hata": "The operation was aborted due to timeout"
+   "p": 21369,
+   "stok": true
   },
   {
    "lens": "sirui-sniper-56mm-f1-2",
    "satici": "Fotokolik",
    "p": 20336,
+   "stok": false
+  },
+  {
+   "lens": "yongnuo-50mm-f1-8-da-dsm",
+   "satici": "Fotografium",
+   "p": 9899,
+   "stok": true
+  },
+  {
+   "lens": "yongnuo-50mm-f1-8-da-dsm-pro",
+   "satici": "Fotografium",
+   "p": 18699,
+   "stok": true
+  },
+  {
+   "lens": "samyang-8mm-f2-8-ii-balikgozu-mf",
+   "satici": "Nova Fotoğraf",
+   "p": 21858,
+   "stok": true
+  },
+  {
+   "lens": "samyang-21mm-f1-4-mf",
+   "satici": "Fotokolik",
+   "p": 15122,
+   "stok": false
+  },
+  {
+   "lens": "samyang-16mm-f2-mf",
+   "satici": "Fotokolik",
+   "p": 13334,
    "stok": false
   }
  ]
