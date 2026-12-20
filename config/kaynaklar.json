@@ -787,5 +787,41 @@
   "satici": "Fotokolik",
   "url": "https://www.fotokolik.com/samyang-16mm-f2.0-ed-as-umc-cs-lens-fuji-x",
   "yetkili": false
+ },
+ {
+  "lens": "samyang-35mm-f1-2-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/samyang-35mm-f1.2-ed-as-umc-cs-lens-fuji-x",
+  "yetkili": false
+ },
+ {
+  "lens": "samyang-50mm-f1-2-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/samyang-50mm-f1.2-as-umc-cs-lens-fuji-x",
+  "yetkili": false
+ },
+ {
+  "lens": "samyang-100mm-f2-8-makro-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/samyang-100mm-f2.8-macro-lens-fuji-x",
+  "yetkili": false
+ },
+ {
+  "lens": "7artisans-7-5mm-f2-8-ii-balikgozu-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-75mm-f28-mark-ii-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-18mm-f6-3-ii-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-18mm-f63-mark-ii-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-24mm-f1-4-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-24mm-f14-lens-fujifilm-x",
+  "yetkili": true
  }
 ]
