@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-20T00:26:17.786Z",
+ "calisma": "2026-12-20T12:00:21.554Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -430,17 +430,20 @@
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nartaş",
-   "hata": "robots.txt okunamadı"
+   "p": 26536,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nartaş",
-   "hata": "robots.txt okunamadı"
+   "p": 23582,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-56mm-f1-4",
    "satici": "Nartaş",
-   "hata": "robots.txt okunamadı"
+   "p": 22856,
+   "stok": true
   },
   {
    "lens": "7artisans-4mm-f2-8-balikgozu-mf",
