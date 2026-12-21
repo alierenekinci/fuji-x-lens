@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-20T20:33:45.779Z",
+ "calisma": "2026-12-21T00:25:31.224Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -774,6 +774,60 @@
    "satici": "Fotografium",
    "p": 5500,
    "stok": false
+  },
+  {
+   "lens": "7artisans-25mm-f0-95-mf",
+   "satici": "Fotografium",
+   "p": 12500,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-25mm-f0-95-mf",
+   "satici": "Tripodfoto",
+   "p": 16500,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-25mm-f1-8-mf",
+   "satici": "Fotografium",
+   "p": 4900,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-25mm-f1-8-mf",
+   "satici": "Tripodfoto",
+   "p": 5398,
+   "stok": false
+  },
+  {
+   "lens": "7artisans-35mm-f0-95-mf",
+   "satici": "Fotografium",
+   "p": 13599,
+   "stok": true
+  },
+  {
+   "lens": "7artisans-60mm-f2-8-ii-makro-mf",
+   "satici": "Fotografium",
+   "p": 11750,
+   "stok": false
+  },
+  {
+   "lens": "ttartisan-7-5mm-f2-balikgozu-mf",
+   "satici": "Ak Elektronik",
+   "p": 9270,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-10mm-f2-mf",
+   "satici": "Ak Elektronik",
+   "p": 11742,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-25mm-f2-mf",
+   "satici": "Ak Elektronik",
+   "p": 5253,
+   "stok": true
   }
  ]
 }
