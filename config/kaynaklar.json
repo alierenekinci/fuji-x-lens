@@ -823,5 +823,59 @@
   "satici": "Fotografium",
   "url": "https://fotografium.com/7artisans-24mm-f14-lens-fujifilm-x",
   "yetkili": true
+ },
+ {
+  "lens": "7artisans-25mm-f0-95-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-25mm-f095-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-25mm-f0-95-mf",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/7artisans-25mm-f0-95-fujifilm-x-25108",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-25mm-f1-8-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-25mm-f18-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-25mm-f1-8-mf",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/7artisans-25mm-f1-8-aps-c-manuel-lens-fujifilm-x-10346",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-35mm-f0-95-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-35mm-f095-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "7artisans-60mm-f2-8-ii-makro-mf",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/7artisans-60mm-f28-mark-ii-macro-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-7-5mm-f2-balikgozu-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-7-5mm-f2-fisheye-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-10mm-f2-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-10mm-f2-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-25mm-f2-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-25mm-f2-lens-fujifilm-x-mount",
+  "yetkili": true
  }
 ]
