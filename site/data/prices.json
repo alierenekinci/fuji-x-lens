@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-21T00:25:31.224Z",
+ "guncel": "2026-12-21T14:58:19.135Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -378,7 +378,7 @@
    },
    {
     "s": "Nova Fotoğraf",
-    "p": 33806,
+    "p": 33938,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -396,7 +396,7 @@
   "sirui-sniper-16mm-f1-2": [
    {
     "s": "Tripodfoto",
-    "p": 20171,
+    "p": 20217,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -438,7 +438,7 @@
   "sirui-sniper-23-33-56mm-f1-2-set": [
    {
     "s": "Tripodfoto",
-    "p": 52026,
+    "p": 52144,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -710,7 +710,7 @@
   "samyang-af-12mm-f2": [
    {
     "s": "Fotografium",
-    "p": 30743,
+    "p": 30813,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -735,7 +735,7 @@
   "samyang-af-75mm-f1-8": [
    {
     "s": "Nova Fotoğraf",
-    "p": 29702,
+    "p": 29818,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1232,7 +1232,7 @@
   "ttartisan-af-35mm-f1-8-ii": [
    {
     "s": "Nova Fotoğraf",
-    "p": 9234,
+    "p": 9270,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -1294,7 +1294,7 @@
    },
    {
     "s": "Fotokolik",
-    "p": 28172,
+    "p": 28287,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1303,7 +1303,7 @@
    },
    {
     "s": "Nova Fotoğraf",
-    "p": 32595,
+    "p": 32722,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -1323,7 +1323,7 @@
    },
    {
     "s": "Nova Fotoğraf",
-    "p": 36727,
+    "p": 36870,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -1502,7 +1502,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 28690,
+    "p": 28755,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -1544,7 +1544,7 @@
    },
    {
     "s": "Fotokolik",
-    "p": 20336,
+    "p": 20419,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1577,7 +1577,7 @@
   "samyang-8mm-f2-8-ii-balikgozu-mf": [
    {
     "s": "Nova Fotoğraf",
-    "p": 21858,
+    "p": 21944,
     "y": true,
     "on": "2026-12-21",
     "oto": true,
@@ -1588,7 +1588,7 @@
   "samyang-21mm-f1-4-mf": [
    {
     "s": "Fotokolik",
-    "p": 15122,
+    "p": 15184,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1599,7 +1599,7 @@
   "samyang-16mm-f2-mf": [
    {
     "s": "Fotokolik",
-    "p": 13334,
+    "p": 13389,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1610,7 +1610,7 @@
   "samyang-35mm-f1-2-mf": [
    {
     "s": "Fotokolik",
-    "p": 15327,
+    "p": 15390,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1621,7 +1621,7 @@
   "samyang-50mm-f1-2-mf": [
    {
     "s": "Fotokolik",
-    "p": 16655,
+    "p": 16723,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
@@ -1632,7 +1632,7 @@
   "samyang-100mm-f2-8-makro-mf": [
    {
     "s": "Fotokolik",
-    "p": 27179,
+    "p": 27291,
     "y": false,
     "on": "2026-12-21",
     "oto": true,
