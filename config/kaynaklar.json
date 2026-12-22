@@ -877,5 +877,47 @@
   "satici": "Ak Elektronik",
   "url": "https://www.akelektronik.com/urun/ttartisan-25mm-f2-lens-fujifilm-x-mount",
   "yetkili": true
+ },
+ {
+  "lens": "ttartisan-40mm-f2-8-makro-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-40mm-f-2-8-macro-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-40mm-f2-8-makro-mf",
+  "satici": "Nova Fotoğraf",
+  "url": "https://www.novafotograf.com/urun/ttartisan-aps-c-40mm-f2-8-macro-lens-fuji-x-siyah",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-50mm-f1-2-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-50mm-f1-2-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-50mm-f2-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-50mm-f2-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-100mm-f2-8-makro-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-100mm-f2-8-macro-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "ttartisan-500mm-f6-3-mf",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/ttartisan-500mm-f6-3-lens-fujifilm-x-mount",
+  "yetkili": true
+ },
+ {
+  "lens": "voigtlander-color-skopar-18mm-f2-8",
+  "satici": "ErDijital",
+  "url": "https://www.erdijital.com/urun/voigtlander-lens-f2-8-18mm-x-mount-color-skopar-b",
+  "yetkili": false
  }
 ]
