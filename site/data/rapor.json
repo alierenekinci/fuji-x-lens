@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-21T23:32:15.939Z",
+ "calisma": "2026-12-22T00:26:20.549Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -430,17 +430,20 @@
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 26536,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 23582,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-56mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 22856,
+   "stok": true
   },
   {
    "lens": "7artisans-4mm-f2-8-balikgozu-mf",
@@ -825,6 +828,48 @@
    "satici": "Ak Elektronik",
    "p": 5253,
    "stok": true
+  },
+  {
+   "lens": "ttartisan-40mm-f2-8-makro-mf",
+   "satici": "Ak Elektronik",
+   "p": 8652,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-40mm-f2-8-makro-mf",
+   "satici": "Nova Fotoğraf",
+   "p": 8652,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-50mm-f1-2-mf",
+   "satici": "Ak Elektronik",
+   "p": 6180,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-50mm-f2-mf",
+   "satici": "Ak Elektronik",
+   "p": 5871,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-100mm-f2-8-makro-mf",
+   "satici": "Ak Elektronik",
+   "p": 23175,
+   "stok": true
+  },
+  {
+   "lens": "ttartisan-500mm-f6-3-mf",
+   "satici": "Ak Elektronik",
+   "p": 24720,
+   "stok": true
+  },
+  {
+   "lens": "voigtlander-color-skopar-18mm-f2-8",
+   "satici": "ErDijital",
+   "p": 36669,
+   "stok": false
   }
  ]
 }
