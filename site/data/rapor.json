@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-22T21:54:01.892Z",
+ "calisma": "2026-12-23T13:36:58.868Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -88,13 +88,13 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52170,
+   "p": 52196,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20228,
+   "p": 20237,
    "stok": true
   },
   {
@@ -166,7 +166,7 @@
   {
    "lens": "tamron-17-70mm-f2-8",
    "satici": "Fotografium",
-   "p": 41999,
+   "p": 42999,
    "stok": true
   },
   {
@@ -352,8 +352,7 @@
   {
    "lens": "fujifilm-xf-35mm-f1-4",
    "satici": "Fujifilm Shop",
-   "p": 34999,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "viltrox-56mm-f1-2-pro",
@@ -430,17 +429,20 @@
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 26536,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 23582,
+   "stok": true
   },
   {
    "lens": "tokina-atx-m-56mm-f1-4",
    "satici": "Nartaş",
-   "hata": "fiyat bulunamadı"
+   "p": 22856,
+   "stok": true
   },
   {
    "lens": "7artisans-4mm-f2-8-balikgozu-mf",
@@ -866,6 +868,72 @@
    "lens": "voigtlander-color-skopar-18mm-f2-8",
    "satici": "ErDijital",
    "p": 36669,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-nokton-23mm-f1-2",
+   "satici": "Fotografium",
+   "p": 41122,
+   "stok": true
+  },
+  {
+   "lens": "voigtlander-ultron-27mm-f2",
+   "satici": "Fotografium",
+   "p": 35975,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-nokton-35mm-f0-9",
+   "satici": "ErDijital",
+   "p": 79509,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-nokton-35mm-f1-2",
+   "satici": "Fotografium",
+   "p": 40093,
+   "stok": true
+  },
+  {
+   "lens": "voigtlander-nokton-35mm-f1-2",
+   "satici": "Fotokolik",
+   "p": 34713,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+   "satici": "Fotografium",
+   "p": 43181,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+   "satici": "ErDijital",
+   "p": 42789,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+   "satici": "Fotokolik",
+   "p": 39672,
+   "stok": false
+  },
+  {
+   "lens": "voigtlander-nokton-50mm-f1-2",
+   "satici": "Fotografium",
+   "p": 43181,
+   "stok": true
+  },
+  {
+   "lens": "laowa-4mm-f2-8-balikgozu",
+   "satici": "Fotografium",
+   "p": 18013,
+   "stok": false
+  },
+  {
+   "lens": "laowa-65mm-f2-8-2x-makro",
+   "satici": "Fotografium",
+   "p": 29594,
    "stok": false
   }
  ]
