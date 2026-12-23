@@ -919,5 +919,71 @@
   "satici": "ErDijital",
   "url": "https://www.erdijital.com/urun/voigtlander-lens-f2-8-18mm-x-mount-color-skopar-b",
   "yetkili": false
+ },
+ {
+  "lens": "voigtlander-nokton-23mm-f1-2",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/23mm-x-mount-nokton",
+  "yetkili": true
+ },
+ {
+  "lens": "voigtlander-ultron-27mm-f2",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f20/27mm-x-mount-ultron-s",
+  "yetkili": true
+ },
+ {
+  "lens": "voigtlander-nokton-35mm-f0-9",
+  "satici": "ErDijital",
+  "url": "https://www.erdijital.com/urun/voigtlander-lens-f0-9-35mm-x-mount-nokton",
+  "yetkili": false
+ },
+ {
+  "lens": "voigtlander-nokton-35mm-f1-2",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/35mm-x-mount-nokton",
+  "yetkili": true
+ },
+ {
+  "lens": "voigtlander-nokton-35mm-f1-2",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/voigtlander-nokton-35mm-f1.2-x-lens-fujifilm-x",
+  "yetkili": false
+ },
+ {
+  "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f20/35mm-x-mount-macro-apo-ultron",
+  "yetkili": true
+ },
+ {
+  "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+  "satici": "ErDijital",
+  "url": "https://www.erdijital.com/urun/voigtlander-lens-f2-0-35mm-x-mount-macro-apo-ultron",
+  "yetkili": false
+ },
+ {
+  "lens": "voigtlander-apo-ultron-35mm-f2-makro",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/voigtlander-macro-apo-ultron-35mm-f2-lens-for-fujifilm-x-mount",
+  "yetkili": false
+ },
+ {
+  "lens": "voigtlander-nokton-50mm-f1-2",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/50mm-x-mount-nokton",
+  "yetkili": true
+ },
+ {
+  "lens": "laowa-4mm-f2-8-balikgozu",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/laowa-4mm-f/28-fisheye-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "laowa-65mm-f2-8-2x-makro",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/laowa-65mm-f/28-2x-ultra-makro-lens-fujifilm-x",
+  "yetkili": true
  }
 ]
