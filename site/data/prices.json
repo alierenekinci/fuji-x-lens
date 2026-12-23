@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-23T13:36:58.868Z",
+ "guncel": "2026-12-23T21:54:39.032Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -674,7 +674,7 @@
    },
    {
     "s": "Nova Fotoğraf",
-    "p": 39799,
+    "p": 42999,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -710,7 +710,7 @@
   "samyang-af-12mm-f2": [
    {
     "s": "Fotografium",
-    "p": 30829,
+    "p": 30844,
     "y": false,
     "on": "2026-12-23",
     "oto": true,
@@ -1502,7 +1502,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 28770,
+    "p": 28784,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1846,7 +1846,7 @@
   "voigtlander-nokton-23mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 41122,
+    "p": 41142,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1857,7 +1857,7 @@
   "voigtlander-ultron-27mm-f2": [
    {
     "s": "Fotografium",
-    "p": 35975,
+    "p": 35993,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1879,7 +1879,7 @@
   "voigtlander-nokton-35mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 40093,
+    "p": 40112,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1917,7 +1917,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 43181,
+    "p": 43202,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1928,7 +1928,7 @@
   "voigtlander-nokton-50mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 43181,
+    "p": 43202,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1939,7 +1939,7 @@
   "laowa-4mm-f2-8-balikgozu": [
    {
     "s": "Fotografium",
-    "p": 18013,
+    "p": 18022,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
@@ -1950,7 +1950,7 @@
   "laowa-65mm-f2-8-2x-makro": [
    {
     "s": "Fotografium",
-    "p": 29594,
+    "p": 29608,
     "y": true,
     "on": "2026-12-23",
     "oto": true,
