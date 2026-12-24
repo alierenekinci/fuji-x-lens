@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-24T01:13:12.750Z",
+ "calisma": "2026-12-24T13:42:41.586Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -88,13 +88,13 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52088,
+   "p": 52211,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20196,
+   "p": 20243,
    "stok": true
   },
   {
@@ -184,7 +184,7 @@
   {
    "lens": "samyang-af-12mm-f2",
    "satici": "Fotografium",
-   "p": 30844,
+   "p": 31152,
    "stok": true
   },
   {
@@ -669,7 +669,7 @@
   {
    "lens": "sigma-23mm-f1-4",
    "satici": "Fotografium",
-   "p": 28784,
+   "p": 29072,
    "stok": false
   },
   {
@@ -873,13 +873,13 @@
   {
    "lens": "voigtlander-nokton-23mm-f1-2",
    "satici": "Fotografium",
-   "p": 41142,
+   "p": 41553,
    "stok": true
   },
   {
    "lens": "voigtlander-ultron-27mm-f2",
    "satici": "Fotografium",
-   "p": 35993,
+   "p": 36353,
    "stok": false
   },
   {
@@ -891,7 +891,7 @@
   {
    "lens": "voigtlander-nokton-35mm-f1-2",
    "satici": "Fotografium",
-   "p": 40112,
+   "p": 40513,
    "stok": true
   },
   {
@@ -903,7 +903,7 @@
   {
    "lens": "voigtlander-apo-ultron-35mm-f2-makro",
    "satici": "Fotografium",
-   "p": 43202,
+   "p": 43634,
    "stok": false
   },
   {
@@ -921,19 +921,19 @@
   {
    "lens": "voigtlander-nokton-50mm-f1-2",
    "satici": "Fotografium",
-   "p": 43202,
+   "p": 43634,
    "stok": true
   },
   {
    "lens": "laowa-4mm-f2-8-balikgozu",
    "satici": "Fotografium",
-   "p": 18022,
+   "p": 18202,
    "stok": false
   },
   {
    "lens": "laowa-65mm-f2-8-2x-makro",
    "satici": "Fotografium",
-   "p": 29608,
+   "p": 29904,
    "stok": false
   },
   {
