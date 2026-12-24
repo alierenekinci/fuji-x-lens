@@ -32,7 +32,7 @@ const L=data.L,byId=new Map(L.map(l=>[l.id,l]));bindPhotos(L);
 const deger=v=>{const x=5000*50**(v/100),a=x<20000?500:x<60000?1000:5000;return Math.round(x/a)*a},konum=t=>Math.round(Math.log(t/5000)/Math.log(50)*100);
 let S={butce:35000,isler:['Sokak ve günlük','Portre'],elde:[],af:true,hafif:false};
 const temiz=o=>({butce:Math.min(250000,Math.max(5000,+o.butce||35000)),isler:(o.isler||[]).filter(x=>GOALS.includes(x)).slice(0,4),elde:(o.elde||[]).filter(x=>byId.has(x)).slice(0,8),af:o.af!==false&&o.af!=='0',hafif:o.hafif===true||o.hafif==='1'});
-{const h=new URLSearchParams(location.hash.slice(1));if([...h].length)S=temiz({butce:h.get('b'),isler:h.get('i')?.split(',')||[],elde:h.get('e')?.split(',')||[],af:h.get('af'),hafif:h.get('hf')});else{try{const o=JSON.parse(localStorage.getItem('fujix-oneri')||'null');if(o)S=temiz(o)}catch{}}}
+{const h=new URLSearchParams(location.hash.slice(1));if([...h].length)S=temiz({butce:h.get('b'),isler:h.get('i')?.split('|')||[],elde:h.get('e')?.split(',')||[],af:h.get('af'),hafif:h.get('hf')});else{try{const o=JSON.parse(localStorage.getItem('fujix-oneri')||'null');if(o)S=temiz(o)}catch{}}}
 $('elde').innerHTML='<option value="">Lens ekle</option>'+[...new Set(L.map(l=>l.b))].map(b=>`<optgroup label="${esc(b)}">${L.filter(l=>l.b===b&&!l.set&&!l.soon).sort((x,y)=>x.a-y.a||x.z-y.z).map(l=>`<option value="${l.id}">${esc(l.full)}</option>`).join('')}</optgroup>`).join('');
 $('butce').value=konum(S.butce);
 function ciz(){
@@ -40,7 +40,7 @@ function ciz(){
  $('butceT').textContent=tl(S.butce);$('af').setAttribute('aria-pressed',S.af);$('hafif').setAttribute('aria-pressed',S.hafif);
  $('eldeL').innerHTML=S.elde.map(i=>`<button type="button" data-cik="${i}" aria-label="${esc(byId.get(i).full)}: çıkar">${esc(byId.get(i).full)} ×</button>`).join('');
  try{localStorage.setItem('fujix-oneri',JSON.stringify(S))}catch{}
- history.replaceState(null,'','#'+new URLSearchParams({b:S.butce,i:S.isler.join(','),e:S.elde.join(','),af:S.af?'1':'0',hf:S.hafif?'1':'0'}));
+ history.replaceState(null,'','#'+new URLSearchParams({b:S.butce,i:S.isler.join('|'),e:S.elde.join(','),af:S.af?'1':'0',hf:S.hafif?'1':'0'}));
  // Yanına ne alınır
  const y=$('yan');y.hidden=!S.elde.length;
  y.innerHTML=S.elde.map(i=>{const l=byId.get(i),p=pairs(l,L).filter(x=>!S.elde.includes(x.l.id));return p.length?`<div><h2>${esc(l.full)} yanına</h2><div class="minis" style="margin-top:12px">${p.map(x=>mini(x.l,{...x,link:'./'})).join('')}</div></div>`:''}).join('');
