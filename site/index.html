@@ -1,234 +1,20 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <title>Fuji X lens rehberi</title>
-<meta name="description" content="Türkiye'de satılan Fujifilm X uyumlu lenslerin rehberi ve fiyat karşılaştırması. Odak aralığı ve diyaframa göre lens matrisi, filtreler, satıcı fiyatları ve fiyat geçmişi.">
+<meta name="description" content="Türkiye'de satılan Fujifilm X uyumlu lensler: tüm teknik özellikler, inceleme özetleri, satıcı fiyatları, gerçek indirimler ve yanına ne alınır önerileri.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#F3F4F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<style>
-:root{
- color-scheme:light dark;
- --paper:light-dark(#F3F4F2,#141619);
- --surface:light-dark(#FFFFFF,#1C1F23);
- --ink:light-dark(#1A1D21,#ECEEF0);
- --muted:light-dark(#5E646B,#9AA1A9);
- --line:light-dark(#D8DBDD,#2E3238);
- --violet:light-dark(#4B32C3,#9C8BFF);
- --violet-ink:light-dark(#FFFFFF,#141619);
- --green:light-dark(#0E7C5A,#3FC79A);
- --wide:"Archivo",system-ui,sans-serif;
- --r-s:4px;--r-m:10px;--r-l:16px;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--wide);overflow-x:clip}
-h1,h2,h3,h4,p{margin:0}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer;background:none;border:0;padding:0}
-a{color:inherit;text-underline-offset:3px}
-:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.x{font-stretch:125%}
-.num{font-stretch:112%;font-variant-numeric:tabular-nums;font-weight:700}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
-/* Üst kısım */
-.site{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1320px;margin:auto;padding:14px max(4vw,16px)}
-.mark{font-stretch:125%;font-weight:800;font-size:15px;text-decoration:none;letter-spacing:-.01em}
-.mine{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:600;font-size:15px}
-.mine b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--violet);color:var(--violet-ink);font-size:13px;font-stretch:112%}
-.mine b:empty{display:none}
-.intro{max-width:1320px;margin:auto;padding:8px max(4vw,16px) 20px}
-h1{font-stretch:125%;font-weight:800;font-size:clamp(32px,6.2vw,62px);line-height:.98;letter-spacing:-.025em;max-width:16ch;text-wrap:balance}
-#stats{margin-top:14px;color:var(--muted);max-width:52ch;font-size:16px}
-@media(min-width:1000px){.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end;padding-bottom:28px}h1{font-size:clamp(40px,4.4vw,58px)}#stats{margin:0 0 6px}}
-
-/* Yerleşim */
-.layout{display:grid;gap:28px;max-width:1320px;margin:auto;padding:0 max(4vw,16px) 40px}
-@media(min-width:1000px){.layout{grid-template-columns:368px minmax(0,1fr);gap:40px;align-items:start}.side{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;scrollbar-width:thin;padding-bottom:16px}}
-
-/* Lens matrisi */
-.mxbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:18px 16px 14px}
-.mxbox h2{font-stretch:125%;font-weight:750;font-size:19px;letter-spacing:-.01em}
-.mxbox .hint{color:var(--muted);font-size:14px;margin-top:4px}
-.mx{width:100%;border-collapse:separate;border-spacing:3px;margin:14px -3px 0;table-layout:fixed}
-.mx th,.mx td{padding:0}
-.mx thead th{vertical-align:bottom}
-.mx th:first-child{width:66px}
-.mx thead button{display:block;width:100%;min-height:44px;padding:4px 2px 6px;border-radius:var(--r-s);font-size:12px;font-weight:650;line-height:1.15;text-align:center}
-.mx thead button small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:2px}
-.mx tbody th button{display:block;width:100%;height:100%;min-height:52px;padding:0 2px 0 4px;border-radius:var(--r-s);font-size:12px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;text-align:left;font-variant-numeric:tabular-nums}
-.mx [aria-pressed=true]:not(.cell){background:var(--ink);color:var(--paper)}
-.mx [aria-pressed=true]:not(.cell) small{color:inherit}
-.cell{--k:0;display:grid;place-content:center;gap:1px;width:100%;min-height:52px;border-radius:var(--r-s);
- background:color-mix(in oklab,var(--violet) calc(var(--k) * 78% + 6%),var(--surface));text-align:center;line-height:1.1;transition:box-shadow .15s}
-.cell b{font-stretch:112%;font-size:18px;font-weight:750;font-variant-numeric:tabular-nums}
-.cell small{font-size:10.5px;opacity:.85;white-space:nowrap}
-.cell.dk{color:var(--violet-ink)}
-.cell:disabled{background:none;border:1px dashed var(--line);color:var(--muted);cursor:default}
-.mx.sel .cell:not(.in):not(:disabled){opacity:.32}
-.cell[aria-pressed=true],.mx.sel .cell.in{box-shadow:0 0 0 2px var(--ink)}
-.mxfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:10px;font-size:13px;color:var(--muted)}
-#mxgo{min-height:40px;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-size:14px}
-@media(min-width:1000px){#mxgo{display:none}}
-
-/* Filtreler */
-.flt{margin-top:22px}
-.flt .fh,.flt .ff{display:none}
-.flt fieldset{border:0;margin:0 0 20px;padding:0}
-.flt legend{font-weight:650;font-size:15px;padding:0;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button,.use button{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;white-space:nowrap}
-.chips button small,.use button small{color:var(--muted);font-stretch:112%;font-variant-numeric:tabular-nums}
-.chips [aria-pressed=true],.use [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.chips [aria-pressed=true] small,.use [aria-pressed=true] small{color:inherit;opacity:.75}
-.sub{margin-top:10px;padding-left:12px;border-left:2px solid var(--line)}.sub:empty{display:none}.sub p{font-size:13px;color:var(--muted);margin:6px 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two label{font-size:13px;color:var(--muted)}
-.two input,.tools input,select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);padding:0 12px;font-size:16px}
-.two input{margin-top:3px}
-@media(max-width:999px){
- .flt{display:none}
- .flt.open{display:flex;flex-direction:column;position:fixed;inset:0;z-index:30;margin:0;background:var(--paper)}
- .flt.open .fh{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line)}
- .flt.open .fh h2{font-stretch:125%;font-size:19px;font-weight:750}
- .flt.open .fb{flex:1;overflow:auto;padding:18px 16px 8px}
- .flt.open .ff{display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--surface)}
- .ff button{min-height:48px;border-radius:var(--r-m);font-weight:650;padding:0 16px}
- #fclr{border:1px solid var(--line)}#fgo{flex:1;background:var(--violet);color:var(--violet-ink)}
- .fh button{min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-weight:600}
-}
-
-/* Liste üst araçları */
-.tools{position:sticky;top:0;z-index:10;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px 0;background:var(--paper)}
-.tools input{border-radius:999px;padding:0 18px}
-#ft{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600}
-#ft b{font-stretch:112%}
-@media(min-width:1000px){#ft{display:none}.tools{grid-template-columns:1fr}}
-.use{display:flex;gap:6px;overflow-x:auto;margin:4px -16px 0;padding:0 16px 4px;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
-.use button{flex:none}.use::-webkit-scrollbar{display:none}
-@media(min-width:1000px){.use{flex-wrap:wrap;margin:4px 0 0;padding:0;mask-image:none}}
-#on{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}#on:empty{display:none}
-#on button{min-height:34px;padding:0 12px;border-radius:999px;background:color-mix(in oklab,var(--violet) 14%,var(--surface));color:var(--ink);font-size:14px}
-#on .clr{background:none;text-decoration:underline;color:var(--muted)}
-.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 6px}
-.seg{display:inline-flex;padding:3px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
-.seg button{min-height:36px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted)}
-.seg button small{font-stretch:112%;font-variant-numeric:tabular-nums;margin-left:4px;font-weight:500}
-.seg [aria-checked=true]{background:var(--ink);color:var(--paper)}
-.sorts{display:flex;gap:8px}.sorts label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
-.sorts select{min-height:38px;width:auto;padding:0 8px;font-size:14px;color:var(--ink)}
-#count{font-size:15px;color:var(--muted);margin-bottom:12px}
-
-/* Öneri ve fırsat şeridi */
-.strip{margin:22px 0 8px}
-.strip h2{font-stretch:125%;font-weight:750;font-size:19px;letter-spacing:-.01em}
-.strip p.sm{margin-top:2px}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:10px;overflow-x:auto;margin:12px -16px 0;padding:0 16px 4px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-@media(min-width:1000px){.rail{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin:12px 0 0;padding:0}}
-.pick{display:grid;gap:4px;align-content:start;text-align:left;padding:14px;border-radius:var(--r-m);background:var(--surface);border:1px solid var(--line)}
-.pick:hover{border-color:var(--violet)}
-.pick .why{font-size:13px;color:var(--muted)}
-.pick .num{font-size:19px}
-.deal .pick{border-color:var(--green)}.deal .pick .num{color:var(--green)}
-
-/* Kartlar */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:10px}
-.card{position:relative;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);transition:border-color .15s}
-.card:hover{border-color:color-mix(in oklab,var(--violet) 60%,var(--line))}
-.card.np{background:transparent}
-.card h3{font-size:18px;font-weight:650;line-height:1.2;letter-spacing:-.005em}
-.card h3 button{text-align:left}
-.card h3 button::after{content:"";position:absolute;inset:0;border-radius:var(--r-l)}
-.card h3 .br{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-bottom:2px}
-.kindl{font-size:13px;color:var(--muted);margin-top:-4px}
-.tags{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
-.tags li{padding:2px 7px;border-radius:var(--r-s);background:var(--paper);font-size:12.5px;font-stretch:112%;font-variant-numeric:tabular-nums;font-weight:600;color:var(--muted)}
-.tags li.hl{color:var(--ink)}.sb .tags li{background:var(--surface);border:1px solid var(--line)}
-.tags li.old{background:none;border:1px solid var(--line)}
-.buy{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
-.buy .num{font-size:23px;line-height:1.05}
-.buy .at{font-size:13px;color:var(--muted);margin-top:3px}
-.ok{color:var(--green);font-weight:600}
-.buy .none{font-size:14px;color:var(--muted)}
-.add{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:var(--surface)}
-.add svg{width:14px;height:14px}
-.add[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:var(--violet-ink)}
-.card.flash{border-color:var(--violet);box-shadow:0 0 0 2px var(--violet)}
-.grp{display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%;margin:26px 0 10px;padding:6px 0;border-bottom:1px solid var(--ink);text-align:left}
-.grp span{font-stretch:125%;font-weight:750;font-size:18px}
-.grp small{font-size:13px;color:var(--muted);white-space:nowrap}
-#more{display:block;width:100%;min-height:50px;margin-top:16px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);font-weight:600}
-#more[hidden]{display:none}
-.empty{padding:36px 20px;text-align:center;border:1px dashed var(--line);border-radius:var(--r-l)}
-.empty p{color:var(--muted);margin:6px auto 14px;max-width:40ch}
-.empty button{min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600}
-
-/* Alt çubuk */
-#bar{position:sticky;bottom:0;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper)}
-#bar[hidden]{display:none}
-#bar .num{font-size:20px}
-#bar span{font-size:14px}
-#bar button{min-height:44px;padding:0 18px;border-radius:999px;background:var(--paper);color:var(--ink);font-weight:650}
-
-/* Diyaloglar */
-dialog{border:0;padding:0;background:var(--paper);color:var(--ink);max-height:100dvh;max-width:100vw}
-dialog::backdrop{background:rgb(10 12 14/.55)}
-.sheet{width:min(680px,100vw);height:100dvh;margin:0 0 0 auto;border-radius:0}
-@media(max-width:699px){.sheet{height:92dvh;margin:auto 0 0;border-radius:var(--r-l) var(--r-l) 0 0}}
-.sh{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
-.sh h2{font-stretch:125%;font-weight:750;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.close{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font-weight:600;background:var(--surface)}
-.sb{padding:20px 18px 110px;display:grid;gap:26px}
-.sb h3{font-stretch:125%;font-weight:750;font-size:22px;line-height:1.1;letter-spacing:-.01em}
-.sb h4{font-weight:650;font-size:16px;margin-bottom:10px}
-.sm{font-size:14px;color:var(--muted)}
-.sellers{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.sellers li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
-.sellers .nm{font-weight:600}
-.sellers .meta{font-size:13px;color:var(--muted)}
-.sellers .num{font-size:19px;text-align:right}
-.sellers li.out .num{color:var(--muted);font-weight:500;text-decoration:line-through}
-.spark{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
-.spark svg{width:120px;height:26px;flex:none}
-.spec{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 20px}
-.spec div{padding:9px 0;border-bottom:1px solid var(--line)}.spec dt{font-size:13px;color:var(--muted)}.spec dd{margin:0}
-.fr,.ph{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
-figure{margin:0}.fr svg,.ph img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-m);background:var(--line)}
-figcaption{font-size:12px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
-.sfoot{position:sticky;bottom:0;display:flex;gap:10px;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line)}
-.sfoot .add{flex:1;justify-content:center;min-height:48px;font-size:15px}
-.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
-.mylist{width:min(760px,100vw);border-radius:var(--r-l)}
-@media(max-width:699px){.mylist{height:92dvh;margin:auto 0 0;border-radius:var(--r-l) var(--r-l) 0 0}}
-.mine-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.mine-rows li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.mine-rows .rm{min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--line);font-size:13px}
-.total{display:flex;justify-content:space-between;align-items:baseline;font-weight:650}
-.total .num{font-size:24px}
-.acts{display:flex;flex-wrap:wrap;gap:8px}
-.acts button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;background:var(--surface)}
-.scroll{overflow-x:auto;margin:0 -18px;padding:0 18px}
-.cmp{border-collapse:collapse;min-width:100%;font-size:14px}
-.cmp th,.cmp td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);min-width:130px}
-.cmp tbody th{color:var(--muted);font-weight:400;min-width:110px}
-.cmp thead th{font-weight:650}
-
-/* Bilgi ve alt bilgi */
-.info{max-width:1320px;margin:auto;padding:40px max(4vw,16px);border-top:1px solid var(--line)}
-.info h2{font-stretch:125%;font-weight:750;font-size:22px;margin-bottom:16px}
-.info .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 32px}
-.info p{font-size:15px;color:var(--muted);max-width:60ch}.info b{color:var(--ink);font-weight:650}
-footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14px;color:var(--muted)}
-</style></head><body>
+<link rel="stylesheet" href="stil.css?v=3"></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#5f8fb0"/><stop offset="1" stop-color="#f1cfae"/></linearGradient><symbol id="scene" viewBox="0 0 900 600" overflow="visible"><path fill="url(#sky)" d="M-50-50H950V430H-50z"/><circle cx="640" cy="250" r="34" fill="#fbe9cf"/><path fill="#a9b5bd" d="M-50 400C80 290 170 330 260 285S420 350 520 330 700 260 950 345V440H-50z"/><path fill="#3f6f88" d="M-50 385H950V650H-50z"/><path fill="#e9c9ac" opacity=".5" d="M560 392h170l-30 8h-110zM590 420h130l-20 7h-90z"/><path fill="#4b4a45" d="M300 400C350 360 400 345 450 345S560 362 620 400z"/><path fill="#363530" d="M450 345C500 345 560 362 620 400H470z"/><path fill="#f5f1ea" d="M437 346L442 290H458L463 346z"/><path fill="#cfc9bf" d="M452 290h6l5 56h-9z"/><path fill="#c9271b" d="M440.500 310h19l1.500 14h-22z"/><path fill="#26282a" d="M439 287h22v3h-22z"/><path fill="#ffdf8f" d="M443.500 277h13v10h-13z"/><path stroke="#26282a" stroke-width=".7" fill="none" d="M443.500 277v10M447.800 277v10M452.200 277v10M456.500 277v10M439 287v-4h22v4"/><path fill="#c9271b" d="M441.500 277L450 269.500 458.500 277z"/><circle cx="450" cy="268.500" r="1.100" fill="#26282a"/><path fill="#26282a" d="M446.500 300h3v5h-3zM447 331h3.500v6H447z"/><path fill="#f5f1ea" d="M150 408h62l-10 13h-42z"/><path fill="#fff" d="M182 345v60h-28zM186 360v45h22z"/><path fill="#2b3a30" d="M-50 520C120 470 260 500 400 525S760 480 950 520V650H-50z"/></symbol>
 <symbol id="i-add" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
 <symbol id="i-ok" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol></defs></svg>
 
 <header class="site">
  <a class="mark" href="./">Fuji X lens rehberi</a>
+ <nav class="nav" aria-label="Sayfalar"><a href="./" aria-current="page">Lensler</a><a href="oneri.html">Öneri</a><a href="rehber.html">Rehber</a></nav>
  <button type="button" class="mine" id="mine" aria-haspopup="dialog">Listem <b id="mineN"></b></button>
 </header>
 <section class="intro">
@@ -251,6 +37,7 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
     <fieldset><legend>Marka</legend><div class="chips" id="brands"></div><div class="sub" id="series"></div></fieldset>
     <fieldset><legend>Tür</legend><div class="chips" id="kinds"></div><div class="sub" id="subk"></div></fieldset>
     <fieldset><legend>Netleme</legend><div class="chips" id="foc"></div></fieldset>
+    <fieldset><legend>Netleme motoru</legend><div class="chips" id="mot"></div></fieldset>
     <fieldset><legend>En açık diyafram</legend><div class="chips" id="ap"></div></fieldset>
     <fieldset><legend>Fiyat</legend><div class="two"><label>En az (TL)<input type="number" id="p0" min="0" step="1000" inputmode="numeric"></label><label>En çok (TL)<input type="number" id="p1" min="0" step="1000" inputmode="numeric"></label></div></fieldset>
     <fieldset><legend>Odak uzaklığı</legend><div class="two"><label>En az (mm)<input type="number" id="f0" min="4" inputmode="numeric"></label><label>En çok (mm)<input type="number" id="f1" min="4" inputmode="numeric"></label></div></fieldset>
@@ -269,11 +56,12 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
   <div class="use" id="use" role="group" aria-label="Ne çekeceksin?"></div>
   <div id="on"></div>
   <section class="strip deal" id="deals" hidden aria-labelledby="dh"><h2 id="dh">Şu anki fırsatlar</h2><p class="sm">Satıcının son 30 gündeki olağan fiyatından belirgin şekilde ucuz.</p><div class="rail" id="dl"></div></section>
-  <section class="strip" id="starters" aria-labelledby="sth"><h2 id="sth">Nereden başlamalı</h2><div class="rail" id="rc"></div></section>
+  <section class="strip" id="starters" aria-labelledby="sth"><div class="cta"><h2 id="sth">Nereden başlamalı</h2><a href="oneri.html">Bütçene göre set öner</a></div><div class="rail" id="rc"></div></section>
   <div class="head">
    <div class="seg" role="radiogroup" aria-label="Hangi lensler" id="seg"></div>
+   <div class="seg" role="radiogroup" aria-label="Görünüm" id="gor"><button type="button" role="radio" data-gor="kart" aria-label="Kart görünümü" title="Kart görünümü"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M2 2h6v6H2zM10 2h6v6h-6zM2 10h6v6H2zM10 10h6v6h-6z"/></svg></button><button type="button" role="radio" data-gor="tablo" aria-label="Tüm özellikler tablosu" title="Tüm özellikler tablosu"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 3h14v12H2zM2 7h14M2 11h14M7 3v12"/></svg></button></div>
    <div class="sorts">
-    <label>Sırala<select id="sort"><option value="p">Önce ucuz</option><option value="d">Önce pahalı</option><option value="f">Odak uzaklığı</option><option value="l">En aydınlık</option><option value="g">En hafif</option></select></label>
+    <label>Sırala<select id="sort"><option value="o">Önerilen</option><option value="p">Önce ucuz</option><option value="d">Önce pahalı</option><option value="f">Odak uzaklığı</option><option value="l">En aydınlık</option><option value="g">En hafif</option><option value="r">İnceleme puanı</option><option value="i">En çok indirim</option></select></label>
     <label>Grupla<select id="grp"><option value="">Yok</option><option value="m">Odak aralığı</option><option value="b">Marka</option><option value="k">Tür</option><option value="c">Bütçe</option></select></label>
    </div>
   </div>
@@ -287,7 +75,9 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
  <p><b>Yetkili satıcı</b> etiketi, satıcının o markanın Türkiye'deki yetkili satıcısı olduğu doğrulandığında görünür. Etiket yoksa garanti belgesini sor.</p>
  <p><b>Fiyatlar anlık değil.</b> Satıcı sayfaları günde üç kez okunur. "Elle girildi" yazan fiyatlar otomatik okunmaz ve eskimiş olabilir. Fiyatı ve stoğu satıcıda teyit et.</p>
  <p><b>Fiyatı bulunamayan</b> bir lens Türkiye'de hiç satılmıyor demek değildir; satıcılar düzenli olarak taranır.</p>
- <p><b>Sigma 18-35mm F1.8 Art</b> bazı ilanlarda "Fuji X uyumlu" görünür ama DSLR lensidir. Fuji X karşılığı Sigma 17-40mm F1.8'dir. Teknik veriler üretici ve inceleme sayfalarından derlendi; filtre almadan önce çapı lensin üzerinden teyit et.</p>
+ <p><b>Sigma 18-35mm F1.8 Art</b> bazı ilanlarda "Fuji X uyumlu" görünür ama DSLR lensidir. Fuji X karşılığı Sigma 17-40mm F1.8'dir. </p>
+ <p><b>İndirim rozeti</b> satıcının yazdığı "eski fiyat"a bakmaz. Aynı satıcının son 30 gündeki olağan fiyatından en az %3 ucuzsa çıkar.</p>
+ <p><b>Teknik veriler</b> üretici sayfalarından, Wikipedia'nın X-mount tablosundan, Les Deux Pieds Dehors lens listesinden ve inceleme sitelerinden derlendi. Kaynaklarda bulunmayan bilgi "Bilinmiyor" yazar. Filtre almadan önce çapı lensin üzerinden teyit et.</p>
 </div></section>
 <footer>Bağımsız bir derlemedir; Fujifilm veya satıcılarla bağlantısı yoktur. Kaynak kodu ve veriler GitHub'da açıktır.</footer>
 
@@ -296,35 +86,29 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
 <dialog class="sheet" id="sheet" aria-labelledby="shT"><div class="sh"><h2 id="shT"></h2><button type="button" class="close" data-close>Kapat</button></div><div class="sb" id="shB"></div><div class="sfoot" id="shF"></div></dialog>
 <dialog class="mylist" id="dlg" aria-labelledby="dlT"><div class="sh"><h2 id="dlT">Listem</h2><button type="button" class="close" data-close>Kapat</button></div><div class="sb" id="dlB"></div></dialog>
 
-<script>(async()=>{
-const $=i=>document.getElementById(i),tl=n=>Math.round(n).toLocaleString('tr-TR')+' TL',low=s=>String(s).toLocaleLowerCase('tr');
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),url=u=>/^https:\/\//.test(u||'')?esc(u):'';
-const J=async(f,d)=>{try{const r=await fetch('data/'+f,{cache:'no-cache'});if(!r.ok)throw 0;return await r.json()}catch{return d}};
-const [cat,pr,de,hi]=await Promise.all([J('lenses.json'),J('prices.json',{fiyat:{}}),J('deals.json',{firsatlar:[]}),J('history.json',{})]);
-if(!cat){$('stats').textContent='Lens verisi yüklenemedi. Sayfayı yenile.';return}
-
-const kind=(n,a,z)=>a!==z?'Zoom':/Makro/.test(n)?'Makro':/Balıkgözü/.test(n)?'Balıkgözü':/Tilt|Shift/.test(n)?'Tilt-shift':a<20?'Geniş açı':a<=40?'Standart':a<=100?'Portre':'Tele';
-const subk=(k,n,a,z)=>k==='Zoom'?(z<=24?'Geniş açı zoom':z/a>=10?'Süper zoom':a>=50?'Tele zoom':'Standart zoom'):k==='Geniş açı'?(a<=12?'Ultra geniş (12 mm ve altı)':'Geniş (13-19 mm)'):k==='Standart'?(a<=25?'Sokak (20-25 mm)':'Normal (26-40 mm)'):k==='Portre'?(a<=60?'Kısa portre (41-60 mm)':'Uzun portre (61-100 mm)'):k==='Tele'?(a<=200?'Orta tele (101-200 mm)':'Uzun tele (200 mm üstü)'):'';
-const ser=(b,n)=>{const m=n.match(/^(XF|XC|Aurora|Sniper|Nokton|Ultron|APO-Ultron|Color-Skopar|Touit|Velvet|Iberit|Ibelux|Speedmaster|Creator|Trioplan|Primoplan|Biotar|Simera)\b/)||(b==='Viltrox'&&n.match(/\b(Pro|Air|EVO)\b/));return m?m[1]:b==='Viltrox'?'Klasik':b==='Sigma'?(/17-40/.test(n)?'Art':'Contemporary'):''};
+<script type="module">
+import{load,tl,low,esc,url,nf,rng,USE,MOTOR,pairs,alts,photo,bindPhotos,badge,mini,iris}from'./cekirdek.js?v=3';
+const $=i=>document.getElementById(i),data=await load();
+if(!data){$('stats').textContent='Lens verisi yüklenemedi. Sayfayı yenile.';throw new Error('veri yok')}
+const L=data.L,de=data.firsat,hi=data.gecmis;bindPhotos(L);
+const pc=new Map(),yan=l=>pc.get(l)||pc.set(l,pairs(l,L)).get(l),fA=l=>'F'+(l.o===l.e?l.o:l.o+'–'+l.e);
 const band=a=>a<13?'Ultra geniş, 12 mm ve altı':a<20?'Geniş, 13-19 mm':a<=28?'Sokak ve gezi, 20-28 mm':a<=40?'Normal, 29-40 mm':a<=60?'Kısa portre, 41-60 mm':a<=100?'Uzun portre, 61-100 mm':'Tele, 100 mm üstü',bands=[5,15,25,35,50,80,200].map(band);
 const cost=p=>!p?'Satışta bulunamayan':p<=10000?'10.000 TL altı':p<=20000?'10.000-20.000 TL':p<=35000?'20.000-35.000 TL':p<=60000?'35.000-60.000 TL':'60.000 TL üstü',costs=[1,11000,21000,36000,61000,0].map(cost);
-const L=cat.map((c,i)=>{const m=c.n.match(/([\d.]+)(?:-(\d+))?mm F([\d.]+)(?:-([\d.]+))?/),every=pr.fiyat[c.id]||[],all=every.filter(s=>s.stok!==false),sel=all.slice(0,3),a=+m[1],z=+(m[2]||m[1]),set=c.n.includes('+'),k=set?'Set':kind(c.n,a,z);
- return{i,id:c.id,b:c.b,n:c.n,full:c.b+' '+c.n,k,sk:subk(k,c.n,a,z),sr:ser(c.b,c.n),every,all,sel,t:c.t,s:c.s,cat:c.cat,af:c.af,old:c.st==='eski',soon:c.st==='yakinda',p:sel[0]?.p??null,out:sel[0]?null:every.find(s=>s.stok===false)||null,y:all.some(s=>s.y),g:c.s?.g||null,a,z,o:+m[3],e:+(m[4]||m[3]),set}});
 const byId=new Map(L.map(l=>[l.id,l]));
 
-const USE={Portre:l=>!l.set&&l.z>=50&&l.a<=100&&l.o<=2,'Sokak ve günlük':l=>l.a>=15&&l.z<=40&&l.o<=2.8&&(l.g||999)<=300,'Manzara ve mimari':l=>l.a<=14&&l.k!=='Balıkgözü','Gezi, tek lens':l=>l.k==='Zoom'&&l.a<=18&&l.z>=45,'Spor ve doğa':l=>l.z>=140,'Gece ve loş ortam':l=>l.o<=1.4,Makro:l=>/Makro/.test(l.n),'Video':l=>l.af&&(l.s?.ois||/Pro|Aurora|LM PZ|18-120/.test(l.n))},
-AP={'F1.4 veya aydınlık':1.4,'F2':2,'F2.8':2.8,'F4':4},WT={'200 g altı':200,'300 g altı':300,'500 g altı':500},
-FE={'Yetkili satıcıda':l=>l.y,'Görüntü sabitlemeli':l=>l.s?.ois,'Hava korumalı':l=>l.s?.wr==='V','Eski modelleri gizle':l=>!l.old,'Yakında çıkacak':l=>l.soon};
+const AP={'F1.4 veya aydınlık':1.4,'F2':2,'F2.8':2.8,'F4':4},WT={'200 g altı':200,'300 g altı':300,'500 g altı':500},
+FE={'İndirimde':l=>!!l.d,'Yetkili satıcıda':l=>l.y,'İnceleme puanı 85+':l=>l.r?.p>=85,'Diyafram halkalı':l=>l.x.ring===1,'Görüntü sabitlemeli':l=>l.s?.ois,'Hava korumalı':l=>l.s?.wr==='V','Eski modelleri gizle':l=>!l.old,'Yakında çıkacak':l=>l.soon};
 const COLS=[['Ultra geniş','≤12 mm',0,13],['Geniş','13–20',13,21],['Standart','21–40',21,41],['Portre','41–100',41,101],['Tele','100+',101,1e4]];
 const ROWS=[['F0.85–1.4','F1.4 veya daha aydınlık',0,1.45],['F1.5–2','F1.5 ile F2 arası',1.45,2.05],['F2.2–2.8','F2.2 ile F2.8 arası',2.05,2.85],['F3.5+','F3.5 ve daha karanlık',2.85,99]];
 const inCol=(l,c)=>!l.set&&l.a<COLS[c][3]&&l.z>=COLS[c][2],inRow=(l,r)=>!l.set&&l.o>=ROWS[r][2]&&l.o<ROWS[r][3];
 
-const D=()=>({all:false,use:'',b:[],sr:[],k:[],sk:[],fo:'',ap:'',wt:'',fe:[],q:'',p0:'',p1:'',f0:'',f1:'',mc:'',mr:''});
+const D=()=>({all:false,use:'',b:[],sr:[],k:[],sk:[],fo:'',mo:[],ap:'',wt:'',fe:[],q:'',p0:'',p1:'',f0:'',f1:'',mc:'',mr:''});
 const has=Object.hasOwn,str=v=>typeof v==='string'?v:'',arr=v=>Array.isArray(v)?v.filter(x=>typeof x==='string'&&x):[];
 const idx=(v,n)=>/^\d$/.test(str(v))&&+v<n?v:'';
-const clean=o=>{const d=D();if(!o||typeof o!=='object')return d;return{...d,all:o.all===true||o.all==='1',b:arr(o.b),sr:arr(o.sr),k:arr(o.k),sk:arr(o.sk),fo:['Otofokus','Manuel'].includes(o.fo)?o.fo:'',use:has(USE,str(o.use))?o.use:'',ap:has(AP,str(o.ap))?o.ap:'',wt:has(WT,str(o.wt))?o.wt:'',fe:arr(o.fe).filter(x=>has(FE,x)),q:str(o.q),p0:/^\d*$/.test(str(o.p0))?str(o.p0):'',p1:/^\d*$/.test(str(o.p1))?str(o.p1):'',f0:/^\d*$/.test(str(o.f0))?str(o.f0):'',f1:/^\d*$/.test(str(o.f1))?str(o.f1):'',mc:idx(o.mc,COLS.length),mr:idx(o.mr,ROWS.length)}};
-const ARR=['b','sr','k','sk','fe'];
+const clean=o=>{const d=D();if(!o||typeof o!=='object')return d;return{...d,all:o.all===true||o.all==='1',b:arr(o.b),sr:arr(o.sr),k:arr(o.k),sk:arr(o.sk),fo:['Otofokus','Manuel'].includes(o.fo)?o.fo:'',use:has(USE,str(o.use))?o.use:'',ap:has(AP,str(o.ap))?o.ap:'',wt:has(WT,str(o.wt))?o.wt:'',fe:arr(o.fe).filter(x=>has(FE,x)),mo:arr(o.mo).filter(x=>['Lineer','STM','DC'].includes(x)),q:str(o.q),p0:/^\d*$/.test(str(o.p0))?str(o.p0):'',p1:/^\d*$/.test(str(o.p1))?str(o.p1):'',f0:/^\d*$/.test(str(o.f0))?str(o.f0):'',f1:/^\d*$/.test(str(o.f1))?str(o.f1):'',mc:idx(o.mc,COLS.length),mr:idx(o.mr,ROWS.length)}};
+const ARR=['b','sr','k','sk','mo','fe'];
 const fromHash=()=>{const h=new URLSearchParams(location.hash.slice(1)),o={};for(const[k,v]of h)o[k]=ARR.includes(k)?v.split(',').filter(Boolean):v;return o};
+const BAS=[['viltrox-35mm-f1-7-air','Uygun fiyatlı ilk sabit odak; iç mekân ve günlük kullanım'],['viltrox-56mm-f1-7-air','Portreye uygun fiyatlı giriş'],['sigma-18-50mm-f2-8','Küçük ve aydınlık genel amaçlı zoom'],['fujifilm-xf-70-300mm-f4-5-6','Spor, kuş ve uzak çekim']];
 let S=D(),pick=new Set(),shown=24,shut=new Set(),V=[],openId=null;
 try{pick=new Set(JSON.parse(localStorage.getItem('fujix-liste')||'[]').filter(n=>L.some(l=>l.full===n)))}catch{}
 {const h=fromHash(),keys=Object.keys(h).filter(k=>k!=='l');if(keys.length)S=clean(h);else{try{const o=JSON.parse(localStorage.getItem('fujix-filtre')||'null');if(o)S={...clean(o),q:''}}catch{}}openId=byId.has(h.l)?h.l:null}
@@ -332,14 +116,13 @@ const keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}},save=(
 const syncHash=()=>{const p=new URLSearchParams(),d=D();for(const k of Object.keys(d)){const v=S[k];if(Array.isArray(v)?v.length:v&&v!==d[k])p.set(k,Array.isArray(v)?v.join(','):v===true?'1':v)}if(openId)p.set('l',openId);const s=p.toString();history.replaceState(null,'',s?'#'+s:location.pathname+location.search)};
 const persist=()=>{keep('fujix-filtre',S);syncHash()};
 
-const T={sale:l=>S.all||l.p!=null,m:l=>(S.mc===''||inCol(l,+S.mc))&&(S.mr===''||inRow(l,+S.mr)),use:l=>!S.use||USE[S.use](l),b:l=>!S.b.length||S.b.includes(l.b),sr:l=>!S.sr.some(x=>x.startsWith(l.b+'|'))||S.sr.includes(l.b+'|'+l.sr),k:l=>!S.k.length||S.k.includes(l.k),sk:l=>!S.sk.some(x=>x.startsWith(l.k+'|'))||S.sk.includes(l.k+'|'+l.sk),fo:l=>!S.fo||l.af===(S.fo==='Otofokus'),ap:l=>!S.ap||l.o<=AP[S.ap],wt:l=>!S.wt||l.g&&l.g<WT[S.wt],fe:l=>S.fe.every(x=>FE[x](l)),p:l=>(!+S.p0||l.p>=+S.p0)&&(!+S.p1||l.p&&l.p<=+S.p1),f:l=>(!+S.f0||l.z>=+S.f0)&&(!+S.f1||l.a<=+S.f1),
+const T={sale:l=>S.all||l.p!=null,m:l=>(S.mc===''||inCol(l,+S.mc))&&(S.mr===''||inRow(l,+S.mr)),use:l=>!S.use||USE[S.use](l),b:l=>!S.b.length||S.b.includes(l.b),sr:l=>!S.sr.some(x=>x.startsWith(l.b+'|'))||S.sr.includes(l.b+'|'+l.sr),k:l=>!S.k.length||S.k.includes(l.k),sk:l=>!S.sk.some(x=>x.startsWith(l.k+'|'))||S.sk.includes(l.k+'|'+l.sk),fo:l=>!S.fo||l.af===(S.fo==='Otofokus'),mo:l=>!S.mo.length||S.mo.includes(l.mo),ap:l=>!S.ap||l.o<=AP[S.ap],wt:l=>!S.wt||l.g&&l.g<WT[S.wt],fe:l=>S.fe.every(x=>FE[x](l)),p:l=>(!+S.p0||l.p>=+S.p0)&&(!+S.p1||l.p&&l.p<=+S.p1),f:l=>(!+S.f0||l.z>=+S.f0)&&(!+S.f1||l.a<=+S.f1),
  q:l=>{if(!S.q)return true;const h=low([l.full,l.k,l.sk,l.t,...l.every.map(s=>s.s)].join(' ')).replace(/f\//g,'f');return low(S.q).replace(/f\//g,'f').split(/\s+/).every(w=>h.includes(w))}};
 const pass=(l,skip=[])=>{for(const k in T)if(!skip.includes(k)&&!T[k](l))return false;return true},n=(f,...skip)=>{let c=0;for(const l of L)if(pass(l,skip)&&f(l))c++;return c};
 const ch=(key,v,label,c)=>{const on=Array.isArray(S[key])?S[key].includes(v):S[key]===v;return c||on?`<button type="button" data-k="${key}" data-v="${esc(v)}" aria-pressed="${on}">${esc(label)}<small>${c}</small></button>`:''};
 const kb=p=>(p/1000).toLocaleString('tr-TR',{maximumFractionDigits:p<1e5?1:0})+' bin';
-const rng=(a,z,u='')=>a===z?a+u:a+'–'+z+u;
 const actives=()=>{const on=[];if(S.mc!==''||S.mr!=='')on.push(['m','',[S.mc!==''?COLS[S.mc][0]:'',S.mr!==''?ROWS[S.mr][0]:''].filter(Boolean).join(', ')]);
- for(const k of['use','fo','ap','wt'])if(S[k])on.push([k,S[k],S[k]]);for(const k of ARR)for(const v of S[k])on.push([k,v,v.replace('|',' ')]);
+ for(const k of['use','fo','ap','wt'])if(S[k])on.push([k,S[k],S[k]]);for(const k of ARR)for(const v of S[k])if(v!=='İndirimde')on.push([k,v,k==='mo'?v+' motor':v.replace('|',' ')]);
  if(+S.p0||+S.p1)on.push(['p','',`${+S.p0?tl(+S.p0):'0 TL'} – ${+S.p1?tl(+S.p1):'üst sınır yok'}`]);if(+S.f0||+S.f1)on.push(['f','',`${+S.f0||4}–${+S.f1||600} mm`]);return on};
 
 function matrix(){const base=L.filter(l=>!l.set&&pass(l,['m'])),cnt=[],sel=S.mc!==''||S.mr!=='';let max=1;
@@ -357,29 +140,39 @@ function controls(){
  $('kinds').innerHTML=['Zoom','Geniş açı','Standart','Portre','Tele','Makro','Balıkgözü','Tilt-shift','Set'].map(k=>ch('k',k,k,n(l=>l.k===k,'k','sk'))).join('');
  $('subk').innerHTML=S.k.map(k=>{const s=[...new Set(L.filter(l=>l.k===k&&l.sk).map(l=>l.sk))];return s.length>1?`<p>${esc(k)} alt türleri</p><div class="chips">${s.map(x=>ch('sk',k+'|'+x,x,n(l=>l.k===k&&l.sk===x,'k','sk'))).join('')}</div>`:''}).join('');
  $('foc').innerHTML=['Otofokus','Manuel'].map(v=>ch('fo',v,v,n(l=>l.af===(v==='Otofokus'),'fo'))).join('');
+ $('mot').innerHTML=[['Lineer','Lineer'],['STM','Adım motoru (STM)'],['DC','DC']].map(([v,t])=>ch('mo',v,t,n(l=>l.mo===v,'mo'))).join('');
  $('ap').innerHTML=Object.keys(AP).map(v=>ch('ap',v,v,n(l=>l.o<=AP[v],'ap'))).join('');
  $('wt').innerHTML=Object.keys(WT).map(v=>ch('wt',v,v,n(l=>l.g&&l.g<WT[v],'wt'))).join('');
- $('ft2').innerHTML=Object.keys(FE).map(v=>ch('fe',v,v,L.filter(l=>pass(l,S.fe.includes(v)?[]:['fe'])&&FE[v](l)).length)).join('');
+ $('ft2').innerHTML=Object.keys(FE).filter(v=>v!=='İndirimde').map(v=>ch('fe',v,v,L.filter(l=>pass(l,S.fe.includes(v)?[]:['fe'])&&FE[v](l)).length)).join('');
  for(const i of['p0','p1','f0','f1','q'])if($(i).value!==S[i]&&document.activeElement!==$(i))$(i).value=S[i];
- const sale=n(l=>l.p!=null,'sale'),every=n(()=>true,'sale');
- $('seg').innerHTML=`<button type="button" role="radio" data-all="0" aria-checked="${!S.all}">Satışta<small>${sale}</small></button><button type="button" role="radio" data-all="1" aria-checked="${S.all}">Tümü<small>${every}</small></button>`;
+ const fe0=S.fe;S.fe=fe0.filter(x=>x!=='İndirimde');const sale=n(l=>l.p!=null,'sale'),every=n(()=>true,'sale'),nind=n(l=>l.d,'sale');S.fe=fe0;
+ const ind=S.fe.includes('İndirimde');
+ $('seg').innerHTML=[['0','Satışta',sale,!S.all&&!ind],['1','Tümü',every,S.all&&!ind],['ind','İndirimde',nind,ind]].map(([v,t,c,on])=>`<button type="button" role="radio" data-all="${v}" aria-checked="${on}">${t}<small>${c}</small></button>`).join('');
+ for(const b of $('gor').children)b.setAttribute('aria-checked',b.dataset.gor===gor);
  const on=actives();
  $('on').innerHTML=on.map(([k,v,t])=>`<button type="button" data-k="${k}" data-v="${esc(v)}" aria-label="${esc(t)} filtresini kaldır">${esc(t)} ×</button>`).join('')+(on.length>1?'<button type="button" class="clr" data-k="all">Tümünü kaldır</button>':'');
  const fn=on.filter(([k])=>!['m','use'].includes(k)).length;$('ftn').textContent=fn||'';
- $('starters').hidden=!!(on.length||S.q||$('grp').value)}
+ $('starters').hidden=!!(on.length||ind||S.q||$('grp').value||gor==='tablo')}
 
-const P=l=>l.p??($('sort').value==='d'?-1:1e9),cmpr={p:(x,y)=>P(x)-P(y)||x.a-y.a,d:(x,y)=>P(y)-P(x),f:(x,y)=>x.a-y.a||x.z-y.z,l:(x,y)=>x.o-y.o||P(x)-P(y),g:(x,y)=>(x.g||1e5)-(y.g||1e5)};
+const P=l=>l.p??($('sort').value==='d'?-1:1e9),ONE=l=>((l.r?.p??76)-78)/5+(l.af?2:0)+(l.d?1+l.d.yuzde/6:0)+(l.y?.4:0)-(l.p?Math.log(l.p/15000)*.7:9)-(l.old?1:0),cmpr={o:(x,y)=>ONE(y)-ONE(x),p:(x,y)=>P(x)-P(y)||x.a-y.a,d:(x,y)=>P(y)-P(x),f:(x,y)=>x.a-y.a||x.z-y.z,l:(x,y)=>x.o-y.o||P(x)-P(y),g:(x,y)=>(x.g||1e5)-(y.g||1e5),r:(x,y)=>(y.r?.p||0)-(x.r?.p||0)||P(x)-P(y),i:(x,y)=>(y.d?.yuzde||0)-(x.d?.yuzde||0)||P(x)-P(y)};
 const addBtn=(l,big)=>{const on=pick.has(l.full);return`<button type="button" class="add" data-add="${l.i}" aria-pressed="${on}" aria-label="${esc(l.full)}: ${on?'listemden çıkar':'listeme ekle'}"><svg aria-hidden="true"><use href="#${on?'i-ok':'i-add'}"/></svg>${on?'Listemde':big?'Listeme ekle':'Ekle'}</button>`};
-const tags=l=>{const t=[[rng(l.a,l.z,' mm'),1],['F'+rng(l.o,l.e),1],[l.af?'AF':'Manuel',0]];if(l.g)t.push([l.g.toLocaleString('tr-TR')+' g',0]);if(l.s?.ois)t.push(['OIS',0]);if(l.s?.wr==='V')t.push(['WR',0]);
+const tags=l=>{const t=[[rng(l.a,l.z,' mm'),1],[fA(l),1],[l.af?(l.mo?l.mo+' AF':'AF'):'Manuel',0]];if(l.x.bl)t.push([l.x.bl+' yaprak',0]);if(l.g)t.push([l.g.toLocaleString('tr-TR')+' g',0]);if(l.s?.ois)t.push(['OIS',0]);if(l.s?.wr==='V')t.push(['WR',0]);
  return`<ul class="tags">${t.map(([x,h])=>`<li${h?' class="hl"':''}>${esc(x)}</li>`).join('')}${l.old?'<li class="old">Eski model</li>':''}${l.soon?'<li class="old">Yakında</li>':''}</ul>`};
-const card=l=>{const s=l.sel[0],more=l.sel.length-1;
- const buy=s?`<div><div class="num">${tl(s.p)}</div><div class="at">${esc(s.s)}${s.y?' <span class="ok">yetkili</span>':''}${more>0?`, ${more} satıcı daha`:''}${s.oto?'':', elle girildi'}</div></div>`
+const card=l=>{const s=l.sel[0],more=l.all.length-1,y=yan(l)[0];
+ const buy=s?`<div><div class="pl"><span class="num">${tl(s.p)}</span>${l.d?`<s class="eski">${tl(l.d.eski)}</s>`:''}</div><div class="at">${esc(s.s)}${s.y?' <span class="ok">yetkili</span>':''}${more>0?`, ${more} satıcı daha`:''}${s.oto?'':', elle girildi'}</div></div>`
   :`<div class="none">${l.soon?'Henüz satışta değil':l.out?`Stokta yok, son fiyat ${tl(l.out.p)}`:"Türkiye'de satışta bulunamadı"}</div>`;
- return`<article class="card${s?'':' np'}" id="l${l.i}"><h3><button type="button" data-open="${l.i}"><span class="br">${esc(l.b)}</span>${esc(l.n)}</button></h3>${l.sk&&l.k!=='Set'?`<p class="kindl">${esc(l.sk)}</p>`:''}${tags(l)}<div class="buy">${buy}${addBtn(l)}</div></article>`};
+ return`<article class="card${s?'':' np'}${l.d?' sale':''}" id="l${l.i}"><div class="ph1">${photo(l)}<div><h3><button type="button" data-open="${l.i}"><span class="br">${esc(l.b)}</span>${esc(l.n)}</button></h3>${l.sk&&l.k!=='Set'?`<p class="kindl" style="margin-top:3px">${esc(l.sk)}</p>`:''}<p class="pl" style="margin-top:5px;font-size:13px">${l.r?.p?`<span title="İnceleme puanı"><span class="puan">${l.r.p}</span>/100</span>`:''}${l.d?badge(l)+(l.d.dip?'<span class="ok">en düşük fiyatı</span>':''):''}</p></div></div>${tags(l)}<div class="buy">${buy}${addBtn(l)}</div>${y?`<button type="button" class="with" data-open="${y.l.i}">Yanına: <b>${esc(y.l.full)}</b></button>`:''}</article>`};
+// Tablo: tüm lensler, tüm özellikler
+const yok='<span class="yok">–</span>',KOL=[['Lens',l=>low(l.full),l=>`<button type="button" data-open="${l.i}">${esc(l.full)}</button>`],['Fiyat',l=>l.p,l=>l.p?tl(l.p)+(l.d?' '+badge(l):''):yok],['Odak',l=>l.a,l=>rng(l.a,l.z,' mm')],['En açık',l=>l.o,l=>fA(l)],['En kısık',l=>l.x.min,l=>l.x.min?'F'+l.x.min:yok],['Yaprak',l=>l.x.bl,l=>l.x.bl||yok],['Motor',l=>l.x.m||null,l=>l.af?MOTOR[l.x.m]?.[1]||'AF, türü bilinmiyor':'Yok, manuel'],['Eleman/grup',l=>parseInt(l.x.eg)||null,l=>l.x.eg||yok],['En yakın',l=>l.s?.mf,l=>l.s?.mf?l.s.mf+' cm':yok],['Büyütme',l=>l.x.mag,l=>l.x.mag?nf(l.x.mag,3)+'x':yok],['Ağırlık',l=>l.g,l=>l.g?nf(l.g,0)+' g':yok],['Çap x boy',l=>parseInt(l.s?.d)||null,l=>l.s?.d?l.s.d.replace('x',' x ')+' mm':yok],['Filtre',l=>l.s?.flt,l=>l.s?.flt?l.s.flt+' mm':yok],['Sabitleme',l=>l.s?.ois?1:0,l=>l.s?.ois?'Var':'Yok'],['Hava koruması',l=>({V:2,B:1,Y:0})[l.s?.wr]??null,l=>({V:'Var',B:'Bayonette',Y:'Yok'})[l.s?.wr]||yok],['Diyafram halkası',l=>l.x.ring??(l.af?null:1),l=>l.x.ring===1?'Var':l.x.ring===0?'Yok':l.af?yok:'Var'],['Yıl',l=>l.x.yil,l=>l.x.yil||yok],['Puan',l=>l.r?.p,l=>l.r?.p||yok]];
+let gor='kart',TS=null;try{if(localStorage.getItem('fujix-gorunum')==='tablo')gor='tablo'}catch{}
+function tablo(){const A=[...V];if(TS){const f=KOL[TS.k][1];A.sort((x,y)=>{const a=f(x),b=f(y);if(a==null||b==null)return(a==null)-(b==null);return(typeof a==='string'?a.localeCompare(b,'tr'):a-b)*TS.d})}
+ return`<div class="tb" tabindex="0" role="region" aria-label="Tüm özellikler tablosu"><table><thead><tr>${KOL.map(([t],i)=>`<th scope="col"${TS?.k===i?` aria-sort="${TS.d>0?'ascending':'descending'}"`:''}><button type="button" data-kol="${i}">${t}${TS?.k===i?(TS.d>0?' ↑':' ↓'):''}</button></th>`).join('')}</tr></thead><tbody>${A.map(l=>`<tr>${KOL.map(([,,h],i)=>i?`<td>${h(l)}</td>`:`<th scope="row">${h(l)}</th>`).join('')}</tr>`).join('')}</tbody></table></div><p class="sm" style="margin-top:8px">Başlığa dokununca o sütuna göre sıralanır. Yana kaydırarak tüm özellikleri görebilirsin.</p>`}
 function list(){const G=$('grp').value,key={m:l=>band(Math.sqrt(l.a*l.z)),b:l=>l.b,k:l=>l.k,c:l=>cost(l.p)}[G];
  V=L.filter(l=>pass(l)).sort(cmpr[$('sort').value]);const pn=V.filter(l=>l.p).length;
  $('count').textContent=V.length?`${V.length} lens${S.all?`, ${pn} tanesi satışta`:''}`:'';
+ if(!V.length&&S.fe.includes('İndirimde')&&!L.some(l=>l.d)){$('list').innerHTML='<div class="empty"><h3>Şu an gerçek bir indirim yok</h3><p>Hiçbir satıcının fiyatı, kendi son 30 günlük olağan fiyatının altına inmemiş. Fiyatlar günde üç kez okunuyor; düşen olursa burada ve kartında görünür.</p><button type="button" data-all="0">Satıştakileri göster</button></div>';$('more').hidden=true;return}
  if(!V.length){const on=actives().length;$('list').innerHTML=`<div class="empty"><h3>Bu seçime uyan lens yok</h3><p>${!S.all&&n(()=>true,'sale')?'Satışta olmayanlar da dahil edilirse sonuç çıkıyor.':'Bir filtreyi kaldırmayı ya da aramayı kısaltmayı dene.'}</p>${!S.all&&n(()=>true,'sale')?'<button type="button" data-all="1">Tümünü göster</button>':S.q?'<button type="button" id="qclr">Aramayı temizle</button>':on?'<button type="button" data-k="all">Filtreleri kaldır</button>':''}</div>`;$('more').hidden=true;return}
+ if(gor==='tablo'){const t=$('list').querySelector('.tb'),sl=t?.scrollLeft||0;$('list').innerHTML=tablo();$('list').querySelector('.tb').scrollLeft=sl;$('more').hidden=true;return}
  let html='',left=shown;
  if(!key)html=`<div class="grid">${V.slice(0,left).map(card).join('')}</div>`;
  else{const M=new Map();for(const l of V){const g=key(l);M.has(g)||M.set(g,[]);M.get(g).push(l)}
@@ -388,6 +181,7 @@ function list(){const G=$('grp').value,key={m:l=>band(Math.sqrt(l.a*l.z)),b:l=>l
    html+=`<button type="button" class="grp" data-g="${esc(G+g)}" aria-expanded="${!no}"><span>${esc(g)}</span><small>${A.length} lens${c.length&&G!=='c'?', '+tl(Math.min(...c))+"'den":''} ${no?'+':'−'}</small></button>`+(no?'':`<div class="grid">${A.slice(0,left).map(card).join('')}</div>`);if(!no)left-=A.length}}
  $('list').innerHTML=html;const vis=key?V.filter(l=>!shut.has(G+key(l))).length:V.length;$('more').hidden=vis<=shown;$('more').textContent=`${Math.min(40,vis-shown)} lens daha göster (${vis-shown} kaldı)`}
 function go(){shown=24;controls();list();matrix();persist()}
+addEventListener('storage',e=>{if(e.key==='fujix-liste'){try{pick=new Set(JSON.parse(e.newValue||'[]'))}catch{}bar();list()}});
 
 // Ayrıntı paneli
 const fov=f=>2*Math.atan(28.2/2/f)*180/Math.PI,r0=x=>Math.round(x),rg=(l,g)=>l.a===l.z?g(l.a):g(l.a)+' – '+g(l.z);
@@ -397,11 +191,15 @@ const purpose=l=>{const a=l.a,z=l.z,o=[];if(/Balıkgözü/.test(l.n))return'yara
 const bal=g=>g<=300?'Rahat':g<=450?'İdare eder, öne biraz ağır basar':'Öne ağır basar, büyük gövdeye uygun';
 const near=l=>L.filter(x=>x.cat).sort((x,y)=>Math.abs(Math.log(Math.sqrt(x.a*x.z)/Math.sqrt(l.a*l.z)))-Math.abs(Math.log(Math.sqrt(y.a*y.z)/Math.sqrt(l.a*l.z))))[0];
 const frame=f=>{const w=900*8/Math.max(f,8),hh=w*2/3;return`<figure><svg viewBox="${450-w/2} ${300-hh/2} ${w} ${hh}" role="img" aria-label="${f} mm kadraj çizimi"><use href="#scene" width="900" height="600"/></svg><figcaption>${f} mm ile görünen alan</figcaption></figure>`};
-function specs(l){const s=l.s,rows=[['Netleme',l.af?'Otofokus':'Manuel']];
- if(!l.set){rows.push(['Tam kare karşılığı',rg(l,f=>r0(f*1.5))+' mm'],['Görüş açısı',rg(l,f=>r0(fov(f))+'°')]);const k=(4/l.o)**2;rows.push(['F4 lense göre ışık',k>=1.1?k.toLocaleString('tr-TR',{maximumFractionDigits:1})+' kat fazla':k>.9?'Aynı':'Daha az'])}
- if(s){if(s.g)rows.push(['Ağırlık',s.g.toLocaleString('tr-TR')+' g'],['Küçük gövdede denge',bal(s.g)]);if(s.d)rows.push(['Çap x boy',s.d.replace('x',' x ')+' mm']);if(s.mf)rows.push(['En yakın netleme',s.mf+' cm']);if(s.flt)rows.push(['Filtre çapı',s.flt+' mm']);
-  rows.push(['Görüntü sabitleme',s.ois?'Lenste var':'Lenste yok']);if(s.wr&&s.wr!=='-')rows.push(['Hava koruması',{V:'Var',B:'Yalnızca bayonette',Y:'Yok'}[s.wr]||'Bilinmiyor'])}
- rows.push(['Ne için',purpose(l)]);return rows}
+const NE={'Diyafram yaprağı':'Çok ve yuvarlak yaprak, arka plandaki ışıkları daha yuvarlak gösterir.','Netleme motoru':'Lineer ve ses bobini motorlar en hızlı ve sessiz olanlardır; adım motoru da sessizdir, DC motor daha sesli olabilir.','En büyük büyütme':'1x, konunun sensöre gerçek boyunda düşmesi demektir (makro).','En kısık diyafram':'Kısık diyafram daha çok yeri net gösterir, ışığı azaltır.'};
+function specs(l){const s=l.s||{},x=l.x,B='Bilinmiyor',rows=[['Netleme',l.af?'Otofokus':'Manuel'],['Netleme motoru',l.af?MOTOR[x.m]?.[1]||B:'Yok, elle netlenir']];
+ if(!l.set){const k=(4/l.o)**2;rows.push(['En açık diyafram',fA(l)],['En kısık diyafram',x.min?'F'+x.min:B],['Diyafram yaprağı',x.bl||B],['Diyafram halkası',x.ring===1?'Var':x.ring===0?'Yok':l.af?B:'Var'],['F4 lense göre ışık',k>=1.1?nf(k)+' kat fazla':k>.9?'Aynı':'Daha az'],['Optik yapı',x.eg?x.eg.replace('/',' eleman, ')+' grup':B],['Tam kare karşılığı',rg(l,f=>r0(f*1.5))+' mm'],['Görüş açısı',rg(l,f=>r0(fov(f))+'°')],['En yakın netleme',s.mf?s.mf+' cm':B],['En büyük büyütme',x.mag?nf(x.mag,3)+'x':B])}
+ rows.push(['Ağırlık',s.g?nf(s.g,0)+' g':B]);if(s.g)rows.push(['Küçük gövdede denge',bal(s.g)]);
+ rows.push(['Çap x boy',s.d?s.d.replace('x',' x ')+' mm':B],['Filtre çapı',s.flt?s.flt+' mm':B],['Görüntü sabitleme',s.ois?'Lenste var':'Lenste yok'],['Hava koruması',{V:'Var',B:'Yalnızca bayonette',Y:'Yok'}[s.wr]||B],['Çıkış yılı',x.yil||B],['Ne için',purpose(l)]);return rows}
+function gorus(l){const r=l.r,ara=encodeURIComponent(l.full+' Fuji'),li=a=>a.map(t=>`<li>${esc(t[0].toLocaleUpperCase('tr')+t.slice(1))}</li>`).join('');
+ return`<section><h4>İnceleyenler ne diyor</h4>${r?.p?`<div class="score"><span class="num">${r.p}/100</span><span class="sm">${r.n} incelemeden ağırlıklı puan, ${esc(r.k)}</span></div>`:''}${r?.a?`<div class="rev"><div><h5>Beğenilenler</h5><ul>${li(r.a)}</ul></div><div><h5>Eleştirilenler</h5><ul>${li(r.e)}</ul></div></div>`:r?.p?'':'<p class="sm">Bu lens için derlenmiş bir inceleme özeti henüz yok.</p>'}
+ <p class="links" style="margin-top:10px">${r?`<a href="${url(r.u)}" rel="noopener" target="_blank">${r.p?'Tüm incelemeler':'Kaynak: '+esc(r.k)}</a>`:''}<a href="https://www.reddit.com/search/?q=${ara}" rel="noopener" target="_blank">Kullanıcı yorumları (Reddit)</a><a href="https://www.youtube.com/results?search_query=${ara}%20review" rel="noopener" target="_blank">Video incelemeler</a></p></section>`}
+const kutular=(A,o={})=>`<div class="minis">${A.map(x=>mini(x.l,{...x,...o})).join('')}</div>`;
 const spark=v=>{const p=v.map(x=>x[1]),mn=Math.min(...p),mx=Math.max(...p),W=120,H=26,pts=p.map((y,i)=>`${(i/(p.length-1)*W).toFixed(1)},${(mx===mn?H/2:H-3-(y-mn)/(mx-mn)*(H-6)).toFixed(1)}`).join(' ');
  return`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--violet)" stroke-width="1.6" stroke-linejoin="round"/></svg><span>${mn===mx?`${p.length} okumada sabit`:`en düşük ${tl(mn)}, en yüksek ${tl(mx)}`}</span>`};
 function openLens(i,fromHashLoad){const l=L[i];openId=l.id;
@@ -410,13 +208,18 @@ function openLens(i,fromHashLoad){const l=L[i];openId=l.id;
  const sellers=ss.length?`<ul class="sellers">${ss.map(s=>{const h=hi[l.id+'|'+s.s];return`<li class="${s.stok===false?'out':''}"><div><div class="nm">${url(s.url)?`<a href="${url(s.url)}" rel="noopener" target="_blank">${esc(s.s)}</a>`:esc(s.s)}</div><div class="meta">${[s.stok===false?'Stokta yok':'Stokta',s.y?'<span class="ok">Yetkili satıcı</span>':'Yetkisi doğrulanmadı',s.oto?'':'Elle girildi ('+esc((s.on||'').slice(8)+'.'+(s.on||'').slice(5,7))+'), eskimiş olabilir'].filter(Boolean).join(', ')}</div></div><div class="num">${tl(s.p)}</div>${h&&h.length>1?`<div class="spark">${spark(h)}</div>`:''}</li>`}).join('')}</ul>`
   :`<p class="sm">${l.soon?'Bu lens henüz satışa çıkmadı.':"Bu lensi Türkiye'de satan bir mağaza bulunamadı. Satıcılar düzenli olarak taranıyor."}</p>`;
  const n2=l.cat?l:near(l),lk='https://commons.wikimedia.org/wiki/Category:'+encodeURIComponent(n2.cat.replace(/ /g,'_')),fl='https://www.flickr.com/search/?text='+encodeURIComponent(l.full.replace(/ (Air|EVO|Pro|II|WR|Makro|set)\b/g,''));
- $('shB').innerHTML=`<div><p class="sm">${esc(l.b)}${l.t?', '+esc(l.t):''}</p><h3>${esc(l.n)}</h3><div style="margin-top:12px">${tags(l)}</div></div>
+const yn=yan(l),al=alts(l,L);
+ $('shB').innerHTML=`<div class="big"><div>${photo(l,1)}${l.img?`<p class="sm" style="margin-top:6px">Görsel: <a href="${url(l.img.url)}" rel="noopener" target="_blank">${esc(l.img.s)}</a></p>`:'<p class="sm" style="margin-top:6px">Temsili çizim</p>'}</div><div><p class="sm">${esc(l.b)}${l.t?', '+esc(l.t):''}</p><h3>${esc(l.n)}</h3><div class="pl" style="margin:10px 0">${l.p?`<span class="num" style="font-size:26px">${tl(l.p)}</span>${l.d?`<s class="eski">${tl(l.d.eski)}</s>`:''}${badge(l)}`:'<span class="sm">Şu an satışta değil</span>'}</div>${tags(l)}</div></div>
  <section><h4>Satıcılar</h4>${sellers}</section>
- <section><h4>Özellikler</h4><dl class="spec">${specs(l).map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></section>
+ ${yn.length?`<section><h4>Yanına ne alınır</h4>${kutular(yn)}</section>`:''}
+ ${al.length?`<section><h4>Yerine ne düşünülür</h4>${kutular(al)}</section>`:''}
+ ${l.set?'':`<section><h4>Diyafram ne kadar açılıyor</h4>${iris(l)}<p class="sm" style="margin-top:8px">${l.x.bl?`${l.x.bl} yapraklı diyafram. `:''}Çizimdeki açıklıklar birbirine göre gerçek orandadır${l.z!==l.a?`, ${l.z} mm için`:''}.</p></section>`}
+ ${gorus(l)}
+ <section><h4>Tüm özellikler</h4><dl class="spec">${specs(l).map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}${NE[a]?`<small>${NE[a]}</small>`:''}</dd></div>`).join('')}</dl></section>
  ${l.set?'':`<section><h4>Kadraj</h4><div class="fr">${frame(l.a)}${l.z!==l.a?frame(l.z):''}</div><p class="sm" style="margin-top:8px">Aynı yerden bakınca lensin ne kadarını gösterdiği.</p></section>`}
  <section><h4>Örnek fotoğraflar</h4><p class="sm" style="margin-bottom:10px">${l.cat?'Bu lensle çekilmiş, açık lisanslı fotoğraflar.':`Bu lens için açık lisanslı arşiv yok. Benzer açıdaki ${esc(n2.full)} ile çekilenler:`}</p><div class="ph" data-c="${esc(n2.cat)}"><p class="sm">Fotoğraflar yükleniyor.</p></div><p class="links" style="margin-top:10px"><a href="${esc(lk)}" rel="noopener" target="_blank">Wikimedia Commons galerisi</a><a href="${esc(fl)}" rel="noopener" target="_blank">Flickr'da ara</a></p></section>`;
  $('shF').innerHTML=addBtn(l,true);
- const d=$('sheet');if(!d.open)d.showModal();d.querySelector('.sb').scrollTop=0;d.scrollTop=0;syncHash();photos($('shB').querySelector('.ph'))}
+ const d=$('sheet');if(!d.open)d.showModal();d.querySelector('.sb').scrollTop=0;d.scrollTop=0;syncHash();photos($('shB').querySelector('.ph[data-c]'))}
 async function photos(el){const c=el.dataset.c,q=new URLSearchParams({action:'query',format:'json',origin:'*',generator:'categorymembers',gcmtitle:'Category:'+c,gcmtype:'file',gcmlimit:'40',prop:'imageinfo',iiprop:'url|size|extmetadata',iiurlwidth:'960',iiextmetadatafilter:'Artist|LicenseShortName'});
  try{const r=await fetch('https://commons.wikimedia.org/w/api.php?'+q),j=await r.json();
   const P=Object.values(j.query.pages).map(p=>({t:p.title.slice(5).replace(/\.\w+$/,''),...p.imageinfo[0]})).filter(p=>p.width>p.height&&p.thumburl&&/jpe?g/i.test(p.url)),st=Math.max(1,Math.floor(P.length/4));
@@ -427,7 +230,9 @@ async function photos(el){const c=el.dataset.c,q=new URLSearchParams({action:'qu
 $('sheet').addEventListener('close',()=>{openId=null;syncHash()});
 
 // Listem
-function bar(){const c=L.filter(l=>pick.has(l.full)),sum=c.reduce((a,l)=>a+(l.p||0),0);$('mineN').textContent=c.length||'';$('bar').hidden=!c.length;
+const ekle=()=>{const c=L.filter(l=>pick.has(l.full)&&!l.set),R=[],near=(x,y)=>x.a===x.z&&y.a===y.z?Math.abs(Math.log(x.a/y.a))<.22:x.k===y.k&&x.sk===y.sk;for(let i=0;i<3;i++)for(const l of c){const x=yan(l)[i];if(x&&!pick.has(x.l.full)&&!R.some(y=>near(y.l,x.l))&&!c.some(y=>near(y,x.l)))R.push({...x,ek:''})}return R.slice(0,4)};
+function serit(){const e=ekle();$('sth').textContent=e.length?'Listendekilerin yanına':'Nereden başlamalı';$('rc').innerHTML=e.length?e.map(x=>mini(x.l,x)).join(''):BAS.map(([id,w])=>{const l=byId.get(id);return l?mini(l,{neden:w}):''}).join('')}
+function bar(){serit();const c=L.filter(l=>pick.has(l.full)),sum=c.reduce((a,l)=>a+(l.p||0),0);$('mineN').textContent=c.length||'';$('bar').hidden=!c.length;
  $('barT').innerHTML=`${c.length} lens, <b class="num">${tl(sum)}</b>`}
 function mylist(){const c=L.filter(l=>pick.has(l.full)),miss=c.filter(l=>!l.p).length;
  if(!c.length){$('dlB').innerHTML='<div class="empty"><h3>Listen boş</h3><p>Lens kartlarındaki "Ekle" ile lensleri buraya topla; toplam fiyatı ve karşılaştırmayı burada görürsün.</p></div>';return}
@@ -435,7 +240,8 @@ function mylist(){const c=L.filter(l=>pick.has(l.full)),miss=c.filter(l=>!l.p).l
  $('dlB').innerHTML=`<ul class="mine-rows">${c.map(l=>`<li><button type="button" data-open="${l.i}" style="text-align:left;font-weight:600">${esc(l.full)}</button><span class="num">${l.p?tl(l.p):'fiyat yok'}</span><button type="button" class="rm" data-add="${l.i}" aria-label="${esc(l.full)}: listemden çıkar">Çıkar</button></li>`).join('')}</ul>
  <div class="total"><span>Toplam${miss?` (${miss} lensin fiyatı yok)`:''}</span><span class="num">${tl(c.reduce((a,l)=>a+(l.p||0),0))}</span></div>
  <div class="acts"><button type="button" id="copy">Listeyi kopyala</button><button type="button" id="clear">Listeyi temizle</button></div>
- ${c.length>1?`<section><h4>Karşılaştırma${c.length>6?' (ilk 6 lens)':''}</h4><div class="scroll"><table class="cmp"><thead><tr><th></th>${cc.map(l=>`<th scope="col">${esc(l.full)}</th>`).join('')}</tr></thead><tbody>${K.map(k=>`<tr><th scope="row">${k}</th>${R.map(m=>`<td>${esc(m.get(k)??'Bilinmiyor')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`:'<p class="sm">Karşılaştırma tablosu için en az iki lens ekle.</p>'}`}
+ ${ekle().length?`<section><h4>Listene ne eklenebilir</h4>${kutular(ekle())}</section>`:''}
+ ${c.length>1?`<section><h4>Karşılaştırma${c.length>6?' (ilk 6 lens)':''}</h4><div class="scroll"><table class="cmp"><thead><tr><th></th>${cc.map(l=>`<th scope="col">${esc(l.full)}</th>`).join('')}</tr></thead><tbody>${K.map(k=>`<tr><th scope="row">${k}</th>${R.map(m=>`<td>${esc(m.get(k)??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`:'<p class="sm">Karşılaştırma tablosu için en az iki lens ekle.</p>'}`}
 const showList=()=>{mylist();const d=$('dlg');if(!d.open)d.showModal()};
 $('mine').addEventListener('click',showList);$('barGo').addEventListener('click',showList);
 function toggle(i){const l=L[i],on=!pick.has(l.full);on?pick.add(l.full):pick.delete(l.full);save();bar();
@@ -447,7 +253,9 @@ document.addEventListener('click',async e=>{const t=e.target;
  const cl=t.closest('[data-close]');if(cl){cl.closest('dialog').close();return}
  const a=t.closest('[data-add]');if(a){toggle(+a.dataset.add);return}
  const o=t.closest('[data-open]');if(o){if($('dlg').open)$('dlg').close();openLens(+o.dataset.open);return}
- const al=t.closest('[data-all]');if(al){S.all=al.dataset.all==='1';go();return}
+ const al=t.closest('[data-all]');if(al){const v=al.dataset.all;S.fe=S.fe.filter(x=>x!=='İndirimde');if(v==='ind')S.fe.push('İndirimde');else S.all=v==='1';go();return}
+ const gv=t.closest('[data-gor]');if(gv){gor=gv.dataset.gor;try{localStorage.setItem('fujix-gorunum',gor)}catch{}controls();list();return}
+ const kl=t.closest('[data-kol]');if(kl){const k=+kl.dataset.kol;TS=TS?.k===k?(TS.d>0?{k,d:-1}:null):{k,d:1};list();$('list').querySelector(`[data-kol="${k}"]`)?.focus({preventScroll:true});return}
  const m=t.closest('[data-mc],[data-mr]');if(m){const c=m.dataset.mc??'',r=m.dataset.mr??'';if(S.mc===c&&S.mr===r){S.mc='';S.mr=''}else{S.mc=c;S.mr=r}go();return}
  const g=t.closest('.grp');if(g){const k=g.dataset.g;shut.has(k)?shut.delete(k):shut.add(k);list();return}
  if(t.id==='copy'){const s=L.filter(l=>pick.has(l.full)).map(l=>l.full+(l.p?': '+tl(l.p)+', '+l.sel[0].s:'')).join('\n');try{await navigator.clipboard.writeText(s);t.textContent='Kopyalandı'}catch{t.textContent='Kopyalanamadı'}setTimeout(()=>{if(t.isConnected)t.textContent='Listeyi kopyala'},1800);return}
@@ -469,15 +277,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&fl.classList.contai
 $('mxgo').addEventListener('click',()=>$('lensler').scrollIntoView({block:'start'}));
 
 // Öneriler, fırsatlar, özet
-const B=[['viltrox-35mm-f1-7-air','Uygun fiyatlı ilk sabit odak; iç mekân ve günlük kullanım.'],['viltrox-56mm-f1-7-air','Portreye uygun fiyatlı giriş.'],['sigma-18-50mm-f2-8','Küçük ve aydınlık genel amaçlı zoom.'],['fujifilm-xf-70-300mm-f4-5-6','Spor, kuş ve uzak çekim.']];
-$('rc').innerHTML=B.map(([id,w])=>{const l=byId.get(id);return l?`<button type="button" class="pick" data-open="${l.i}"><span style="font-weight:650">${esc(l.full)}</span><span class="num">${l.p?tl(l.p):'Fiyat yok'}</span><span class="why">${w}</span></button>`:''}).join('');
 const f=de.firsatlar||[];$('deals').hidden=!f.length;
 $('dl').innerHTML=f.map(x=>{const l=L.find(k=>k.full===x.lens||k.id===x.id);return`<${l?`button type="button" data-open="${l.i}"`:'div'} class="pick"><span style="font-weight:650">${esc(x.lens)}</span><span class="num">${tl(x.fiyat)}</span><span class="why">${esc(x.satici)}. ${esc((x.neden||[]).join('; '))}.</span></${l?'button':'div'}>`}).join('');
-{const sellers=new Set(L.flatMap(l=>l.every.map(s=>s.s))).size,pn=L.filter(l=>l.p).length,when=pr.guncel?new Date(pr.guncel).toLocaleString('tr-TR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
+{const sellers=new Set(L.flatMap(l=>l.every.map(s=>s.s))).size,pn=L.filter(l=>l.p).length,when=data.guncel?new Date(data.guncel).toLocaleString('tr-TR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
  $('stats').textContent=`${L.length} X-mount lensin ${pn} tanesi şu an satışta. Fiyatlar ${sellers} satıcıdan günde üç kez okunur${when?`; son okuma ${when}`:''}.`}
 
 go();bar();
 if(openId)openLens(byId.get(openId).i,true);
 addEventListener('hashchange',()=>{const h=fromHash();S=clean(h);go();if(h.l&&byId.has(h.l)&&h.l!==openId)openLens(byId.get(h.l).i);else if(!h.l&&$('sheet').open)$('sheet').close()});
-})()</script>
+</script>
 </body></html>

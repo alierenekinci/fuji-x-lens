@@ -6,11 +6,14 @@ Türkiye'de satılan Fujifilm X uyumlu lensleri karşılaştıran, fiyatları g�
 
 ## Neler var?
 
-- Lensleri odak uzaklığı ve diyaframa göre gösteren etkileşimli harita
+- Odak aralığı ve diyaframa göre lens matrisi
 - Tüm X-mount lensler: otofokuslu ve manuel, fiyatı bulunamayanlar dahil
 - Kullanım amacı, marka ve seri, tür ve alt tür, diyafram, odak uzaklığı, fiyat, ağırlık ve özelliğe göre filtre; gruplama, karşılaştırma ve alışveriş listesi
-- Her lens için teknik özellikler, kadraj çizimi ve açık lisanslı örnek fotoğraflar
-- Satıcı fiyatları, fiyat geçmişi ve anlık fırsatlar
+- Her lens için diyafram aralığı ve yaprak sayısı, netleme motoru, optik yapı, büyütme ve diğer teknik özellikler; hepsi yan yana tablo görünümünde
+- İnceleme sitelerinden kaynak bağlantılı görüş özetleri, kadraj ve diyafram çizimleri, açık lisanslı örnek fotoğraflar
+- Öneri motoru: yanına ne alınır, yerine ne düşünülür, bütçeye ve eldeki lenslere göre set (`oneri.html`)
+- Güncel fiyatlı rehber yazıları (`rehber.html`)
+- Satıcı fiyatları, fiyat geçmişi ve kartta gerçek indirim rozeti
 
 ## Nasıl çalışır?
 
@@ -27,7 +30,9 @@ GitHub zamanlanmış çalışmaları geciktirebilir.
 | `config/kaynaklar.json` | Okunan satıcı sayfaları |
 | `config/tarama.json` | Fiyatı bulunamayan lensler için satıcı taramasının kaydı |
 | `config/ayarlar.json` | Fırsat eşikleri ve isteğe bağlı hedef fiyatlar |
-| `site/data/lenses.json` | Lensler ve teknik özellikler |
+| `site/cekirdek.js` | Ortak çekirdek: veri yükleme, indirim hesabı ve öneri motoru |
+| `site/data/lenses.json` | Lensler ve teknik özellikler (`x`: optik yapı, yaprak, en kısık diyafram, büyütme, motor, halka, yıl) |
+| `site/data/gorusler.json` | İnceleme puanı ve görüş özetleri, kaynak adresiyle |
 | `site/data/prices.json` | Güncel fiyatlar |
 | `site/data/history.json` | Fiyat geçmişi |
 | `site/data/deals.json` | Şu anki fırsatlar |
@@ -42,6 +47,16 @@ Stoktaki bir ürün, aşağıdakilerden biri geçerliyse fırsat sayılır:
 - `config/ayarlar.json` içinde o lens için bir hedef fiyat var ve fiyat ona indi.
 
 İlk iki kural için aynı satıcıdan en az 6 önceki okuma gerekir. Satıcının yazdığı "eski fiyat" dikkate alınmaz. Aşırı değişen bir fiyat, iki kez üst üste görülmeden kabul edilmez.
+
+## İndirim rozeti
+
+Karttaki rozet, stoktaki en uygun fiyat aynı satıcının son 30 gündeki olağan fiyatından en az %3 ucuzsa çıkar. Satıcının yazdığı "eski fiyat" kullanılmaz.
+
+## Veri kaynakları
+
+Teknik veriler üretici sayfalarından, İngilizce Wikipedia'nın Fujifilm X-mount maddesinden, Les Deux Pieds Dehors lens listesinden ve PetaPixel PixelMeter'dan derlendi. Kaynakta bulunmayan alan boş bırakılır. Görüşler, `gorusler.json` içindeki adreslerdeki incelemelerin kısa özetleridir. Ürün görselleri kopyalanmaz; satıcının sayfasındaki adresten, satıcı adıyla gösterilir.
+
+`node scripts/dogrula.mjs` verinin tutarlılığını ve öneri motorunu denetler.
 
 ## Kendi kopyanı çalıştırmak
 

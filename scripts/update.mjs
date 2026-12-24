@@ -45,6 +45,22 @@ export function product(h) {
   const p = tag && num(tag.match(/content=["']([^"']+)/i)?.[1] || '');
   return p ? { p, stok: !/stokta yok|tükendi|gelince haber ver/i.test(text(h).slice(0, 6000)) } : null;
 }
+// Ürün görselinin adresi: yapılandırılmış veri, yoksa og:image. Dosya kopyalanmaz, sitede satıcının adresinden ve satıcı adıyla gösterilir.
+export function image(h, base) {
+  const ok = u => { try { u = new URL(String(u).replace(/&amp;/g, '&'), base); if (u.protocol === 'http:') u.protocol = 'https:'; return u.protocol === 'https:' && !/logo|placeholder|no-?image|resim-?yok|default|favicon/i.test(u.pathname) ? u.href : null; } catch { return null; } };
+  for (const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let j; try { j = JSON.parse(m[1].trim()); } catch { continue; }
+    const q = [j];
+    while (q.length) {
+      const o = q.shift(); if (!o || typeof o !== 'object') continue;
+      if (Array.isArray(o)) { q.push(...o); continue; }
+      if ([].concat(o['@type'] || []).includes('Product')) for (const i of [].concat(o.image || [])) { const u = ok(typeof i === 'object' ? i?.url || i?.contentUrl : i); if (u) return u; }
+      if (o['@graph']) q.push(o['@graph']); if (o.mainEntity) q.push(o.mainEntity);
+    }
+  }
+  const t = h.match(/<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]*>/i)?.[0], u = t?.match(/content=["']([^"']+)/i)?.[1];
+  return u ? ok(u) : null;
+}
 // Liste sayfası: ürün adından hemen sonra gelen TL fiyatı. sira: eski ve yeni fiyat yan yana yazılıyorsa kaçıncısı (varsayılan 1).
 export function listing(h, re, sira = 1) {
   const t = text(h), m = new RegExp(re, 'i').exec(t); if (!m) return null;
@@ -95,7 +111,8 @@ for (const s of sources) {
     const key = `${s.lens}|${s.satici}`, H = hist[key] ??= [];
     // Bir okuma öncekinden aşırı farklıysa iki çalıştırma üst üste görülmeden kabul edilmez.
     if (old && (r.p < old.p * 0.5 || r.p > old.p * 2.5) && old.supheli !== r.p) { old.supheli = r.p; throw new Error(`şüpheli fiyat ${r.p}, teyit bekliyor`); }
-    const item = { s: s.satici, p: r.p, y: !!s.yetkili, on: today, oto: true, stok: r.stok, url: s.url };
+    const item = { s: s.satici, p: r.p, y: !!s.yetkili, on: today, oto: true, stok: r.stok, url: s.url }, img = s.ara ? null : image(h, s.url);
+    if (img) item.img = img;
     old ? (delete old.supheli, Object.assign(old, item)) : list.push(item);
     if (r.stok) H.push([now, r.p]);
     hist[key] = H.slice(-400);

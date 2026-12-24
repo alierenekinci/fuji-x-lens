@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Lens önerisi: bütçene ve lenslerine göre Fuji X seti</title>
+<meta name="description" content="Bütçeni, ne çektiğini ve elindeki lensleri söyle; Türkiye'deki güncel fiyatlarla Fuji X lens seti ve yanına ne alınır önerisi al.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F3F4F2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="stil.css?v=3"></head><body>
+<header class="site"><a class="mark" href="./">Fuji X lens rehberi</a>
+ <nav class="nav" aria-label="Sayfalar"><a href="./">Lensler</a><a href="oneri.html" aria-current="page">Öneri</a><a href="rehber.html">Rehber</a></nav></header>
+<main class="page">
+ <h1>Bütçene ve lenslerine göre öneri</h1>
+ <p class="lead">Elindeki lensleri ve ne çektiğini seç. Sonuçlar satıcılardaki güncel fiyatlarla, sen değiştirdikçe yenilenir.</p>
+ <form class="form" id="form" onsubmit="return false">
+  <fieldset><legend>Ne çekeceksin? <span class="sm">En çok dört seçim</span></legend><div class="chips" id="isler"></div></fieldset>
+  <fieldset><legend><label for="butce">Bütçen</label></legend><div class="bud"><input type="range" id="butce" min="0" max="100" step="1"><output class="num" id="butceT" for="butce"></output></div></fieldset>
+  <fieldset><legend><label for="elde">Elinde hangi lensler var?</label></legend><div class="own"><select id="elde"></select><div class="chips" id="eldeL"></div></div></fieldset>
+  <fieldset><legend>Tercihler</legend><div class="chips"><button type="button" id="af" aria-pressed="true">Yalnızca otofokus</button><button type="button" id="hafif" aria-pressed="false">Hafif olsun</button></div></fieldset>
+ </form>
+ <section class="res" id="yan" hidden aria-live="polite"></section>
+ <section class="res" id="sonuc" aria-live="polite"></section>
+ <p class="note" style="margin-top:28px">Öneriler odak aralığı, ışık, inceleme puanı, fiyat, filtre çapı, hava koruması ve ağırlığa bakılarak hesaplanır. Almadan önce fiyatı ve stoğu satıcıda teyit et.</p>
+</main>
+<footer>Bağımsız bir derlemedir; Fujifilm veya satıcılarla bağlantısı yoktur.</footer>
+<script type="module">
+import{load,tl,esc,nf,GOALS,sets,pairs,mini,bindPhotos}from'./cekirdek.js?v=3';
+const $=i=>document.getElementById(i),data=await load();
+if(!data){$('sonuc').innerHTML='<p>Lens verisi yüklenemedi. Sayfayı yenile.</p>';throw new Error('veri yok')}
+const L=data.L,byId=new Map(L.map(l=>[l.id,l]));bindPhotos(L);
+// Kaydırıcı 5.000 ile 250.000 TL arasında, düşük bütçede daha ince adımlı
+const deger=v=>{const x=5000*50**(v/100),a=x<20000?500:x<60000?1000:5000;return Math.round(x/a)*a},konum=t=>Math.round(Math.log(t/5000)/Math.log(50)*100);
+let S={butce:35000,isler:['Sokak ve günlük','Portre'],elde:[],af:true,hafif:false};
+const temiz=o=>({butce:Math.min(250000,Math.max(5000,+o.butce||35000)),isler:(o.isler||[]).filter(x=>GOALS.includes(x)).slice(0,4),elde:(o.elde||[]).filter(x=>byId.has(x)).slice(0,8),af:o.af!==false&&o.af!=='0',hafif:o.hafif===true||o.hafif==='1'});
+{const h=new URLSearchParams(location.hash.slice(1));if([...h].length)S=temiz({butce:h.get('b'),isler:h.get('i')?.split(',')||[],elde:h.get('e')?.split(',')||[],af:h.get('af'),hafif:h.get('hf')});else{try{const o=JSON.parse(localStorage.getItem('fujix-oneri')||'null');if(o)S=temiz(o)}catch{}}}
+$('elde').innerHTML='<option value="">Lens ekle</option>'+[...new Set(L.map(l=>l.b))].map(b=>`<optgroup label="${esc(b)}">${L.filter(l=>l.b===b&&!l.set&&!l.soon).sort((x,y)=>x.a-y.a||x.z-y.z).map(l=>`<option value="${l.id}">${esc(l.full)}</option>`).join('')}</optgroup>`).join('');
+$('butce').value=konum(S.butce);
+function ciz(){
+ $('isler').innerHTML=GOALS.map(g=>`<button type="button" data-is="${esc(g)}" aria-pressed="${S.isler.includes(g)}">${esc(g)}</button>`).join('');
+ $('butceT').textContent=tl(S.butce);$('af').setAttribute('aria-pressed',S.af);$('hafif').setAttribute('aria-pressed',S.hafif);
+ $('eldeL').innerHTML=S.elde.map(i=>`<button type="button" data-cik="${i}" aria-label="${esc(byId.get(i).full)}: çıkar">${esc(byId.get(i).full)} ×</button>`).join('');
+ try{localStorage.setItem('fujix-oneri',JSON.stringify(S))}catch{}
+ history.replaceState(null,'','#'+new URLSearchParams({b:S.butce,i:S.isler.join(','),e:S.elde.join(','),af:S.af?'1':'0',hf:S.hafif?'1':'0'}));
+ // Yanına ne alınır
+ const y=$('yan');y.hidden=!S.elde.length;
+ y.innerHTML=S.elde.map(i=>{const l=byId.get(i),p=pairs(l,L).filter(x=>!S.elde.includes(x.l.id));return p.length?`<div><h2>${esc(l.full)} yanına</h2><div class="minis" style="margin-top:12px">${p.map(x=>mini(x.l,{...x,link:'./'})).join('')}</div></div>`:''}).join('');
+ // Set
+ const R=$('sonuc');if(!S.isler.length){R.innerHTML='<p class="note">Set önerisi için yukarıdan en az bir kullanım seç.</p>';return}
+ const s=sets(S,L),not=[];
+ for(const[u,l]of s.elinde)not.push(`<b>${esc(u)}</b> için elindeki ${esc(l.full)} yeterli, ayrıca lens eklemedim.`);
+ for(const[u,p]of s.eksik)not.push(`<b>${esc(u)}</b> için bu bütçede uygun lens yok${isFinite(p)?`; en ucuzu ${tl(p)}`:''}.`);
+ if(!s.setler.length&&s.enAz)not.push(`Seçtiklerinin hepsi için en az ${tl(s.enAz)} gerekiyor. Bütçeyi artır ya da bir kullanımı çıkar.`);
+ const ad=['Önerim','İkinci seçenek','Üçüncü seçenek'];
+ R.innerHTML=`<h2>${S.elde.length?'Bütçene göre eklenecekler':'Bütçene göre setler'}</h2>${not.length?`<div class="note">${not.map(x=>`<p>${x}</p>`).join('')}</div>`:''}`+s.setler.map((k,i)=>`<article class="set"><header><h3>${ad[i]}</h3><span class="num">${tl(k.sum)}</span></header><div class="minis">${k.items.map(x=>mini(x.l,{rol:x.isler.join(', '),neden:x.neden,link:'./'})).join('')}</div><footer><span class="sm">${k.items.every(x=>x.l.g)?`Toplam ${nf(k.items.reduce((a,x)=>a+x.l.g,0),0)} g, `:''}bütçeden ${tl(S.butce-k.sum)} kalır</span><button type="button" class="btn" data-ekle="${k.items.map(x=>x.l.id).join(',')}">Listeme ekle</button></footer></article>`).join('')}
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.is){const g=t.dataset.is;S.isler=S.isler.includes(g)?S.isler.filter(x=>x!==g):[...S.isler,g].slice(-4);ciz();[...document.querySelectorAll('[data-is]')].find(x=>x.dataset.is===g)?.focus({preventScroll:true})}
+ else if(t.dataset.cik){S.elde=S.elde.filter(x=>x!==t.dataset.cik);ciz()}
+ else if(t.id==='af'||t.id==='hafif'){S[t.id]=!S[t.id];ciz()}
+ else if(t.dataset.ekle){try{const p=new Set(JSON.parse(localStorage.getItem('fujix-liste')||'[]'));for(const i of t.dataset.ekle.split(','))p.add(byId.get(i).full);localStorage.setItem('fujix-liste',JSON.stringify([...p]));t.textContent='Listene eklendi'}catch{t.textContent='Eklenemedi'}}});
+let z;$('butce').addEventListener('input',()=>{S.butce=deger(+$('butce').value);$('butceT').textContent=tl(S.butce);clearTimeout(z);z=setTimeout(ciz,120)});
+$('elde').addEventListener('change',e=>{const v=e.target.value;if(v&&!S.elde.includes(v))S.elde=[...S.elde,v].slice(-8);e.target.value='';ciz()});
+ciz();
+</script></body></html>
