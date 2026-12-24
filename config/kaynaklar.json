@@ -985,5 +985,29 @@
   "satici": "Fotografium",
   "url": "https://fotografium.com/laowa-65mm-f/28-2x-ultra-makro-lens-fujifilm-x",
   "yetkili": true
+ },
+ {
+  "lens": "meike-6-11mm-f3-5-balikgozu-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-6-11mm-f-3-5-fisheye-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "meike-12mm-f2-8-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-12mm-f-2-8-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "meike-28mm-f2-8-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-28mm-f-2-8-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "meike-28mm-f2-8-mf",
+  "satici": "Fotokolik",
+  "url": "https://www.fotokolik.com/meike-mk-28mm-f2.8-lens-fuji-fx-mount1",
+  "yetkili": false
  }
 ]
