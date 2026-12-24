@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-23T21:54:39.032Z",
+ "calisma": "2026-12-24T00:34:58.492Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -88,13 +88,13 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52196,
+   "p": 52088,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20237,
+   "p": 20196,
    "stok": true
   },
   {
@@ -935,6 +935,30 @@
    "satici": "Fotografium",
    "p": 29608,
    "stok": false
+  },
+  {
+   "lens": "meike-6-11mm-f3-5-balikgozu-mf",
+   "satici": "Klasfoto",
+   "p": 17892,
+   "stok": true
+  },
+  {
+   "lens": "meike-12mm-f2-8-mf",
+   "satici": "Klasfoto",
+   "p": 14058,
+   "stok": true
+  },
+  {
+   "lens": "meike-28mm-f2-8-mf",
+   "satici": "Klasfoto",
+   "p": 6134,
+   "stok": true
+  },
+  {
+   "lens": "meike-28mm-f2-8-mf",
+   "satici": "Fotokolik",
+   "p": 6669,
+   "stok": true
   }
  ]
 }
