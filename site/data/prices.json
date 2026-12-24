@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-24T13:42:41.586Z",
+ "guncel": "2026-12-24T21:57:21.529Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -134,7 +134,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-27386",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/930/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-76665.jpeg?revision=1798078018"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/930/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-76665.jpeg?revision=1798142521"
    },
    {
     "s": "Vizörfoto",
@@ -209,7 +209,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-24511",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/972/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-59434.jpeg?revision=1798078043"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/972/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-59434.jpeg?revision=1798142528"
    },
    {
     "s": "Vizörfoto",
@@ -257,7 +257,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-23802",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/068/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-51128.jpeg?revision=1798077570"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/068/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-51128.jpeg?revision=1798143077"
    },
    {
     "s": "Vizörfoto",
@@ -667,7 +667,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-23128",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/782/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-38793.jpeg?revision=1798077876"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/782/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-38793.jpeg?revision=1798143384"
    },
    {
     "s": "Klasfoto",
@@ -761,7 +761,7 @@
   "samyang-af-12mm-f2": [
    {
     "s": "Fotografium",
-    "p": 31152,
+    "p": 31162,
     "y": false,
     "on": "2026-12-24",
     "oto": true,
@@ -1518,7 +1518,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-29593",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/128/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-93290.jpeg?revision=1798077930"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/128/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-93290.jpeg?revision=1798142426"
    }
   ],
   "7artisans-50mm-f1-4-tilt-shift-mf": [
@@ -1614,7 +1614,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 29072,
+    "p": 29080,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -1990,7 +1990,7 @@
   "voigtlander-nokton-23mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 41553,
+    "p": 41566,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2002,7 +2002,7 @@
   "voigtlander-ultron-27mm-f2": [
    {
     "s": "Fotografium",
-    "p": 36353,
+    "p": 36364,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2026,7 +2026,7 @@
   "voigtlander-nokton-35mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 40513,
+    "p": 40526,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2068,7 +2068,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 43634,
+    "p": 43647,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2080,7 +2080,7 @@
   "voigtlander-nokton-50mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 43634,
+    "p": 43647,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2092,7 +2092,7 @@
   "laowa-4mm-f2-8-balikgozu": [
    {
     "s": "Fotografium",
-    "p": 18202,
+    "p": 18208,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
@@ -2104,7 +2104,7 @@
   "laowa-65mm-f2-8-2x-makro": [
    {
     "s": "Fotografium",
-    "p": 29904,
+    "p": 29913,
     "y": true,
     "on": "2026-12-24",
     "oto": true,
