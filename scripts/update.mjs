@@ -46,8 +46,9 @@ export function product(h) {
   return p ? { p, stok: !/stokta yok|tükendi|gelince haber ver/i.test(text(h).slice(0, 6000)) } : null;
 }
 // Ürün görselinin adresi: yapılandırılmış veri, yoksa og:image. Dosya kopyalanmaz, sitede satıcının adresinden ve satıcı adıyla gösterilir.
+const imgUrl = (u, base) => { try { u = new URL(String(u).replace(/&amp;/g, '&'), base); if (u.protocol === 'http:') u.protocol = 'https:'; return u.protocol === 'https:' && !/logo|placeholder|no-?image|resim-?yok|default|favicon|loading|blank|spacer|\.svg$/i.test(u.pathname) ? u.href : null; } catch { return null; } };
 export function image(h, base) {
-  const ok = u => { try { u = new URL(String(u).replace(/&amp;/g, '&'), base); if (u.protocol === 'http:') u.protocol = 'https:'; return u.protocol === 'https:' && !/logo|placeholder|no-?image|resim-?yok|default|favicon/i.test(u.pathname) ? u.href : null; } catch { return null; } };
+  const ok = u => imgUrl(u, base);
   for (const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     let j; try { j = JSON.parse(m[1].trim()); } catch { continue; }
     const q = [j];
@@ -60,6 +61,17 @@ export function image(h, base) {
   }
   const t = h.match(/<meta[^>]+property=["']og:image(?::secure_url)?["'][^>]*>/i)?.[0], u = t?.match(/content=["']([^"']+)/i)?.[1];
   return u ? ok(u) : null;
+}
+// Liste sayfasında ürünün küçük görseli: önce adı (alt/title) eşleşen görsel, yoksa ürün adıyla aynı kutuda, araya fiyat girmeden duran en yakın görsel.
+export function listingImage(h, re, base) {
+  const R = new RegExp(re, 'i'), at = (t, n) => t.match(new RegExp(`\\s${n}=["']([^"']+)`, 'i'))?.[1] || '', src = t => { for (const n of ['data-src', 'data-original', 'data-lazy', 'data-lazy-src', 'src']) { const v = at(t, n), u = v && !v.startsWith('data:') && imgUrl(v, base); if (u) return u; } return null; };
+  const T = [...h.matchAll(/<img\b[^>]*>/gi)].map(m => m[0]);
+  for (const t of T) if (R.test(text(at(t, 'alt'))) || R.test(text(at(t, 'title')))) { const u = src(t); if (u) return u; }
+  let n = 0; const t = text(h.replace(/<img\b[^>]*>/gi, () => ` \u0001${n++}\u0001 `)), m = R.exec(t); if (!m) return null;
+  const once = t.slice(Math.max(0, m.index - 500), m.index), son = t.slice(m.index + m[0].length, m.index + m[0].length + 300), fiyat = /\d\s*(?:TL|₺)/;
+  const a = [...once.matchAll(/\u0001(\d+)\u0001/g)].pop(), b = son.match(/\u0001(\d+)\u0001/);
+  if (a && !fiyat.test(once.slice(a.index))) { const u = src(T[a[1]]); if (u) return u; }
+  return b && !fiyat.test(son.slice(0, b.index)) ? src(T[b[1]]) : null;
 }
 // Liste sayfası: ürün adından hemen sonra gelen TL fiyatı. sira: eski ve yeni fiyat yan yana yazılıyorsa kaçıncısı (varsayılan 1).
 export function listing(h, re, sira = 1) {
@@ -111,7 +123,7 @@ for (const s of sources) {
     const key = `${s.lens}|${s.satici}`, H = hist[key] ??= [];
     // Bir okuma öncekinden aşırı farklıysa iki çalıştırma üst üste görülmeden kabul edilmez.
     if (old && (r.p < old.p * 0.5 || r.p > old.p * 2.5) && old.supheli !== r.p) { old.supheli = r.p; throw new Error(`şüpheli fiyat ${r.p}, teyit bekliyor`); }
-    const item = { s: s.satici, p: r.p, y: !!s.yetkili, on: today, oto: true, stok: r.stok, url: s.url }, img = s.ara ? null : image(h, s.url);
+    const item = { s: s.satici, p: r.p, y: !!s.yetkili, on: today, oto: true, stok: r.stok, url: s.url }, img = s.ara ? listingImage(h, s.ara, s.url) : image(h, s.url);
     if (img) item.img = img;
     old ? (delete old.supheli, Object.assign(old, item)) : list.push(item);
     if (r.stok) H.push([now, r.p]);
