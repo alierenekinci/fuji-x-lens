@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-24T21:57:21.529Z",
+ "calisma": "2026-12-25T00:25:55.835Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -958,6 +958,18 @@
    "lens": "meike-28mm-f2-8-mf",
    "satici": "Fotokolik",
    "p": 6669,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-16-80mm-f4",
+   "satici": "Fujifilm Shop",
+   "p": 45999,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xc-15-45mm-f3-5-5-6",
+   "satici": "Fujifilm Shop",
+   "p": 16999,
    "stok": true
   }
  ]
