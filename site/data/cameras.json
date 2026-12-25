@@ -51,7 +51,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "Selfie için öne dönen ekranla gelen giriş seviyesi gövde."
+  "not": "Selfie için öne dönen ekranla gelen giriş seviyesi gövde.",
+  "foto": {
+   "f": "Fujifilm X-A2 20160417.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-A2_20160417.jpg"
+  }
  },
  {
   "id": "fujifilm-x-a3",
@@ -79,7 +85,13 @@
   "pil": "NP-W126S",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "24 MP sensör ve dokunmatik selfie ekranlı giriş seviyesi gövde."
+  "not": "24 MP sensör ve dokunmatik selfie ekranlı giriş seviyesi gövde.",
+  "foto": {
+   "f": "Fujifilm X-A3 20161113a.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-A3_20161113a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-a10",
@@ -132,7 +144,13 @@
   "pil": "NP-W126S",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "Faz algılamalı AF'yi X-A serisine getiren ilk model."
+  "not": "Faz algılamalı AF'yi X-A serisine getiren ilk model.",
+  "foto": {
+   "f": "Fujifilm X-A5 17 feb 2018a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-A5_17_feb_2018a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-a7",
@@ -160,7 +178,13 @@
   "pil": "NP-W126S",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "Geniş 3,5 inç döner dokunmatik ekran ve 4K 30p video sunan son X-A modeli."
+  "not": "Geniş 3,5 inç döner dokunmatik ekran ve 4K 30p video sunan son X-A modeli.",
+  "foto": {
+   "f": "Fujifilm X-A7 26 oct 2019a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-A7_26_oct_2019a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-a20",
@@ -206,7 +230,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "karma",
-  "not": "X-Pro1'in sensörünü daha küçük ve uygun fiyatlı, OLED vizörlü bir gövdeye taşıdı."
+  "not": "X-Pro1'in sensörünü daha küçük ve uygun fiyatlı, OLED vizörlü bir gövdeye taşıdı.",
+  "foto": {
+   "f": "Fujifilm X-E1.jpg",
+   "a": "Raphaell77",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-E1.jpg"
+  }
  },
  {
   "id": "fujifilm-x-e2",
@@ -235,7 +265,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "karma",
-  "not": "Sensör üstü faz algılamalı AF ile X-E serisine belirgin hız kazandırdı."
+  "not": "Sensör üstü faz algılamalı AF ile X-E serisine belirgin hız kazandırdı.",
+  "foto": {
+   "f": "Fuji X-E2.jpg",
+   "a": "Scott Hill",
+   "lic": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fuji_X-E2.jpg"
+  }
  },
  {
   "id": "fujifilm-x-e2s",
@@ -262,7 +298,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "karma",
-  "not": "X-E2'nin elektronik deklanşör ve yenilenmiş AF ile güncellenmiş sürümü."
+  "not": "X-E2'nin elektronik deklanşör ve yenilenmiş AF ile güncellenmiş sürümü.",
+  "foto": {
+   "f": "Fujifilm X-E2S front-left 2016 China P&E.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-E2S_front-left_2016_China_P%26E.jpg"
+  }
  },
  {
   "id": "fujifilm-x-e3",
@@ -292,7 +334,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "Bluetooth ve dokunmatik ekranı getiren, D-pad'siz sade arka tasarımlı kompakt gövde."
+  "not": "Bluetooth ve dokunmatik ekranı getiren, D-pad'siz sade arka tasarımlı kompakt gövde.",
+  "foto": {
+   "f": "Fujifilm X-E3 02 Oct 2017a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-E3_02_Oct_2017a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-e4",
@@ -322,7 +370,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "Serinin en ince gövdesi; selfie için 180° eğilen ekran ve minimal kontroller."
+  "not": "Serinin en ince gövdesi; selfie için 180° eğilen ekran ve minimal kontroller.",
+  "foto": {
+   "f": "Fujifilm X-E4 28 Feb 2021a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-E4_28_Feb_2021a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-e5",
@@ -351,7 +405,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-II",
   "kumanda": "karma",
-  "not": "X-E serisine ilk kez gövde içi sabitleme (7 stop) ve 40 MP sensör getirdi; film simülasyonu kadranı var."
+  "not": "X-E serisine ilk kez gövde içi sabitleme (7 stop) ve 40 MP sensör getirdi; film simülasyonu kadranı var.",
+  "foto": {
+   "f": "Fujifilm X-E5 4 jul 2025a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-E5_4_jul_2025a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-h1",
@@ -381,7 +441,13 @@
   "pil": "NP-W126S",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "Gövde içi sabitlemeye (IBIS) sahip ilk X gövde; derin kabzalı, video odaklı amiral gemisi."
+  "not": "Gövde içi sabitlemeye (IBIS) sahip ilk X gövde; derin kabzalı, video odaklı amiral gemisi.",
+  "foto": {
+   "f": "Fujifilm X-H1 17 feb 2018a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-H1_17_feb_2018a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-h2s",
@@ -410,7 +476,13 @@
   "pil": "NP-W235",
   "kart": "CFexpress Tip B + SD UHS-II",
   "kumanda": "psam",
-  "not": "İlk yığınlı (stacked) X-Trans sensör; 40 kare/sn kesintisiz çekim ve hız odaklı amiral gemisi."
+  "not": "İlk yığınlı (stacked) X-Trans sensör; 40 kare/sn kesintisiz çekim ve hız odaklı amiral gemisi.",
+  "foto": {
+   "f": "Fujifilm X-H2S 17 Jul 2022a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-H2S_17_Jul_2022a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-h2",
@@ -439,7 +511,13 @@
   "pil": "NP-W235",
   "kart": "CFexpress Tip B + SD UHS-II",
   "kumanda": "psam",
-  "not": "İlk 40 MP X-Trans sensörlü gövde; 8K video ve 160 MP piksel kaydırmalı çoklu çekim."
+  "not": "İlk 40 MP X-Trans sensörlü gövde; 8K video ve 160 MP piksel kaydırmalı çoklu çekim.",
+  "foto": {
+   "f": "Fujifilm X-H2 - front view - by Henry Söderlund (52435893413).jpg",
+   "a": "Henry Söderlund",
+   "lic": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-H2_-_front_view_-_by_Henry_S%C3%B6derlund_%2852435893413%29.jpg"
+  }
  },
  {
   "id": "fujifilm-x-m1",
@@ -467,7 +545,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "X-Trans sensörü vizörsüz, küçük ve uygun fiyatlı bir gövdeye taşıyan ilk model."
+  "not": "X-Trans sensörü vizörsüz, küçük ve uygun fiyatlı bir gövdeye taşıyan ilk model.",
+  "foto": {
+   "f": "Fujifilm X-M1 2014 CP+.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-M1_2014_CP%2B.jpg"
+  }
  },
  {
   "id": "fujifilm-x-m5",
@@ -496,7 +580,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "psam",
-  "not": "En hafif X gövdelerden; vizörsüz, film simülasyonu kadranlı ve vlog odaklı kompakt model."
+  "not": "En hafif X gövdelerden; vizörsüz, film simülasyonu kadranlı ve vlog odaklı kompakt model.",
+  "foto": {
+   "f": "Fujifilm X-M5 18 oct 2024a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-M5_18_oct_2024a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-pro1",
@@ -525,7 +615,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "karma",
-  "not": "İlk X-mount gövde ve ilk X-Trans sensörlü model; hibrit optik/elektronik vizörlü telemetre tarzı tasarım."
+  "not": "İlk X-mount gövde ve ilk X-Trans sensörlü model; hibrit optik/elektronik vizörlü telemetre tarzı tasarım.",
+  "foto": {
+   "f": "130128 Fujifilm X-Pro1 001.jpg",
+   "a": "Nienetwiler",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:130128_Fujifilm_X-Pro1_001.jpg"
+  }
  },
  {
   "id": "fujifilm-x-pro2",
@@ -554,7 +650,13 @@
   "pil": "NP-W126",
   "kart": "2x SD (biri UHS-II)",
   "kumanda": "klasik",
-  "not": "Hava koşullarına dayanıklı ilk X-Pro; çift kart yuvası ve enstantane kadranına entegre ISO kadranı."
+  "not": "Hava koşullarına dayanıklı ilk X-Pro; çift kart yuvası ve enstantane kadranına entegre ISO kadranı.",
+  "foto": {
+   "f": "Fujifilm X-Pro2 front-left 2016 China P&E.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-Pro2_front-left_2016_China_P%26E.jpg"
+  }
  },
  {
   "id": "fujifilm-x-pro3",
@@ -584,7 +686,13 @@
   "pil": "NP-W126S",
   "kart": "2x SD UHS-I",
   "kumanda": "klasik",
-  "not": "Ana ekranı içe dönük gizlenen, titanyum üst kapaklı film makinesi hissi veren telemetre tarzı gövde."
+  "not": "Ana ekranı içe dönük gizlenen, titanyum üst kapaklı film makinesi hissi veren telemetre tarzı gövde.",
+  "foto": {
+   "f": "Fujifilm X-Pro3 26 oct 2019a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-Pro3_26_oct_2019a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-s10",
@@ -614,7 +722,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "psam",
-  "not": "PASM mod kadranı ve derin kabzayla gelen ilk X-S; kompakt gövdede IBIS."
+  "not": "PASM mod kadranı ve derin kabzayla gelen ilk X-S; kompakt gövdede IBIS.",
+  "foto": {
+   "f": "Fujifilm X-S10 25 nov 2020a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-S10_25_nov_2020a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-s20",
@@ -643,7 +757,13 @@
   "pil": "NP-W235",
   "kart": "SD UHS-I",
   "kumanda": "psam",
-  "not": "Büyük NP-W235 batarya, vlog modu ve 6.2K video ile hibrit içerik üreticilerine yönelik gövde."
+  "not": "Büyük NP-W235 batarya, vlog modu ve 6.2K video ile hibrit içerik üreticilerine yönelik gövde.",
+  "foto": {
+   "f": "Fujifilm X-S20 19 aug 2023a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-S20_19_aug_2023a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t1",
@@ -672,7 +792,13 @@
   "pil": "NP-W126",
   "kart": "SD UHS-II",
   "kumanda": "klasik",
-  "not": "Klasik ISO/enstantane kadranlı X-T tasarımını başlatan, hava koşullarına dayanıklı ilk X gövde."
+  "not": "Klasik ISO/enstantane kadranlı X-T tasarımını başlatan, hava koşullarına dayanıklı ilk X gövde.",
+  "foto": {
+   "f": "Fujifilm X-T1 front-left 2016 China P&E.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T1_front-left_2016_China_P%26E.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t2",
@@ -702,7 +828,13 @@
   "pil": "NP-W126",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "X serisinde 4K video ve çift UHS-II yuvasını getiren ilk gövdelerden; 3 yönlü eğilen ekran."
+  "not": "X serisinde 4K video ve çift UHS-II yuvasını getiren ilk gövdelerden; 3 yönlü eğilen ekran.",
+  "foto": {
+   "f": "Fujifilm X-T2 20160716a.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T2_20160716a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t3",
@@ -732,7 +864,13 @@
   "pil": "NP-W126S",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "İlk arkadan aydınlatmalı X-Trans CMOS 4 sensörlü gövde; dahili 4K 60p 10-bit kayıt."
+  "not": "İlk arkadan aydınlatmalı X-Trans CMOS 4 sensörlü gövde; dahili 4K 60p 10-bit kayıt.",
+  "foto": {
+   "f": "Fujifilm X-T3 7 sep 2018a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T3_7_sep_2018a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t4",
@@ -762,7 +900,13 @@
   "pil": "NP-W235",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "X-T serisinde ilk gövde içi sabitleme (6,5 stop) ve yeni NP-W235 batarya; tam açılır ekran."
+  "not": "X-T serisinde ilk gövde içi sabitleme (6,5 stop) ve yeni NP-W235 batarya; tam açılır ekran.",
+  "foto": {
+   "f": "Fujifilm X-T4 29 apr 2020a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T4_29_apr_2020a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t5",
@@ -792,7 +936,13 @@
   "pil": "NP-W235",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "İlk 40 MP X-Trans gövdelerden; klasik kadranlara ve küçük gövdeye geri dönüş."
+  "not": "İlk 40 MP X-Trans gövdelerden; klasik kadranlara ve küçük gövdeye geri dönüş.",
+  "foto": {
+   "f": "Fujifilm X-T5 4 nov 2022a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t6",
@@ -820,7 +970,13 @@
   "pil": "NP-W255",
   "kart": "2x SD UHS-II",
   "kumanda": "klasik",
-  "not": "Altıncı nesil 40,2 MP X-Trans CMOS 6 HR sensör, 8 stop IBIS ve 8K 30p video; 2 Aralık 2026'da duyuruldu."
+  "not": "Altıncı nesil 40,2 MP X-Trans CMOS 6 HR sensör, 8 stop IBIS ve 8K 30p video; 2 Aralık 2026'da duyuruldu.",
+  "foto": {
+   "f": "Fujifilm X-T6 5 dec 2026a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T6_5_dec_2026a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t10",
@@ -849,7 +1005,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "karma",
-  "not": "X-T1'in küçük ve uygun fiyatlı kardeşi; Auto modu kolu ve dahili flaş."
+  "not": "X-T1'in küçük ve uygun fiyatlı kardeşi; Auto modu kolu ve dahili flaş.",
+  "foto": {
+   "f": "Fujifilm X-T10 20160417.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T10_20160417.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t20",
@@ -879,7 +1041,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "24 MP X-Trans III sensör ve 4K videoyu kompakt X-T gövdesine taşıdı."
+  "not": "24 MP X-Trans III sensör ve 4K videoyu kompakt X-T gövdesine taşıdı.",
+  "foto": {
+   "f": "Fujifilm X-T20 20170226.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T20_20170226.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t30",
@@ -909,7 +1077,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "X-T3'ün sensör ve işlemcisini küçük gövdeye taşıyan, AF joystick'li model."
+  "not": "X-T3'ün sensör ve işlemcisini küçük gövdeye taşıyan, AF joystick'li model.",
+  "foto": {
+   "f": "Fujifilm X-T30 27 Mar 2019a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T30_27_Mar_2019a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t30-ii",
@@ -939,7 +1113,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "X-T30'un daha yüksek çözünürlüklü ekran ve güncel yazılımla yenilenmiş sürümü."
+  "not": "X-T30'un daha yüksek çözünürlüklü ekran ve güncel yazılımla yenilenmiş sürümü.",
+  "foto": {
+   "f": "Fujifilm X-T30 II.jpg",
+   "a": "Henry Söderlund",
+   "lic": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T30_II.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t50",
@@ -968,7 +1148,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-II",
   "kumanda": "karma",
-  "not": "40 MP sensör ve 7 stop IBIS'i kompakt gövdeye taşıdı; üstte film simülasyonu kadranı var."
+  "not": "40 MP sensör ve 7 stop IBIS'i kompakt gövdeye taşıdı; üstte film simülasyonu kadranı var.",
+  "foto": {
+   "f": "Fujifilm X-T50 25 may 2025a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T50_25_may_2025a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t30-iii",
@@ -997,7 +1183,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "kumanda": "karma",
-  "not": "X-Processor 5 ile konu algılamalı AF ve 6.2K video kazanan hafif gövde; film simülasyonu kadranı eklendi."
+  "not": "X-Processor 5 ile konu algılamalı AF ve 6.2K video kazanan hafif gövde; film simülasyonu kadranı eklendi.",
+  "foto": {
+   "f": "Fujifilm X-T30 III 25 oct 2025a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T30_III_25_oct_2025a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t100",
@@ -1025,7 +1217,13 @@
   "pil": "NP-W126",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "X-T görünümlü, Bayer sensörlü giriş seviyesi vizörlü gövde."
+  "not": "X-T görünümlü, Bayer sensörlü giriş seviyesi vizörlü gövde.",
+  "foto": {
+   "f": "Fujifilm X-T100 8 Jun 2018a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T100_8_Jun_2018a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-t200",
@@ -1053,7 +1251,13 @@
   "pil": "NP-W126S",
   "kart": "SD",
   "kumanda": "psam",
-  "not": "Geniş 3,5 inç döner ekranlı, vlog odaklı giriş seviyesi gövde."
+  "not": "Geniş 3,5 inç döner ekranlı, vlog odaklı giriş seviyesi gövde.",
+  "foto": {
+   "f": "Fujifilm X-T200 9 feb 2020a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T200_9_feb_2020a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-half",
@@ -1079,7 +1283,13 @@
   "pil": "NP-W126S",
   "kart": "SD UHS-I",
   "lens": "10,8mm F2,8 (32mm karşılığı)",
-  "not": "Yarım kare film makinelerinden esinlenen dikey formatlı ultra hafif kompakt; film kolu ile 2'si 1 arada kareler."
+  "not": "Yarım kare film makinelerinden esinlenen dikey formatlı ultra hafif kompakt; film kolu ile 2'si 1 arada kareler.",
+  "foto": {
+   "f": "Fujifilm X-HF1 4 jul 2025a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-HF1_4_jul_2025a.jpg"
+  }
  },
  {
   "id": "fujifilm-x-s1",
@@ -1106,7 +1316,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "6,1-158,6mm F2,8-5,6 (24-624mm karşılığı, 26x)",
-  "not": "26x manuel zoom lensli, lens kaydırmalı sabitlemeye sahip X serisi köprü (bridge) makinesi."
+  "not": "26x manuel zoom lensli, lens kaydırmalı sabitlemeye sahip X serisi köprü (bridge) makinesi.",
+  "foto": {
+   "f": "Fujifilm X-S1.jpg",
+   "a": "Siren-Com",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-S1.jpg"
+  }
  },
  {
   "id": "fujifilm-x10",
@@ -1132,7 +1348,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "7,1-28,4mm F2-2,8 (28-112mm karşılığı)",
-  "not": "Manuel zoom halkalı, optik vizörlü premium kompakt; X serisinin ilk küçük sensörlü modeli."
+  "not": "Manuel zoom halkalı, optik vizörlü premium kompakt; X serisinin ilk küçük sensörlü modeli.",
+  "foto": {
+   "f": "Fujifilm FinePix X10.jpg",
+   "a": "Danmichaelo",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_FinePix_X10.jpg"
+  }
  },
  {
   "id": "fujifilm-x20",
@@ -1160,7 +1382,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "7,1-28,4mm F2-2,8 (28-112mm karşılığı)",
-  "not": "X-Trans CMOS II sensör ve bilgi gösteren optik vizörle X10'u geliştirdi."
+  "not": "X-Trans CMOS II sensör ve bilgi gösteren optik vizörle X10'u geliştirdi.",
+  "foto": {
+   "f": "2013 Fujifilm X20 2013 CP+.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2013_Fujifilm_X20_2013_CP%2B.jpg"
+  }
  },
  {
   "id": "fujifilm-x30",
@@ -1190,7 +1418,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "7,1-28,4mm F2-2,8 (28-112mm karşılığı)",
-  "not": "Optik vizör yerine yüksek çözünürlüklü EVF ve eğilir ekran getiren son X kompakt zoom."
+  "not": "Optik vizör yerine yüksek çözünürlüklü EVF ve eğilir ekran getiren son X kompakt zoom.",
+  "foto": {
+   "f": "Fujifilm X30 20141026.jpg",
+   "a": "H.T. Yu",
+   "lic": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X30_20141026.jpg"
+  }
  },
  {
   "id": "fujifilm-x100",
@@ -1219,7 +1453,13 @@
   "kart": "SD",
   "kumanda": "karma",
   "lens": "23mm F2 (35mm karşılığı)",
-  "not": "X serisini başlatan model; optik ve elektronik vizörü birleştiren hibrit vizörle tanındı."
+  "not": "X serisini başlatan model; optik ve elektronik vizörü birleştiren hibrit vizörle tanındı.",
+  "foto": {
+   "f": "Fujifilm FinePix X100 front view in Japan 20110627.jpg",
+   "a": "Yukiko Yamamoto",
+   "lic": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_FinePix_X100_front_view_in_Japan_20110627.jpg"
+  }
  },
  {
   "id": "fujifilm-x100s",
@@ -1249,7 +1489,13 @@
   "kart": "SD",
   "kumanda": "karma",
   "lens": "23mm F2 (35mm karşılığı)",
-  "not": "X-Trans sensör ve faz algılamalı AF ile X100'ün hız sorunlarını büyük ölçüde giderdi."
+  "not": "X-Trans sensör ve faz algılamalı AF ile X100'ün hız sorunlarını büyük ölçüde giderdi.",
+  "foto": {
+   "f": "2013 Fujifilm X100S 2013 CP+.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2013_Fujifilm_X100S_2013_CP%2B.jpg"
+  }
  },
  {
   "id": "fujifilm-x100t",
@@ -1279,7 +1525,13 @@
   "kart": "SD",
   "kumanda": "karma",
   "lens": "23mm F2 (35mm karşılığı)",
-  "not": "Optik vizöre elektronik telemetre (ERF) penceresi ve elektronik deklanşör ekledi."
+  "not": "Optik vizöre elektronik telemetre (ERF) penceresi ve elektronik deklanşör ekledi.",
+  "foto": {
+   "f": "Fujifilm X100T front 2016 China P&E.jpg",
+   "a": "Morio",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100T_front_2016_China_P%26E.jpg"
+  }
  },
  {
   "id": "fujifilm-x100f",
@@ -1309,7 +1561,13 @@
   "kart": "SD",
   "kumanda": "klasik",
   "lens": "23mm F2 (35mm karşılığı)",
-  "not": "24 MP sensör, AF joystick'i ve enstantane kadranına entegre ISO kadranı getirdi."
+  "not": "24 MP sensör, AF joystick'i ve enstantane kadranına entegre ISO kadranı getirdi.",
+  "foto": {
+   "f": "Fujifilm X100F 20170226.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100F_20170226.jpg"
+  }
  },
  {
   "id": "fujifilm-x100v",
@@ -1340,7 +1598,13 @@
   "kart": "SD UHS-I",
   "kumanda": "klasik",
   "lens": "23mm F2 II (35mm karşılığı)",
-  "not": "Yeniden tasarlanan 23mm F2 lens ve ilk kez eğilebilen ekran; adaptör halka ve filtreyle hava koşullarına dayanıklı hale gelir."
+  "not": "Yeniden tasarlanan 23mm F2 lens ve ilk kez eğilebilen ekran; adaptör halka ve filtreyle hava koşullarına dayanıklı hale gelir.",
+  "foto": {
+   "f": "Fujifilm X100V 9 feb 2020a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100V_9_feb_2020a.jpg"
+  }
  },
  {
   "id": "fujifilm-x100vi",
@@ -1370,7 +1634,13 @@
   "kart": "SD UHS-I",
   "kumanda": "klasik",
   "lens": "23mm F2 II (35mm karşılığı)",
-  "not": "X100 serisinde ilk gövde içi sabitleme (6 stop) ve 40 MP sensör; adaptör halka ve filtreyle hava koşullarına dayanıklı hale gelir."
+  "not": "X100 serisinde ilk gövde içi sabitleme (6 stop) ve 40 MP sensör; adaptör halka ve filtreyle hava koşullarına dayanıklı hale gelir.",
+  "foto": {
+   "f": "Fujifilm X100VI 25 may 2024a.jpg",
+   "a": "昼落ち",
+   "lic": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024a.jpg"
+  }
  },
  {
   "id": "fujifilm-x70",
@@ -1400,7 +1670,13 @@
   "kart": "SD",
   "kumanda": "karma",
   "lens": "18,5mm F2,8 (28mm karşılığı)",
-  "not": "Cep boyutunda APS-C X-Trans kompakt; 28mm karşılığı geniş açı lens ve selfie ekranı."
+  "not": "Cep boyutunda APS-C X-Trans kompakt; 28mm karşılığı geniş açı lens ve selfie ekranı.",
+  "foto": {
+   "f": "Fujifilm X70 20160403.jpg",
+   "a": "Focus35mm",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_X70_20160403.jpg"
+  }
  },
  {
   "id": "fujifilm-xf1",
@@ -1425,7 +1701,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "6,4-25,6mm F1,8-4,9 (25-100mm karşılığı)",
-  "not": "Deri kaplamalı, çekilip açılan manuel zoom lensli şık cep kompaktı."
+  "not": "Deri kaplamalı, çekilip açılan manuel zoom lensli şık cep kompaktı.",
+  "foto": {
+   "f": "Fujifilm XF1.jpg",
+   "a": "Reg Natarajan",
+   "lic": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_XF1.jpg"
+  }
  },
  {
   "id": "fujifilm-xf10",
@@ -1450,7 +1732,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "18,5mm F2,8 (28mm karşılığı)",
-  "not": "X70'in ardılı niteliğinde, Bayer sensörlü ve daha uygun fiyatlı cep kompaktı."
+  "not": "X70'in ardılı niteliğinde, Bayer sensörlü ve daha uygun fiyatlı cep kompaktı.",
+  "foto": {
+   "f": "Fujifilm XF10 7 sep 2018a.jpg",
+   "a": "昼落ち",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fujifilm_XF10_7_sep_2018a.jpg"
+  }
  },
  {
   "id": "fujifilm-xq1",
@@ -1479,7 +1767,13 @@
   "kart": "SD",
   "kumanda": "psam",
   "lens": "6,4-25,6mm F1,8-4,9 (25-100mm karşılığı)",
-  "not": "X-Trans sensörlü, lens halkalı ultra kompakt cep makinesi."
+  "not": "X-Trans sensörlü, lens halkalı ultra kompakt cep makinesi.",
+  "foto": {
+   "f": "XQ1-0050.JPG",
+   "a": "Jnn",
+   "lic": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:XQ1-0050.JPG"
+  }
  },
  {
   "id": "fujifilm-xq2",

@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<link rel="stylesheet" href="stil.css?v=4"></head><body>
+<link rel="stylesheet" href="stil.css?v=5"></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#5f8fb0"/><stop offset="1" stop-color="#f1cfae"/></linearGradient><symbol id="scene" viewBox="0 0 900 600" overflow="visible"><path fill="url(#sky)" d="M-50-50H950V430H-50z"/><circle cx="640" cy="250" r="34" fill="#fbe9cf"/><path fill="#a9b5bd" d="M-50 400C80 290 170 330 260 285S420 350 520 330 700 260 950 345V440H-50z"/><path fill="#3f6f88" d="M-50 385H950V650H-50z"/><path fill="#e9c9ac" opacity=".5" d="M560 392h170l-30 8h-110zM590 420h130l-20 7h-90z"/><path fill="#4b4a45" d="M300 400C350 360 400 345 450 345S560 362 620 400z"/><path fill="#363530" d="M450 345C500 345 560 362 620 400H470z"/><path fill="#f5f1ea" d="M437 346L442 290H458L463 346z"/><path fill="#cfc9bf" d="M452 290h6l5 56h-9z"/><path fill="#c9271b" d="M440.500 310h19l1.500 14h-22z"/><path fill="#26282a" d="M439 287h22v3h-22z"/><path fill="#ffdf8f" d="M443.500 277h13v10h-13z"/><path stroke="#26282a" stroke-width=".7" fill="none" d="M443.500 277v10M447.800 277v10M452.200 277v10M456.500 277v10M439 287v-4h22v4"/><path fill="#c9271b" d="M441.500 277L450 269.500 458.500 277z"/><circle cx="450" cy="268.500" r="1.100" fill="#26282a"/><path fill="#26282a" d="M446.500 300h3v5h-3zM447 331h3.500v6H447z"/><path fill="#f5f1ea" d="M150 408h62l-10 13h-42z"/><path fill="#fff" d="M182 345v60h-28zM186 360v45h22z"/><path fill="#2b3a30" d="M-50 520C120 470 260 500 400 525S760 480 950 520V650H-50z"/></symbol>
 <symbol id="i-add" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
 <symbol id="i-ok" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol></defs></svg>
@@ -87,7 +87,7 @@
 <dialog class="mylist" id="dlg" aria-labelledby="dlT"><div class="sh"><h2 id="dlT">Listem</h2><button type="button" class="close" data-close>Kapat</button></div><div class="sb" id="dlB"></div></dialog>
 
 <script type="module">
-import{load,loadCams,tl,low,esc,url,nf,rng,USE,MOTOR,pairs,alts,photo,bindPhotos,badge,mini,iris,uretici,bindYt,bestCams,camFit,canta,cantaDegis}from'./cekirdek.js?v=4';
+import{load,loadCams,tl,low,esc,url,nf,rng,USE,MOTOR,pairs,alts,photo,bindPhotos,badge,mini,iris,uretici,bindYt,bestCams,camFit,canta,cantaDegis}from'./cekirdek.js?v=5';
 const $=i=>document.getElementById(i),[data,CM]=await Promise.all([load(),loadCams()]);bindYt();
 if(!data){$('stats').textContent='Lens verisi yüklenemedi. Sayfayı yenile.';throw new Error('veri yok')}
 const L=data.L,de=data.firsat,hi=data.gecmis;bindPhotos(L);

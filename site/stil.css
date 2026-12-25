@@ -329,3 +329,15 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
 .bos{padding:18px;border:1px dashed var(--line);border-radius:var(--r-l);color:var(--muted)}
 .cz .cn{fill:var(--ink);font:700 9px var(--wide);text-anchor:middle}
 a.mine{text-decoration:none}
+/* Makine fotoğrafı ve filtre şeridi */
+.mfoto img{object-fit:cover;padding:0}
+.big .mfoto img{object-fit:contain;background:#fff}
+.mf{display:grid;gap:10px;margin:4px 0 22px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--surface)}
+.mf fieldset{display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:10px;border:0;margin:0;padding:0}
+.mf legend{float:left;font-weight:650;font-size:14px;padding:0}
+.mf .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0;margin:0}
+.mf .chips::-webkit-scrollbar{display:none}
+.mf .chips button{flex:none}
+@media(min-width:900px){.mf .chips{flex-wrap:wrap;overflow:visible}}
+.mine{min-height:40px}
+.mine b{font-variant-numeric:tabular-nums}

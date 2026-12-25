@@ -220,7 +220,11 @@ export function drawCam(m) {
   const lens = m.sabit ? `<rect class="c2" x="40" y="${y + H}" width="20" height="5" rx="1"/>` : `<rect class="c2" x="37" y="${y + H}" width="26" height="12" rx="2"/>`;
   return `<svg class="cz" viewBox="0 0 100 104" role="img" aria-label="${esc(m.full)} temsili çizimi">${hump}<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="5" class="c1"/>${lens}<circle cx="50" cy="${y + H / 2 + 2}" r="${m.sabit ? 9 : 11}" class="c3" fill="none" stroke-width="2"/><text x="50" y="${y - (dslr ? 16 : 5)}" class="cn">${esc(m.n)}</text></svg>`;
 }
-export const camPhoto = m => `<span class="foto cizim">${drawCam(m)}</span>`;
+/** Wikimedia Commons'taki açık lisanslı fotoğraf; yoksa ya da açılmazsa çizim (bindCamPhotos). */
+export const camImg = (m, w = 480) => m.foto ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(m.foto.f) + '?width=' + w : '';
+export const camPhoto = (m, big) => m.foto ? `<span class="foto mfoto" data-m="${esc(m.id)}"><img src="${url(camImg(m, big ? 800 : 400))}" alt="${esc(m.full)}" loading="${big ? 'eager' : 'lazy'}" decoding="async" title="Fotoğraf: ${esc(m.foto.a)}, ${esc(m.foto.lic)}, Wikimedia Commons"></span>` : `<span class="foto cizim">${drawCam(m)}</span>`;
+export const camCredit = m => m.foto ? `Fotoğraf: <a href="${url(m.foto.p)}" rel="noopener" target="_blank">${esc(m.foto.a || 'Wikimedia Commons')}</a>, ${esc(m.foto.lic)}, Wikimedia Commons` : 'Temsili çizim';
+export const bindCamPhotos = M => document.addEventListener('error', e => { const f = e.target.closest?.('.mfoto[data-m]'); if (f) { const m = M.find(x => x.id === f.dataset.m); f.className = 'foto cizim'; f.innerHTML = m ? drawCam(m) : ''; } }, true);
 
 // ---------- Çantam: yalnızca bu tarayıcıda saklanır ----------
 const CK = 'fujix-canta';
