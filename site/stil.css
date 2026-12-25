@@ -305,3 +305,27 @@ footer{max-width:1320px;margin:auto;padding:20px max(4vw,16px) 40px;font-size:14
 #gor button{display:grid;place-items:center;width:38px;padding:0}#gor svg{width:18px;height:18px}
 @media(max-width:480px){.head .seg button:not([data-gor]){padding:0 8px}.head{gap:10px 6px}}
 @media(max-width:360px){.head .seg small{display:none}}
+
+/* Makineler, çanta, üretici videosu */
+.yt{margin-top:4px;aspect-ratio:16/9;border-radius:var(--r-m);overflow:hidden;background:#000}
+.yt button,.yt iframe{display:block;position:relative;width:100%;height:100%;border:0}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.yt span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 18px;border-radius:999px;background:var(--violet);color:var(--violet-ink);font-weight:650;font-size:15px;white-space:nowrap}
+.cam-uyari{font-size:13px;color:#b5461d}
+@media(prefers-color-scheme:dark){.cam-uyari{color:#ff9d6e}}
+.mini .cam-uyari{display:block;margin-top:2px}
+.cnt{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:12px}
+.cnt div{padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface)}
+.cnt b{display:block;font-size:22px}.cnt span{font-size:13px;color:var(--muted)}
+.kap{position:relative;height:46px;margin:14px 0 4px;border-radius:var(--r-m);background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.kap i{position:absolute;top:8px;bottom:8px;border-radius:6px;background:color-mix(in oklab,var(--violet) 55%,transparent);border:1px solid var(--violet)}
+.kap i.p{top:4px;bottom:4px;width:4px;margin-left:-2px;background:var(--violet)}
+.kapx{position:relative;height:18px;font-size:12px;color:var(--muted)}.kapx span{position:absolute;transform:translateX(-50%)}
+.canta-l{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.canta-l li{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface)}
+.canta-l li>a,.canta-l li>button:first-child{flex:1;text-align:left;font-weight:600}
+.canta-l .sm{white-space:nowrap}
+.canta-l .rm{font-size:14px;color:var(--muted);text-decoration:underline}
+.bos{padding:18px;border:1px dashed var(--line);border-radius:var(--r-l);color:var(--muted)}
+.cz .cn{fill:var(--ink);font:700 9px var(--wide);text-anchor:middle}
+a.mine{text-decoration:none}

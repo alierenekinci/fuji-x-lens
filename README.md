@@ -13,6 +13,9 @@ Türkiye'de satılan Fujifilm X uyumlu lensleri karşılaştıran, fiyatları g�
 - İnceleme sitelerinden kaynak bağlantılı görüş özetleri, kadraj ve diyafram çizimleri, açık lisanslı örnek fotoğraflar
 - Öneri motoru: yanına ne alınır, yerine ne düşünülür, bütçeye ve eldeki lenslere göre set (`oneri.html`)
 - Güncel fiyatlı rehber yazıları (`rehber.html`)
+- Tüm Fujifilm X makineleri: X-mount gövdeler ve sabit lensli modeller, teknik özellikler ve her makineye daha uygun lensler (`makineler.html`)
+- Çantam: elindeki makine ve lensler, odak aralığı boşlukları ve makineye göre öneriler; yalnızca tarayıcıda saklanır (`cantam.html`)
+- Makine ve lens sayfalarında üreticinin ürün sayfası, örnek fotoğrafları ve kendi sayfasında yayımladığı tanıtım videosu
 - Satıcı fiyatları, fiyat geçmişi ve kartta gerçek indirim rozeti
 
 ## Nasıl çalışır?
@@ -32,6 +35,8 @@ GitHub zamanlanmış çalışmaları geciktirebilir.
 | `config/ayarlar.json` | Fırsat eşikleri ve isteğe bağlı hedef fiyatlar |
 | `site/cekirdek.js` | Ortak çekirdek: veri yükleme, indirim hesabı ve öneri motoru |
 | `site/data/lenses.json` | Lensler ve teknik özellikler (`x`: optik yapı, yaprak, en kısık diyafram, büyütme, motor, halka, yıl) |
+| `site/data/cameras.json` | Fujifilm X makineleri ve teknik özellikleri |
+| `site/data/uretici.json` | Üreticinin resmi ürün sayfası (`u`), örnek fotoğraf sayfası (`o`) ve tanıtım videosu (`v`, YouTube kimliği) |
 | `site/data/gorusler.json` | İnceleme puanı ve görüş özetleri, kaynak adresiyle |
 | `site/data/prices.json` | Güncel fiyatlar |
 | `site/data/history.json` | Fiyat geçmişi |

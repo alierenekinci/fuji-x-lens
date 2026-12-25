@@ -1,0 +1,935 @@
+{
+ "fujifilm-x-pro1": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-pro1/"
+ },
+ "fujifilm-x-pro2": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-pro2/"
+ },
+ "fujifilm-x-pro3": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-pro3/"
+ },
+ "fujifilm-x-e1": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-e1/"
+ },
+ "fujifilm-x-e2": {
+  "u": "https://www.fujifilm-x.com/fi-fi/products/cameras/x-e2/"
+ },
+ "fujifilm-x-e2s": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-e2s/"
+ },
+ "fujifilm-x-e3": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-e3/",
+  "o": "https://fujifilm-x.com/no-no/products/cameras/x-e3/sample-images"
+ },
+ "fujifilm-x-e4": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-e4/"
+ },
+ "fujifilm-x-e5": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-e5/"
+ },
+ "fujifilm-x-t1": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-t1"
+ },
+ "fujifilm-x-t2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-T2/"
+ },
+ "fujifilm-x-t3": {
+  "u": "https://www.fujifilm-x.com/global/products/cameras/x-t3/"
+ },
+ "fujifilm-x-t4": {
+  "u": "https://fujifilm-x.com/global/products/cameras/x-t4/"
+ },
+ "fujifilm-x-t5": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-t5/",
+  "o": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-t5/gallery/"
+ },
+ "fujifilm-x-t6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-t6/"
+ },
+ "fujifilm-x-t10": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-t10/"
+ },
+ "fujifilm-x-t20": {
+  "u": "https://fujifilm-x.com/global/products/cameras/x-t20/"
+ },
+ "fujifilm-x-t30": {
+  "u": "https://fujifilm-x.com/en-gb/products/cameras/x-t30/",
+  "o": "https://fujifilm-x.com/fi-fi/products/cameras/x-t30/sample-images"
+ },
+ "fujifilm-x-t30-ii": {
+  "u": "https://fujifilm-x.com/global/products/cameras/x-t30-ii/"
+ },
+ "fujifilm-x-t30-iii": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-t30-iii/"
+ },
+ "fujifilm-x-t50": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-t50/"
+ },
+ "fujifilm-x-t100": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-t100/"
+ },
+ "fujifilm-x-t200": {
+  "u": "https://fujifilm-x.com/en-gb/products/cameras/x-t200/"
+ },
+ "fujifilm-x-h1": {
+  "u": "https://fujifilm-x.com/en-gb/products/cameras/x-h1/"
+ },
+ "fujifilm-x-h2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-h2/"
+ },
+ "fujifilm-x-h2s": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-h2s/"
+ },
+ "fujifilm-x-s10": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-s10/",
+  "o": "https://www.fujifilm-x.com/en-au/products/cameras/x-s10/gallery/"
+ },
+ "fujifilm-x-s20": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-s20/"
+ },
+ "fujifilm-x-a1": {
+  "u": "https://www.fujifilm-x.com/en-ie/products/cameras/x-a1/"
+ },
+ "fujifilm-x-a2": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-a2/"
+ },
+ "fujifilm-x-a3": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-a3/"
+ },
+ "fujifilm-x-a5": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-a5/"
+ },
+ "fujifilm-x-a7": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-a7/"
+ },
+ "fujifilm-x-a10": {
+  "u": "https://www.fujifilm-x.com/en-us/products/cameras/x-a10/"
+ },
+ "fujifilm-x-m1": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x-m1/"
+ },
+ "fujifilm-x-m5": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-m5/"
+ },
+ "fujifilm-x100": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x100/"
+ },
+ "fujifilm-x100s": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x100s/"
+ },
+ "fujifilm-x100t": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x100t/"
+ },
+ "fujifilm-x100f": {
+  "u": "https://fujifilm-x.com/global/products/cameras/x100f/"
+ },
+ "fujifilm-x100v": {
+  "u": "https://www.fujifilm-x.com/global/products/cameras/x100v/"
+ },
+ "fujifilm-x100vi": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x100vi/",
+  "v": [
+   "jSU1d7-c2QM"
+  ]
+ },
+ "fujifilm-x70": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x70/"
+ },
+ "fujifilm-xf10": {
+  "u": "https://fujifilm-x.com/en-gb/products/cameras/xf10/"
+ },
+ "fujifilm-x-half": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/cameras/x-hf1/"
+ },
+ "fujifilm-x10": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x10/"
+ },
+ "fujifilm-x20": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x20"
+ },
+ "fujifilm-x30": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/x30/"
+ },
+ "fujifilm-xf1": {
+  "u": "https://www.fujifilm-x.com/fi-fi/products/cameras/xf1/"
+ },
+ "fujifilm-xq1": {
+  "u": "https://www.fujifilm-x.com/en-ie/products/cameras/xq1/"
+ },
+ "fujifilm-xq2": {
+  "u": "https://www.fujifilm-x.com/en-gb/products/cameras/XQ2/"
+ },
+ "fujifilm-xc-35mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xc35mmf2/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xc35mmf2/sample-images/"
+ },
+ "fujifilm-xc-50-230mm-f4-5-6-7": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xc50-230mmf45-67-ois-ii/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xc50-230mmf45-67-ois-ii/sample-images/"
+ },
+ "fujifilm-xf-8mm-f3-5": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf8mmf35-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf8mmf35-r-wr/sample-images/"
+ },
+ "fujifilm-xf-8-16mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf8-16mmf28-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf8-16mmf28-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-10-24mm-f4-wr": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf10-24mmf4-r-ois-wr/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf10-24mmf4-r-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-16mm-f1-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16mmf14-r-wr/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf16mmf14-r-wr/sample-images/",
+  "v": [
+   "_QaA8_iSGbA"
+  ]
+ },
+ "fujifilm-xf-18mm-f1-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf18mmf14-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf18mmf14-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-18mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf18mmf2-r/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf18mmf2-r/sample-images/"
+ },
+ "fujifilm-xf-23mm-f1-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf23mmf14-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf23mmf14-r-lm-wr/sample-images/",
+  "v": [
+   "teuNOcU4UwA"
+  ]
+ },
+ "fujifilm-xf-23mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf23mmf2-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf23mmf2-r-wr/sample-images/"
+ },
+ "fujifilm-xf-33mm-f1-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf33mmf14-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf33mmf14-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-35mm-f1-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf35mmf14-r/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf35mmf14-r/sample-images/"
+ },
+ "fujifilm-xf-35mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf35mmf2-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf35mmf2-r-wr/sample-images/"
+ },
+ "fujifilm-xf-50mm-f1": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf50mmf1-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf50mmf1-r-wr/sample-images/"
+ },
+ "fujifilm-xf-50mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf50mmf2-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf50mmf2-r-wr/sample-images/"
+ },
+ "fujifilm-xf-56mm-f1-2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf56mmf12-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf56mmf12-r-wr/sample-images/"
+ },
+ "fujifilm-xf-80mm-f2-8-makro": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf80mmf28-r-lm-ois-wr-macro/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf80mmf28-r-lm-ois-wr-macro/sample-images/"
+ },
+ "fujifilm-xf-90mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf90mmf2-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf90mmf2-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-50-140mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf50-140mmf28-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf50-140mmf28-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-55-200mm-f3-5-4-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf55-200mmf35-48-r-lm-ois/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf55-200mmf35-48-r-lm-ois/sample-images/"
+ },
+ "fujifilm-xf-70-300mm-f4-5-6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf70-300mmf4-56-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf70-300mmf4-56-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-100-400mm-f4-5-5-6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf100-400mmf45-56-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf100-400mmf45-56-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-150-600mm-f5-6-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf150-600mmf56-8-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/en-gb/products/lenses/xf150-600mmf56-8-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-400mm-f4-5": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf400mmf45-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf400mmf45-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-500mm-f5-6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf500mmf56-r-lm-ois-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf500mmf56-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-14mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf14mmf28-r/",
+  "o": "https://www.fujifilm-x.com/en-gb/products/lenses/xf14mmf28-r/sample-images/"
+ },
+ "fujifilm-xf-16mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16mmf28-r-wr/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf16mmf28-r-wr/sample-images/"
+ },
+ "fujifilm-xf-23mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf23mmf28-r-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf23mmf28-r-wr/sample-images/"
+ },
+ "fujifilm-xf-27mm-f2-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf27mmf28-r-wr/"
+ },
+ "fujifilm-xf-30mm-f2-8-makro": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf30mmf28-r-lm-wr-macro/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf30mmf28-r-lm-wr-macro/sample-images/"
+ },
+ "fujifilm-xf-16-50mm-f2-8-4-8": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16-50mmf28-48-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf16-50mmf28-48-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-16-55mm-f2-8-ii": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16-55mmf28-r-lm-wr-ii/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf16-55mmf28-r-lm-wr-ii/sample-images/"
+ },
+ "fujifilm-xc-13-33mm-f3-5-6-3": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xc13-33mmf35-63-ois/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xc13-33mmf35-63-ois/sample-images/"
+ },
+ "fujifilm-xf-18-120mm-f4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf18-120mmf4-lm-pz-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf18-120mmf4-lm-pz-wr/sample-images/"
+ },
+ "fujifilm-xc-16-50mm-f3-5-5-6-ois-ii": {
+  "u": "https://www.fujifilm-x.com/global/products/discontinued-lenses/xc16-50mmf35-56-ois-2/"
+ },
+ "fujifilm-xc-50-230mm-f4-5-6-7-ois-i": {
+  "u": "https://www.fujifilm-x.com/en-us/support/compatibility/lenses/xc50-230mmf45-67-ois/"
+ },
+ "fujifilm-xf-10-24mm-f4-i": {
+  "u": "https://www.fujifilm-x.com/en-us/products/lenses/xf10-24mmf4-r-ois/"
+ },
+ "fujifilm-xf-16-55mm-f2-8-i": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16-55mmf28-r-lm-wr/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf16-55mmf28-r-lm-wr/sample-images/"
+ },
+ "fujifilm-xf-18-55mm-f2-8-4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf18-55mmf28-4-r-lm-ois/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf18-55mmf28-4-r-lm-ois/sample-images/"
+ },
+ "fujifilm-xf-18-135mm-f3-5-5-6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf18-135mmf35-56-r-lm-ois-wr/",
+  "o": "https://fujifilm-x.com/en-sg/products/lenses/xf18-135mmf35-56-r-lm-ois-wr/sample-images/"
+ },
+ "fujifilm-xf-23mm-f1-4-i": {
+  "u": "https://www.fujifilm-x.com/global/products/discontinued-lenses/xf23mmf14-r/",
+  "o": "https://www.fujifilm-x.com/en-us/products/lenses/xf23mmf14-r/sample-images/"
+ },
+ "fujifilm-xf-27mm-f2-8-i": {
+  "u": "https://www.fujifilm-x.com/global/products/discontinued-lenses/xf27mmf28/",
+  "o": "https://fujifilm-x.com/en-gb/products/lenses/xf27mmf28/sample-images/"
+ },
+ "fujifilm-xf-56mm-f1-2-i": {
+  "u": "https://www.fujifilm-x.com/global/products/discontinued-lenses/xf56mmf12-r/",
+  "o": "https://fujifilm-x.com/en-nz/products/lenses/xf56mmf12-r/sample-images/"
+ },
+ "fujifilm-xf-56mm-f1-2-apd": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf56mmf12-r-apd/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf56mmf12-r-apd/sample-images/"
+ },
+ "fujifilm-xf-60mm-f2-4-makro": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf60mmf24-r-macro/",
+  "o": "https://www.fujifilm-x.com/global/products/lenses/xf60mmf24-r-macro/sample-images/"
+ },
+ "fujifilm-xf-200mm-f2": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf200mmf2-r-lm-ois-wr/"
+ },
+ "fujifilm-xf-16-80mm-f4": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16-80mmf4-r-ois-wr/",
+  "o": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf16-80mmf4-r-ois-wr/sample-images/",
+  "v": [
+   "oY1PbQsh1zM"
+  ]
+ },
+ "fujifilm-xc-15-45mm-f3-5-5-6": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xc15-45mmf35-56-ois-pz/"
+ },
+ "fujifilm-xf-50-140mm-f2-8-ii": {
+  "u": "https://www.fujifilm-x.com/tr-tr/products/lenses/xf50-140mmf28-r-lm-ois-wr-ii/"
+ },
+ "viltrox-27mm-f1-2-pro": {
+  "u": "https://viltrox.com/products/viltrox-af-27mm-f-1-2-pro-xf-mount"
+ },
+ "viltrox-56mm-f1-2-pro": {
+  "u": "https://viltrox.com/products/af-56mm-f1-2-xf"
+ },
+ "viltrox-75mm-f1-2-pro": {
+  "u": "https://viltrox.com/products/75mm-f12-xf-lens"
+ },
+ "viltrox-9mm-f2-8-air": {
+  "u": "https://viltrox.com/products/af-9mm-f2-8-xf"
+ },
+ "viltrox-13mm-f1-4": {
+  "u": "https://viltrox.com/products/13mm-f14-af-lens-for-fujifilm-x-mount-camera-models"
+ },
+ "viltrox-15mm-f1-7-air": {
+  "u": "https://viltrox.com/products/af-15mm-f1-7-xf"
+ },
+ "viltrox-23mm-f1-4": {
+  "u": "https://viltrox.com/products/viltrox-23mm-f14-xf-mount"
+ },
+ "viltrox-25mm-f1-7-air": {
+  "u": "https://viltrox.com/products/af-25mm-f1-7-x"
+ },
+ "viltrox-33mm-f1-4": {
+  "u": "https://viltrox.com/products/viltrox-af-33mm-f14-xf-aps-c-lens"
+ },
+ "viltrox-35mm-f1-7-air": {
+  "u": "https://viltrox.com/products/viltrox-af-35mm-f1-7-aps-c-lens-for-fujifilm-x-mount"
+ },
+ "viltrox-56mm-f1-4": {
+  "u": "https://viltrox.com/products/viltrox-af-56mm-f14-x-mount-lens"
+ },
+ "viltrox-56mm-f1-7-air": {
+  "u": "https://viltrox.com/products/viltrox-af-56mm-f1-7-xf-z"
+ },
+ "viltrox-75mm-f1-8-evo": {
+  "u": "https://viltrox.com/products/af-75mm-f1-8-xf"
+ },
+ "viltrox-85mm-f1-8-ii": {
+  "u": "https://viltrox.com/products/viltrox-85mm-f1-8-lens-of-lighter-weight-for-fuji-x-mount"
+ },
+ "viltrox-90mm-f2-2-evo": {
+  "u": "https://viltrox.com/products/af-90mm-f2-2-xf"
+ },
+ "viltrox-28mm-f4-5": {
+  "u": "https://viltrox.com/products/af-28mm-f4-5-x"
+ },
+ "viltrox-40mm-f1-2-pro": {
+  "u": "https://viltrox.com/products/af-40mm-f1-2-xf"
+ },
+ "sirui-aurora-35mm-f1-4": {
+  "u": "https://store.sirui.com/products/sirui-aurora-series-35mm-f1-4-full-frame-autofocus-lens"
+ },
+ "sirui-aurora-85mm-f1-4": {
+  "u": "https://store.sirui.com/products/sirui-aurora-series-85mm-full-frame-autofocus-lens"
+ },
+ "sirui-sniper-16mm-f1-2": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-16-75mm-f1-2-aps-c-frame-autofocus-lens-set"
+ },
+ "sirui-sniper-23mm-f1-2": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-16-75mm-f1-2-aps-c-frame-autofocus-lens-set"
+ },
+ "sirui-sniper-33mm-f1-2": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-16-75mm-f1-2-aps-c-frame-autofocus-lens-set"
+ },
+ "sirui-sniper-56mm-f1-2": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-16-75mm-f1-2-aps-c-frame-autofocus-lens-set"
+ },
+ "sirui-sniper-75mm-f1-2": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-16-75mm-f1-2-aps-c-frame-autofocus-lens-set"
+ },
+ "sirui-sniper-23-33-56mm-f1-2-set": {
+  "u": "https://store.sirui.com/products/sirui-sniper-series-f1-2-aps-c-autofocus-lens-set"
+ },
+ "sigma-10-18mm-f2-8": {
+  "u": "https://www.sigma-global.com/en/lenses/c023_10_18_28/"
+ },
+ "sigma-12mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c025_12_14/"
+ },
+ "sigma-15mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c026_15_14/"
+ },
+ "sigma-16mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c017_16_14/"
+ },
+ "sigma-30mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c016_30_14/"
+ },
+ "sigma-56mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c018_56_14/"
+ },
+ "sigma-50-120mm-f2-8": {
+  "u": "https://www.sigma-global.com/en/lenses/c026_50_120_28/"
+ },
+ "sigma-17-40mm-f1-8": {
+  "u": "https://www.sigma-global.com/en/lenses/a025_17_40_18/",
+  "o": "https://www.sigma-global.com/en/shooting-with-sigma/naoki_miyashita_17_40_18_dc_a025/",
+  "v": [
+   "0pobB7lDAuw"
+  ]
+ },
+ "sigma-18-50mm-f2-8": {
+  "u": "https://www.sigma-global.com/en/lenses/c021_18_50_28/"
+ },
+ "sigma-16-300mm-f3-5-6-7": {
+  "u": "https://www.sigma-global.com/en/lenses/c025_16_300_35_67/"
+ },
+ "sigma-23mm-f1-4": {
+  "u": "https://www.sigma-global.com/en/lenses/c023_23_14/"
+ },
+ "sigma-100-400mm-f5-6-3": {
+  "u": "https://www.sigma-global.com/en/lenses/c020_100_400_5_63/"
+ },
+ "tamron-11-20mm-f2-8": {
+  "u": "https://www.tamron.com/global/consumer/lenses/b060/"
+ },
+ "tamron-150-500mm-f5-6-7": {
+  "u": "https://www.tamron.com/global/consumer/lenses/a057x/"
+ },
+ "tamron-17-70mm-f2-8": {
+  "u": "https://www.tamron.com/global/consumer/lenses/b070/"
+ },
+ "tamron-18-300mm-f3-5-6-3": {
+  "u": "https://www.tamron.com/global/consumer/lenses/b061/"
+ },
+ "samyang-af-12mm-f2": {
+  "u": "https://www.lksamyang.com/en/products/96/af-12mm-f2-x"
+ },
+ "samyang-af-75mm-f1-8": {
+  "u": "https://www.lksamyang.com/en/products/114/af-75mm-f18-x"
+ },
+ "samyang-8mm-f2-8-ii-balikgozu-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=339"
+ },
+ "samyang-8mm-f3-5-ii-balikgozu-mf": {
+  "u": "https://www.lksamyang.com/en/products/47/8mm-f35-umc-fish-eye-cs-ii"
+ },
+ "samyang-10mm-f2-8-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=343"
+ },
+ "samyang-12mm-f2-ncs-mf": {
+  "u": "https://www.lksamyang.com/en/products/51/12mm-f20-ncs-cs"
+ },
+ "samyang-14mm-f2-8-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=194"
+ },
+ "samyang-14mm-f2-8-ii-mf": {
+  "u": "https://lksamyang.com/en/product/product-view.php?seq=474"
+ },
+ "samyang-16mm-f2-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=347"
+ },
+ "samyang-20mm-f1-8-mf": {
+  "u": "https://www.lksamyang.com/en/products/10/20mm-f18-ed-as-umc"
+ },
+ "samyang-21mm-f1-4-mf": {
+  "u": "https://www.lksamyang.com/en/products/55/21mm-f14-ed-as-umc-cs"
+ },
+ "samyang-35mm-f1-2-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=186"
+ },
+ "samyang-35mm-f1-4-mf": {
+  "u": "https://www.lksamyang.com/en/products/35/35mm-f14-as-umc"
+ },
+ "samyang-50mm-f1-2-mf": {
+  "u": "https://www.lksamyang.com/en/products/54/50mm-f12-as-umc-cs"
+ },
+ "samyang-85mm-f1-4-mf": {
+  "u": "https://lksamyang.com/en/product/product-view.php?seq=311"
+ },
+ "samyang-85mm-f1-4-ii-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=478"
+ },
+ "samyang-85mm-f1-8-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=393"
+ },
+ "samyang-100mm-f2-8-makro-mf": {
+  "u": "https://www.lksamyang.com/en/products/46/100mm-f28-ed-umc-macro"
+ },
+ "samyang-135mm-f2-mf": {
+  "u": "https://www.lksamyang.com/en/product/product-view.php?seq=323"
+ },
+ "samyang-300mm-f6-3-aynali-mf": {
+  "u": "https://www.lksamyang.com/en/products/52/300mm-f63-ed-umc-cs"
+ },
+ "tokina-atx-m-23mm-f1-4": {
+  "u": "https://tokinalens.com/product/atx_m_23mm_f1_4_x/"
+ },
+ "tokina-atx-m-33mm-f1-4": {
+  "u": "https://tokinalens.com/product/atx_m_33mm_f1_4_x/"
+ },
+ "tokina-atx-m-56mm-f1-4": {
+  "u": "https://tokinalens.com/product/atx_m_56mm_f1_4_x/"
+ },
+ "tokina-atx-m-11-18mm-f2-8": {
+  "u": "https://tokinalens.com/product/atx_m_11_18mm_f2_8_x/"
+ },
+ "tokina-sz-8mm-f2-8-balikgozu-mf": {
+  "u": "https://tokinalens.com/product/sz_8mm_f2_8_x_fish_eye/"
+ },
+ "tokina-sz-33mm-f1-2-mf": {
+  "u": "https://tokinalens.com/product/sz_33mm_f1_2_x/"
+ },
+ "tokina-sz-300mm-f7-1-aynali-mf": {
+  "u": "https://tokinalens.com/product/sz_300mmpro_reflex_f7_1_mf_cf/"
+ },
+ "tokina-szx-400mm-f8-aynali-mf": {
+  "u": "https://tokinalens.com/product/szx_super_tele_400mm_f8_reflex_mf/"
+ },
+ "tokina-sz-600mm-f8-aynali-mf": {
+  "u": "https://tokinalens.com/product/sz_600mmpro_reflex_f8_mf_cf/"
+ },
+ "zeiss-touit-12mm-f2-8": {
+  "u": "https://photo-shop.zeiss.com/Touit-12mm-f/2.8/"
+ },
+ "zeiss-touit-32mm-f1-8": {
+  "u": "https://photo-shop.zeiss.com/Touit-32mm-f/1.8/"
+ },
+ "zeiss-touit-50mm-f2-8-makro": {
+  "u": "https://photo-shop.zeiss.com/Touit-50mm-f/2.8/"
+ },
+ "yongnuo-50mm-f1-8-da-dsm": {
+  "u": "https://th.hkyongnuo.com/products/yn50mm-f18x-da-dsm"
+ },
+ "yongnuo-50mm-f1-8-da-dsm-pro": {
+  "u": "https://th.hkyongnuo.com/products/yn50mm-f18x-da-dsm-pro"
+ },
+ "voigtlander-color-skopar-18mm-f2-8": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/18-mm-12-8-color-skopar-aspherical-x/"
+ },
+ "voigtlander-nokton-23mm-f1-2": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/23-mm-11-2-nokton-aspherical-x/"
+ },
+ "voigtlander-ultron-27mm-f2": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/27-mm-12-0-ultron-x/"
+ },
+ "voigtlander-nokton-35mm-f0-9": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/35mm-f-0-9-nokton-aspherical-x/"
+ },
+ "voigtlander-nokton-35mm-f1-2": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/35mm-11-2-nokton-x/"
+ },
+ "voigtlander-apo-ultron-35mm-f2-makro": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/35mm-f-2-macro-apo-ultron-x/"
+ },
+ "voigtlander-nokton-50mm-f1-2": {
+  "u": "https://www.voigtlaender.de/en/lenses/fujifilm/50-mm-11-2-nokton-x/"
+ },
+ "laowa-4mm-f2-8-balikgozu": {
+  "u": "https://www.venuslens.net/product/laowa-4mm-f-2-8-mft/"
+ },
+ "laowa-9mm-f2-8-zero-d": {
+  "u": "https://www.venuslens.net/product/9mm/"
+ },
+ "laowa-10mm-f4-cookie": {
+  "u": "https://www.venuslens.net/product/laowa-10mm-f-4-cookie/"
+ },
+ "laowa-33mm-f0-95-argus": {
+  "u": "https://www.venuslens.net/product/laowa-argus-33mm-f-0-95-cf-apo/"
+ },
+ "laowa-65mm-f2-8-2x-makro": {
+  "u": "https://www.venuslens.net/product/laowa-65mm-f-2-8-2x-ultra-macro-apo/"
+ },
+ "laowa-8-16mm-f3-5-5": {
+  "u": "https://www.venuslens.net/product/laowa-8-16mm-f3-5-5-zoom-cf/",
+  "o": "https://www.venuslens.net/gallery"
+ },
+ "laowa-12-24mm-f5-6-shift": {
+  "u": "https://www.venuslens.net/product/laowa-12-24mm-f-5-6-zoom-shift-cf/"
+ },
+ "laowa-25mm-f0-95-argus": {
+  "u": "https://www.venuslens.net/product/laowa-argus-25mm-f-0-95-apsc-apo/"
+ },
+ "ttartisan-af-14mm-f3-5": {
+  "u": "https://ttartisan.com/?af-lens/AF14.html"
+ },
+ "ttartisan-af-17mm-f1-8-air": {
+  "u": "https://en.ttartisan.com/?af-lens/350.html"
+ },
+ "ttartisan-af-23mm-f1-8": {
+  "u": "https://www.ttartisan.com/?af-lens/AF23.html"
+ },
+ "ttartisan-af-27mm-f2-8": {
+  "u": "https://en.ttartisan.com/?af-lens/38.html"
+ },
+ "ttartisan-af-35mm-f1-8-ii": {
+  "u": "https://ttartisan.com/?af-lens/AF-35-II.html"
+ },
+ "ttartisan-af-56mm-f1-8": {
+  "u": "https://www.ttartisan.com/?af-lens/AF-56.html"
+ },
+ "ttartisan-af-75mm-f2": {
+  "u": "https://cn.ttartisan.com/?af-lens/FF-AF75.html"
+ },
+ "7artisans-af-10mm-f2-8": {
+  "u": "https://7artisans.store/products/af-10mm-f2-8-aps-c-lens-for-e-fx-z"
+ },
+ "7artisans-af-25mm-f1-8": {
+  "u": "https://7artisans.store/products/af-25-35-50mm-f1-8-aps-c-lens-for-e-fx-z"
+ },
+ "7artisans-af-27mm-f2-8": {
+  "u": "https://7artisans.store/products/af-27mm-f2-8-aps-c-lens-for-fx"
+ },
+ "7artisans-af-35mm-f1-4": {
+  "u": "https://7artisans.store/products/af-35mm-f1-4"
+ },
+ "7artisans-af-35mm-f1-8-lite": {
+  "u": "https://7artisans.store/products/af-25-35-50mm-f1-8-aps-c-lens-for-e-fx-z"
+ },
+ "7artisans-af-50mm-f1-8-lite": {
+  "u": "https://7artisans.store/products/af-25-35-50mm-f1-8-aps-c-lens-for-e-fx-z"
+ },
+ "meike-af-33mm-f1-4": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/3314x"
+ },
+ "meike-af-55mm-f1-4": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/5514x"
+ },
+ "meike-af-85mm-f1-8": {
+  "u": "https://meikeglobal.com/products/85mm-f1-8x"
+ },
+ "7artisans-4mm-f2-8-balikgozu-mf": {
+  "u": "https://7artisans.store/products/4mm-f-2-8-aps-c-lens-for-e-eos-m-fx-m43"
+ },
+ "7artisans-7-5mm-f2-8-ii-balikgozu-mf": {
+  "u": "https://7artisans.store/products/7-5mm-f2-8-mk-ii"
+ },
+ "7artisans-10mm-f3-5-mf": {
+  "u": "https://7artisans.store/products/10mm-f-3-5-aps-c-lens-for-sony-e-fuji-x-nikon-z-panasonic-olympus-m43"
+ },
+ "7artisans-12mm-f2-8-ii-mf": {
+  "u": "https://7artisans.store/products/12mm-f-2-8-aps-c-lens-for-e-eos-m-fx-m43-z"
+ },
+ "7artisans-18mm-f6-3-ii-mf": {
+  "u": "https://7artisans.store/products/18mm-f-6-3-mark-ii-aps-c-lens-for-sony-e-fujifilm-x-nikon-z"
+ },
+ "7artisans-25mm-f0-95-mf": {
+  "u": "https://7artisans.store/products/25mm-f0-95"
+ },
+ "7artisans-25mm-f1-8-mf": {
+  "u": "https://7artisans.store/products/25mm-f1-8"
+ },
+ "7artisans-35mm-f1-2-ii-mf": {
+  "u": "https://7artisans.store/products/7artisans-35mm-f1-2-ii"
+ },
+ "7artisans-35mm-f1-4-mf": {
+  "u": "https://7artisans.store/products/7artisans-35mm-f1-4-apsc"
+ },
+ "7artisans-50mm-f1-8-mf": {
+  "u": "https://7artisans.store/products/50mm-f1-8"
+ },
+ "7artisans-50mm-f1-4-tilt-shift-mf": {
+  "u": "https://7artisans.store/products/50mm-f1-4-aps-c-tilt-lens-for-e-fx-m43"
+ },
+ "7artisans-60mm-f2-8-ii-makro-mf": {
+  "u": "https://7artisans.store/products/7artisans-60mm-f2-8-mark-ii-macro-lens-for-sony-e-fuji-fx-canon-eos-m-olympus-m43-nikon-z-mirrorless-cameras"
+ },
+ "kipon-iberit-24mm-f2-4": {
+  "u": "https://kipon.com/product/elegant-24mm-f2-4-for-fuji-x/"
+ },
+ "kipon-iberit-35mm-f2-4": {
+  "u": "https://kipon.com/product/2022-version-elegant-35mm-f2-4-for-fuji-x/"
+ },
+ "kipon-iberit-50mm-f2-4": {
+  "u": "https://kipon.com/product/elegant-50mm-f2-4-for-fuji-x/"
+ },
+ "kipon-iberit-75mm-f2-4": {
+  "u": "https://kipon.com/product/elegant-75mm-f2-4-for-fuji-x/"
+ },
+ "kipon-iberit-90mm-f2-4": {
+  "u": "https://kipon.com/product/elegant-90mm-f2-4-for-fuji-x/"
+ },
+ "meike-6-5mm-f2-balikgozu-mf": {
+  "u": "https://meikeglobal.com/products/meike-6-5mm-ultra-wide-f-2-0-circular-fisheye-lens-for-sony-a9-a7iii-a7riii-a6500-a6000-a6100-a6300-nex3-nex3n-nex5-nex5t-nex5r-nex6-nex7-a7ii-a7sii-a7rii-mirorrless-cameras?variant=43897676955876"
+ },
+ "meike-6-11mm-f3-5-balikgozu-mf": {
+  "u": "https://meikeglobal.com/products/6-11mm-f3-5x"
+ },
+ "meike-7-5mm-f2-8-balikgozu-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/7528x"
+ },
+ "meike-10mm-f2-mf": {
+  "u": "https://meikeglobal.com/products/10mm-f2-0x"
+ },
+ "meike-12mm-f2-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/1220x"
+ },
+ "meike-12mm-f2-8-mf": {
+  "u": "https://meikeglobal.com/collections/meike-lens-1/products/meike-12mm-f-2-8-ultra-wide-angle-fixed-aps-c-lens-with-removeable-hood-fit-fujifilm-x-mount-mirrorless-aps-c-camera-x-t3-x-t100-x-pro2-x-e3-x-t1-x-t2-x-t10-x-t20-x-a2-x-e2-x-e1-x30-x70-x-m1-xpro1-etc"
+ },
+ "meike-25mm-f0-95-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/25mm-f0-95x"
+ },
+ "meike-25mm-f1-8-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/2518x"
+ },
+ "meike-35mm-f1-4-mf": {
+  "u": "https://meikeglobal.com/collections/meike-lens-1/products/meike-mk-35mm-f-1-4-aps-c-large-aperture-manual-focus-lens-for-sony-e-mount-mirrorless-cameras-a7iii-a9-nex-3-nex-3n-nex-5-nex-5t-nex-5r-nex-6-7-a5000-a5100-a6000-a6100-a6300-a6500"
+ },
+ "meike-35mm-f1-7-mf": {
+  "u": "https://meikeglobal.com/products/meike-35mm-f-1-7-large-aperture-manual-focus-aps-c-lens-for-fujifilm-x-mount-mirrorless-camera-x-t3-x-h1-x-pro2-x-e3-x-t1-x-t2-x-t10-x-t20-x-a2-x-e2-x-e2s-x-e1-x30-x70-x-m1-x-a1-xpro1-etc-1"
+ },
+ "meike-50mm-f0-95-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/50mm-f0-95x"
+ },
+ "meike-50mm-f1-7-mf": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/5017x"
+ },
+ "mitakon-speedmaster-20mm-f0-95": {
+  "u": "https://zyoptics.net/product/mitakon-speedmaster-20mm-f-0-95/"
+ },
+ "mitakon-20mm-f2-super-makro": {
+  "u": "https://zyoptics.net/product/mitakon-creator-20mm-f-2/"
+ },
+ "mitakon-creator-28mm-f5-6": {
+  "u": "https://zyoptics.net/product/mitakon-creator-28mm-f-5-6-lens/"
+ },
+ "mitakon-speedmaster-35mm-f0-95-ii": {
+  "u": "https://zyoptics.net/product/mitakon-speedmaster-35mm-f-0-95/"
+ },
+ "mitakon-creator-85mm-f2-8-super-makro": {
+  "u": "https://zyoptics.net/product/mitakon-creator-25-85mm-f-2-8-1-5x-super-macro/"
+ },
+ "ttartisan-7-5mm-f2-balikgozu-mf": {
+  "u": "https://www.ttartisan.com/?aps-c-lenses/72.html"
+ },
+ "ttartisan-10mm-f2-mf": {
+  "u": "https://www.ttartisan.com/?aps-c-lenses/79.html"
+ },
+ "ttartisan-17mm-f1-4-mf": {
+  "u": "https://cn.ttartisan.com/?aps-c-lenses/74.html"
+ },
+ "ttartisan-23mm-f1-4-mf": {
+  "u": "https://www.ttartisan.com/?aps-c-lenses/76.html"
+ },
+ "ttartisan-25mm-f2-mf": {
+  "u": "https://www.ttartisan.com/?aps-c-lenses/78.html"
+ },
+ "ttartisan-35mm-f0-95-mf": {
+  "u": "https://ttartisan.com/?aps-c-lenses/70.html"
+ },
+ "ttartisan-35mm-f1-4-mf": {
+  "u": "https://en.ttartisan.com/?aps-c-lenses/71.html"
+ },
+ "ttartisan-35mm-f1-4-tilt-mf": {
+  "u": "https://en.ttartisan.com/?aps-c-lenses/Tilt-C-35.html"
+ },
+ "ttartisan-40mm-f2-8-makro-mf": {
+  "u": "https://www.ttartisan.com/?aps-c-lenses/75.html"
+ },
+ "ttartisan-50mm-f0-95-mf": {
+  "u": "https://ttartisan.com/?aps-c-lenses/77.html"
+ },
+ "ttartisan-50mm-f1-2-mf": {
+  "u": "https://ttartisan.com/?aps-c-lenses/73.html"
+ },
+ "ttartisan-50mm-f1-4-tilt-mf": {
+  "u": "https://www.ttartisan.com/?full-frame-lenses/60.html"
+ },
+ "ttartisan-50mm-f2-mf": {
+  "u": "https://ttartisan.com/?full-frame-lenses/TTArtisan-50-F2.html"
+ },
+ "ttartisan-100mm-f2-8-tilt-shift-makro-mf": {
+  "u": "https://www.ttartisan.com/?full-frame-lenses/TS-100-Macro.html"
+ },
+ "nisi-9mm-f2-8": {
+  "u": "https://www.nisioptics.com/9mm-f28"
+ },
+ "nisi-15mm-f4-sunstar": {
+  "u": "https://en.nisioptics.com/nisi-15mm-f4-fullframe-manual-focus-lens-for-mirrorless-camera"
+ },
+ "nisi-250mm-f5-6-aynali": {
+  "u": "https://en.nisioptics.com/250mm-f5-6-reflex"
+ },
+ "lensbaby-velvet-28mm-f2-5": {
+  "u": "https://lensbaby.com/products/velvet-28"
+ },
+ "lensbaby-sol-45mm-f3-5": {
+  "u": "https://lensbaby.com/products/sol45mm"
+ },
+ "lensbaby-velvet-56mm-f1-6": {
+  "u": "https://lensbaby.com/products/velvet-56"
+ },
+ "lensbaby-velvet-85mm-f1-8": {
+  "u": "https://lensbaby.com/products/velvet-85"
+ },
+ "meyer-optik-lydith-30mm-f3-5-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/lydith-30-f3.5-ii"
+ },
+ "meyer-optik-trioplan-35mm-f2-8-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/trioplan-35-f2.8-ii"
+ },
+ "meyer-optik-trioplan-50mm-f2-8-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/trioplan-50-f2.8-ii"
+ },
+ "meyer-optik-biotar-58mm-f1-5-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/biotar-58-f1.5-ii"
+ },
+ "meyer-optik-primoplan-58mm-f1-9-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/primoplan-58-f1.9-ii"
+ },
+ "meyer-optik-primoplan-75mm-f1-9-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/primoplan-75-f1.9-ii"
+ },
+ "meyer-optik-biotar-75mm-f1-5-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/biotar-75-f1.5-ii"
+ },
+ "meyer-optik-trioplan-100mm-f2-8-ii": {
+  "u": "https://www.meyer-optik-goerlitz.com/en/lenses/trioplan-100-f2.8-ii"
+ },
+ "opteka-6-5mm-f2-balikgozu": {
+  "u": "https://opteka.com/products/optm6520f"
+ },
+ "opteka-35mm-f1-7": {
+  "u": "https://opteka.com/products/optm3517f"
+ },
+ "opteka-50mm-f2": {
+  "u": "https://opteka.com/products/optm5020f"
+ },
+ "astrhori-10mm-f8-ii": {
+  "u": "https://www.astrhori.cn/products/10mm-f8-ii-super-wide-angle-fisheye-aps-c-manual-prime-lens"
+ },
+ "astrhori-12mm-f2-8-balikgozu": {
+  "u": "https://www.astrhori.cn/products/astrhori-12mm-f2-8-full-frame-manual-fisheye-lens"
+ },
+ "astrhori-14mm-f4-5": {
+  "u": "https://www.astrhori.cn/products/14mm-f4-5-ultra-wide-angle-aps-c-manual-lens"
+ },
+ "astrhori-18mm-f5-6-shift": {
+  "u": "https://www.astrhori.cn/products/18mm-f5-6-aps-c-shift-lens-for-e-fx-l-z"
+ },
+ "astrhori-18mm-f8-prob-makro": {
+  "u": "https://www.astrhori.cn/products/18mm-f8-2x-micro-probe-lens"
+ },
+ "astrhori-25mm-f2-8-ultra-makro": {
+  "u": "https://www.astrhori.cn/products/25mm-f-2-8-full-frame-ultra-macro-lens-for-e-l-rf-z-fx"
+ },
+ "astrhori-27mm-f2-8-ii": {
+  "u": "https://www.astrhori.cn/products/astrhori-27mm-f2-8-ii-aps-c-manual-lens"
+ },
+ "astrhori-28mm-f13-prob-makro": {
+  "u": "https://www.astrhori.cn/products/astrhori-mf-28mm-f13-2x-macro-probe-lens"
+ },
+ "astrhori-50mm-f2": {
+  "u": "https://www.astrhori.cn/products/astrhori-50mm-f2-0-large-aperture-full-frame-manual-lens"
+ },
+ "astrhori-50mm-f1-4-tilt": {
+  "u": "https://www.astrhori.cn/products/astrhori-50mm-f1-4-large-aperture-full-frame-portrait-manual-lens"
+ },
+ "astrhori-85mm-f2-8-tilt-makro": {
+  "u": "https://www.astrhori.cn/products/astrhori-85mm-f2-8-macro-tilt-manual-full-frame-lens"
+ },
+ "thypoch-simera-28mm-f1-4": {
+  "u": "https://thypoch.com/Simera"
+ },
+ "thypoch-simera-35mm-f1-4": {
+  "u": "https://thypoch.com/Simera"
+ },
+ "meike-af-85mm-f1-8-pro": {
+  "u": "https://meikeglobal.com/products/8518prox"
+ },
+ "meike-af-55mm-f1-8-pro": {
+  "u": "https://meikeglobal.com/collections/fujifilm/products/5518x"
+ },
+ "sgimage-af-25mm-f1-8": {
+  "u": "https://www.sg-image.com/products/aps-c-25mm-f1-8-%E8%87%AA%E5%8A%A8%E5%AF%B9%E7%84%A6%E9%95%9C%E5%A4%B4"
+ },
+ "sgimage-af-55mm-f1-8": {
+  "u": "https://www.sg-image.com/products/af-55mm-f1-8"
+ },
+ "brightin-star-af-50mm-f1-4": {
+  "u": "https://brightinstar.com/products/af-50mm-f1-4-aps-c-prime-lens-fuji-x"
+ }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Çantam: makinen ve lenslerin, sana uygun öneriler</title>
+<meta name="description" content="Elindeki Fuji X makineyi ve lensleri ekle; odak aralığındaki boşlukları, toplam ağırlığı, güncel değerini ve makinene daha uygun lens önerilerini gör.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F3F4F2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="stil.css?v=4"></head><body>
+<header class="site"><a class="mark" href="./">Fuji X lens rehberi</a>
+ <nav class="nav" aria-label="Sayfalar"><a href="./">Lensler</a><a href="makineler.html">Makineler</a><a href="oneri.html">Öneri</a><a href="rehber.html">Rehber</a></nav>
+ <a class="mine" href="cantam.html" aria-current="page">Çantam <b id="cN"></b></a></header>
+<main class="page">
+ <h1>Çantam</h1>
+ <p class="lead">Elindeki makineleri ve lensleri ekle. Odak aralığındaki boşlukları, toplam ağırlığı ve makinene daha uygun lensleri burada görürsün. Çantan yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez.</p>
+ <div id="pay" hidden class="note" style="margin-bottom:18px"></div>
+ <form class="form" onsubmit="return false">
+  <fieldset><legend><label for="mSec">Makinelerin</label></legend><div class="own"><select id="mSec"></select></div><ul class="canta-l" id="mL"></ul></fieldset>
+  <fieldset><legend><label for="lSec">Lenslerin</label></legend><div class="own"><select id="lSec"></select></div><ul class="canta-l" id="lL"></ul></fieldset>
+ </form>
+ <section class="res" id="ozet" aria-live="polite"></section>
+ <section class="res" id="oner" aria-live="polite"></section>
+ <p class="note" style="margin-top:28px">Öneriler, makinenin boyutu, gövde içi sabitlemesi, çözünürlüğü, otofokusu ve hava korumasıyla lenslerin özelliklerini eşleştirerek ve çantanda eksik kalan kullanımlara bakarak hesaplanır. Almadan önce fiyatı ve stoğu satıcıda teyit et.</p>
+</main>
+<footer>Bağımsız bir derlemedir; Fujifilm veya satıcılarla bağlantısı yoktur.</footer>
+<script type="module">
+import{load,loadCams,tl,esc,nf,rng,GOAL,GOALS,camPicks,camFit,pairs,mini,bindPhotos,canta,cantaYaz}from'./cekirdek.js?v=4';
+const $=i=>document.getElementById(i),[data,{M}]=await Promise.all([load(),loadCams()]);
+if(!data||!M.length){$('ozet').innerHTML='<p>Veri yüklenemedi. Sayfayı yenile.</p>';throw new Error('veri yok')}
+const L=data.L,lb=new Map(L.map(l=>[l.id,l])),mb=new Map(M.map(m=>[m.id,m]));bindPhotos(L);
+let C=canta();C={m:C.m.filter(i=>mb.has(i)),l:C.l.filter(i=>lb.has(i))};
+// Paylaşılan çanta bağlantısı: yalnızca kullanıcı onaylarsa kaydedilir
+{const h=new URLSearchParams(location.hash.slice(1)),pm=(h.get('m')||'').split(',').filter(i=>mb.has(i)),pl=(h.get('l')||'').split(',').filter(i=>lb.has(i));
+ if(pm.length||pl.length){const p=$('pay');p.hidden=false;p.innerHTML=`<p>Bu bağlantıda paylaşılmış bir çanta var: ${[...pm.map(i=>mb.get(i).full),...pl.map(i=>lb.get(i).full)].map(esc).join(', ')}.</p><p style="margin-top:8px"><button type="button" class="btn" id="al">Kendi çantama ekle</button></p>`;
+  $('al').onclick=()=>{C={m:[...new Set([...C.m,...pm])],l:[...new Set([...C.l,...pl])]};kaydet();p.hidden=true;history.replaceState(null,'',location.pathname)}}}
+const opt=(A,f)=>A.map(x=>`<option value="${x.id}">${esc(f(x))}</option>`).join('');
+$('mSec').innerHTML='<option value="">Makine ekle</option>'+[['Güncel gövdeler',m=>!m.old&&!m.sabit],['Eski gövdeler',m=>m.old&&!m.sabit],['Sabit lensli',m=>m.sabit]].map(([g,f])=>`<optgroup label="${g}">${opt(M.filter(f).sort((a,b)=>(b.yil||0)-(a.yil||0)),m=>m.full+(m.yil?' ('+m.yil+')':''))}</optgroup>`).join('');
+$('lSec').innerHTML='<option value="">Lens ekle</option>'+[...new Set(L.map(l=>l.b))].map(b=>`<optgroup label="${esc(b)}">${opt(L.filter(l=>l.b===b&&!l.set).sort((x,y)=>x.a-y.a||x.z-y.z),l=>l.full+(l.old?' (eski)':''))}</optgroup>`).join('');
+function kaydet(){cantaYaz(C);ciz()}
+// Odak kapsama çubuğu: 8-600 mm, logaritmik
+const X=f=>Math.max(0,Math.min(100,Math.log(f/8)/Math.log(600/8)*100));
+function kapsama(own){const z=own.filter(l=>!l.set);return`<div class="kap" aria-hidden="true">${z.map(l=>l.a===l.z?`<i class="p" style="left:${X(l.a).toFixed(1)}%" title="${esc(l.full)}"></i>`:`<i style="left:${X(l.a).toFixed(1)}%;width:${(X(l.z)-X(l.a)).toFixed(1)}%" title="${esc(l.full)}"></i>`).join('')}</div><div class="kapx">${[8,12,18,23,35,56,90,150,300,600].map(f=>`<span style="left:${X(f).toFixed(1)}%">${f}</span>`).join('')}</div>`}
+function bosluk(own){const n=[],has=f=>own.some(f);
+ if(!own.length)return n;
+ if(!has(l=>l.a<=14))n.push('Geniş açı yok: manzara ve dar iç mekân için 14 mm ve altı.');
+ if(!has(l=>l.z>=100))n.push('Tele yok: uzak konular, spor ve doğa için 100 mm üstü.');
+ if(!has(l=>l.z>=45&&l.a<=90&&l.o<=2))n.push('Portre lensi yok: 50-90 mm arası F2 veya daha aydınlık.');
+ if(!has(l=>l.o<=1.4))n.push('Gece ve loş ortam için F1.4 veya daha aydınlık lens yok.');
+ const z=own.filter(l=>!l.set).map(l=>[l.a,l.z]).sort((a,b)=>a[0]-b[0]);for(let i=1;i<z.length;i++){const top=Math.max(...z.slice(0,i).map(x=>x[1]));if(z[i][0]/top>=2.2&&top<200)n.push(`${nf(top)} mm ile ${nf(z[i][0])} mm arasında büyük boşluk var.`)}
+ return n}
+function ciz(){
+ const cm=C.m.map(i=>mb.get(i)),own=C.l.map(i=>lb.get(i)),xm=cm.filter(m=>!m.sabit);
+ $('cN').textContent=(C.m.length+C.l.length)||'';
+ $('mL').innerHTML=cm.map(m=>`<li><a href="makineler.html#m=${m.id}">${esc(m.full)}</a><span class="sm">${m.sabit?'sabit lens':m.mp?nf(m.mp)+' MP':''}${m.g?', '+nf(m.g,0)+' g':''}</span><button type="button" class="rm" data-cik="m:${m.id}" aria-label="${esc(m.full)}: çantamdan çıkar">Çıkar</button></li>`).join('');
+ $('lL').innerHTML=own.map(l=>{const w=xm.map(m=>[m,camFit(m,l).uyari]).filter(x=>x[1]);return`<li><a href="./#l=${l.id}">${esc(l.full)}${w.length?`<span class="cam-uyari">${w.map(([m,u])=>esc(m.n)+': '+esc(u)).join('; ')}</span>`:''}</a><span class="sm">${l.p?tl(l.p):'fiyat yok'}</span><button type="button" class="rm" data-cik="l:${l.id}" aria-label="${esc(l.full)}: çantamdan çıkar">Çıkar</button></li>`}).join('');
+ const O=$('ozet'),R=$('oner');
+ if(!cm.length&&!own.length){O.innerHTML='<div class="bos">Çantan boş. Yukarıdan makineni ve lenslerini seç; ya da <a href="makineler.html">Makineler</a> ve <a href="./">Lensler</a> sayfalarındaki "Çantama ekle" düğmelerini kullan.</div>';R.innerHTML='';return}
+ const g=[...cm,...own].reduce((a,x)=>a+(x.g||0),0),eksikG=[...cm,...own].filter(x=>!x.g).length,deger=own.reduce((a,l)=>a+(l.p||0),0),flt=[...new Set(own.map(l=>l.s?.flt).filter(Boolean))].sort((a,b)=>a-b);
+ const B=bosluk(own),link=location.origin+location.pathname+'#'+new URLSearchParams({m:C.m.join(','),l:C.l.join(',')});
+ O.innerHTML=`<h2>Çantanın özeti</h2><div class="cnt"><div><b class="num">${cm.length}</b><span>makine</span></div><div><b class="num">${own.length}</b><span>lens</span></div><div><b class="num">${g?nf(g/1000,2)+' kg':'–'}</b><span>toplam ağırlık${eksikG?`, ${eksikG} ürünün ağırlığı bilinmiyor`:''}</span></div><div><b class="num">${deger?tl(deger):'–'}</b><span>lenslerin bugünkü yeni fiyatı</span></div><div><b class="num">${flt.length?flt.join(', '):'–'}</b><span>filtre çapları (mm)</span></div></div>
+ ${own.length?`<div><h3 style="font-size:16px;margin-top:8px">Odak aralığın</h3>${kapsama(own)}<p class="sm">Çubuklar zoomları, ince çizgiler sabit odakları gösterir. APS-C odak uzaklığı.</p>${B.length?`<ul class="note" style="margin-top:10px">${B.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="note" style="margin-top:10px">Odak aralığında belirgin bir boşluk yok.</p>'}</div>`:''}
+ <p class="links"><button type="button" id="kopya" class="btn" style="background:var(--surface);color:var(--ink);border:1px solid var(--line)">Çanta bağlantısını kopyala</button></p>`;
+ $('kopya').onclick=async e=>{try{await navigator.clipboard.writeText(link);e.target.textContent='Kopyalandı'}catch{e.target.textContent='Kopyalanamadı'}};
+ // Öneriler
+ let h='';const covered=GOALS.filter(u=>own.some(GOAL[u][0])),need=GOALS.filter(u=>!covered.includes(u));
+ if(!xm.length)h+=`<div class="bos">${cm.length?'Çantandaki makineler sabit lenslidir; lens önerisi için bir X-mount gövde ekle.':'Makineni eklersen öneriler gövdene göre sıralanır.'}</div>`;
+ for(const m of xm){const P=camPicks(m,L,{haric:C.l,isler:need,n:1});
+  h+=`<div><h2>${esc(m.full)} için eksik kalanlar</h2><p class="sm" style="margin:4px 0 12px">${covered.length?`Çantan ${covered.map(esc).join(', ').toLocaleLowerCase('tr')} için yeterli; diğerleri için bu gövdeye en uygun seçenekler:`:'Bu gövdeye en uygun seçenekler:'}</p>${P.length?`<div class="minis">${P.map(g=>g.A.map(x=>mini(x.l,{rol:x.rol,neden:x.neden,ek:x.uyari?'dikkat: '+x.uyari:'',link:'./'})).join('')).join('')}</div>`:'<p class="note">Tüm kullanımlar için çantan yeterli görünüyor.</p>'}</div>`}
+ const m0=xm[0];
+ for(const l of own){const p=pairs(l,L).filter(x=>!C.l.includes(x.l.id));if(!p.length)continue;
+  h+=`<div><h2>${esc(l.full)} yanına</h2><div class="minis" style="margin-top:12px">${p.map(x=>{const f=m0?camFit(m0,x.l):null;return mini(x.l,{rol:x.rol,neden:x.neden,ek:[x.ek,f?.uyari?'dikkat: '+f.uyari:''].filter(Boolean).join('; '),link:'./'})}).join('')}</div></div>`}
+ R.innerHTML=h}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cik]');if(!b)return;const[t,i]=b.dataset.cik.split(':');C[t]=C[t].filter(x=>x!==i);kaydet()});
+for(const[s,t]of[['mSec','m'],['lSec','l']])$(s).addEventListener('change',e=>{const v=e.target.value;if(v&&!C[t].includes(v))C[t]=[...C[t],v];e.target.value='';kaydet()});
+addEventListener('storage',e=>{if(e.key==='fujix-canta'){const c=canta();C={m:c.m.filter(i=>mb.has(i)),l:c.l.filter(i=>lb.has(i))};ciz()}});
+ciz();
+</script></body></html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Fuji X makineleri ve onlara uygun lensler</title>
+<meta name="description" content="Tüm Fujifilm X makineleri: lens değiştirilebilen X-mount gövdeler ve sabit lensli X100, X half gibi modeller. Teknik özellikler, üretici içeriği ve her makineye daha uygun lensler.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F3F4F2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="stil.css?v=4"></head><body>
+<header class="site"><a class="mark" href="./">Fuji X lens rehberi</a>
+ <nav class="nav" aria-label="Sayfalar"><a href="./">Lensler</a><a href="makineler.html" aria-current="page">Makineler</a><a href="oneri.html">Öneri</a><a href="rehber.html">Rehber</a></nav>
+ <a class="mine" href="cantam.html">Çantam <b id="cN"></b></a></header>
+<main class="page" style="max-width:1320px">
+ <h1>Fuji X makineleri</h1>
+ <p class="lead" id="stats">Makineler yükleniyor.</p>
+ <div class="form" style="margin-bottom:22px">
+  <fieldset><legend>Tür</legend><div class="chips" id="tur"></div></fieldset>
+  <fieldset><legend>Seri</legend><div class="chips" id="seri"></div></fieldset>
+  <fieldset><legend>Özellik</legend><div class="chips" id="oz"></div></fieldset>
+ </div>
+ <div class="head"><div class="seg" role="radiogroup" aria-label="Hangi makineler" id="seg"></div>
+  <div class="sorts"><label>Sırala<select id="sort"><option value="y">Önce yeni</option><option value="e">Önce eski</option><option value="g">En hafif</option><option value="mp">En yüksek çözünürlük</option><option value="ad">Ada göre</option></select></label></div></div>
+ <p id="count" aria-live="polite"></p>
+ <div class="grid" id="list"></div>
+ <p class="note" style="margin-top:28px">Her Fujifilm X-mount lens her X-mount gövdeye takılır. "Daha uygun lensler" gövdenin boyutuna, sabitlemesine, çözünürlüğüne, otofokusuna ve hava korumasına göre sıralanır. Teknik veriler Fujifilm'in ürün sayfalarından ve bilinen kaynaklardan derlendi; emin olunamayan alan "Bilinmiyor" yazar.</p>
+</main>
+<footer>Bağımsız bir derlemedir; Fujifilm veya satıcılarla bağlantısı yoktur.</footer>
+<dialog class="sheet" id="sheet" aria-labelledby="shT"><div class="sh"><h2 id="shT"></h2><button type="button" class="close" data-close>Kapat</button></div><div class="sb" id="shB"></div><div class="sfoot" id="shF"></div></dialog>
+<script type="module">
+import{load,loadCams,esc,nf,camPicks,camPhoto,mini,bindPhotos,uretici,bindYt,canta,cantaDegis}from'./cekirdek.js?v=4';
+const $=i=>document.getElementById(i),[data,{M,U}]=await Promise.all([load(),loadCams()]);
+if(!M.length){$('stats').textContent='Makine verisi yüklenemedi. Sayfayı yenile.';throw new Error('veri yok')}
+const L=data?.L||[];bindPhotos(L);bindYt();
+const byId=new Map(M.map(m=>[m.id,m])),pc=new Map(),picks=m=>pc.get(m)||pc.set(m,camPicks(m,L,{n:2})).get(m);
+const OZ={'Gövde içi sabitleme':m=>m.ibis>0,'Hava korumalı':m=>m.wr,'Vizörlü':m=>!!m.vf||m.ovf,'Optik vizör':m=>m.ovf,'Konu algılama':m=>m.konu,'40 MP':m=>m.yuksek,'Küçük gövde':m=>m.kucuk,'Klasik kadranlar':m=>m.kumanda==='klasik'};
+const TUR={'Lens değiştirilebilir':m=>!m.sabit,'Sabit lensli':m=>m.sabit};
+let S={hep:false,tur:'',seri:[],oz:[]},openId=null;
+try{const o=JSON.parse(localStorage.getItem('fujix-makine')||'null');if(o)S={hep:!!o.hep,tur:TUR[o.tur]?o.tur:'',seri:Array.isArray(o.seri)?o.seri:[],oz:Array.isArray(o.oz)?o.oz.filter(x=>OZ[x]):[]}}catch{}
+{const h=new URLSearchParams(location.hash.slice(1));openId=byId.has(h.get('m'))?h.get('m'):null}
+const pass=(m,skip)=>(skip==='hep'||S.hep||!m.old)&&(skip==='tur'||!S.tur||TUR[S.tur](m))&&(skip==='seri'||!S.seri.length||S.seri.includes(m.seri))&&(skip==='oz'||S.oz.every(x=>OZ[x](m)));
+const cnt=(f,skip)=>M.filter(m=>pass(m,skip)&&f(m)).length;
+const ch=(k,v,c)=>{const on=Array.isArray(S[k])?S[k].includes(v):S[k]===v;return c||on?`<button type="button" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(v)}<small>${c}</small></button>`:''};
+const tags=m=>{const t=[[m.mp?nf(m.mp)+' MP':'',1],[m.sabit?(m.lens||'Sabit lens').replace(/ \(.*\)/,''):'X-mount',1],[m.ibis?'IBIS '+nf(m.ibis)+' stop':'',0],[m.vf||m.ovf?(m.ovf?'Optik vizör':'Vizör'):'Vizörsüz',0],[m.wr?'WR':'',0],[m.g?nf(m.g,0)+' g':'',0],[m.yil||'',0]].filter(x=>x[0]);
+ return`<ul class="tags">${t.map(([x,h])=>`<li${h?' class="hl"':''}>${esc(x)}</li>`).join('')}${m.old?'<li class="old">Üretimi bitti</li>':''}${m.soon?'<li class="old">Yakında</li>':''}</ul>`};
+const inBag=id=>canta().m.includes(id);
+const bagBtn=(m,big)=>{const on=inBag(m.id);return`<button type="button" class="add" data-bag="${m.id}" aria-pressed="${on}"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="${on?'M3 8.5l3.2 3L13 4.5':'M8 3v10M3 8h10'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>${on?'Çantamda':big?'Çantama ekle':'Çantama'}</button>`};
+const card=m=>{const p=picks(m)[0]?.A[0];return`<article class="card${m.old?' np':''}"><div class="ph1">${camPhoto(m)}<div><h3><button type="button" data-open="${m.id}"><span class="br">${esc(m.seri)}${m.sabit?' · sabit lens':''}</span>${esc(m.n)}</button></h3><p class="kindl" style="margin-top:3px">${esc(m.sensor||'')}${m.islemci?', '+esc(m.islemci):''}</p></div></div>${tags(m)}${m.not?`<p class="sm">${esc(m.not)}</p>`:''}<div class="buy"><div class="sm">${m.sabit?'Lens değiştirilemez':p?'':'&nbsp;'}</div>${bagBtn(m)}</div>${p?`<button type="button" class="with" data-open="${m.id}">Uygun lens: <b>${esc(p.l.full)}</b></button>`:''}</article>`};
+const SRT={y:(a,b)=>(b.yil||0)-(a.yil||0),e:(a,b)=>(a.yil||0)-(b.yil||0),g:(a,b)=>(a.g||1e4)-(b.g||1e4),mp:(a,b)=>(b.mp||0)-(a.mp||0)||(b.yil||0)-(a.yil||0),ad:(a,b)=>a.n.localeCompare(b.n,'tr',{numeric:true})};
+function go(){
+ try{localStorage.setItem('fujix-makine',JSON.stringify(S))}catch{}
+ $('tur').innerHTML=Object.keys(TUR).map(t=>ch('tur',t,cnt(TUR[t],'tur'))).join('');
+ $('seri').innerHTML=[...new Set(M.map(m=>m.seri))].map(s=>ch('seri',s,cnt(m=>m.seri===s,'seri'))).join('');
+ $('oz').innerHTML=Object.keys(OZ).map(o=>ch('oz',o,M.filter(m=>pass(m,S.oz.includes(o)?'':'oz')&&OZ[o](m)).length)).join('');
+ $('seg').innerHTML=[['0','Güncel',cnt(m=>!m.old,'hep'),!S.hep],['1','Tümü',cnt(()=>true,'hep'),S.hep]].map(([v,t,c,on])=>`<button type="button" role="radio" data-hep="${v}" aria-checked="${on}">${t}<small>${c}</small></button>`).join('');
+ const V=M.filter(m=>pass(m)).sort(SRT[$('sort').value]);$('count').textContent=V.length?V.length+' makine':'';
+ $('list').innerHTML=V.length?V.map(card).join(''):'<div class="empty"><h3>Bu seçime uyan makine yok</h3><p>Bir filtreyi kaldır ya da üretimi bitenleri de göster.</p><button type="button" data-hep="1">Tümünü göster</button></div>';
+ const c=canta();$('cN').textContent=(c.m.length+c.l.length)||''}
+const B='Bilinmiyor',var_=(v,f=x=>x)=>v==null||v===''?B:f(v);
+function specs(m){return[['Tür',m.sabit?'Sabit lensli':'Lens değiştirilebilir (X-mount)'],...(m.sabit?[['Lens',var_(m.lens)]]:[]),['Çıkış yılı',var_(m.yil)],['Sensör',[m.mp?nf(m.mp)+' MP':'',m.sensor,m.boy].filter(Boolean).join(', ')||B],['İşlemci',var_(m.islemci)],['Gövde içi sabitleme',m.ibis?nf(m.ibis)+' stop':m.ibis===0?'Yok':B],['Otofokus',var_(m.af)],['Faz algılama',m.pdaf==null?B:m.pdaf?'Var':'Yok'],['Konu algılama',m.konu==null?B:m.konu?'Var (yapay zekâ)':'Yok'],['Vizör',m.vf===null?'Yok':var_(m.vf)],['Ekran',var_(m.ekran)+(m.dokun?', dokunmatik':'')],['Seri çekim',m.fps?nf(m.fps)+' kare/sn mekanik'+(m.fpse?', '+nf(m.fpse)+' elektronik':''):m.fpse?nf(m.fpse)+' kare/sn elektronik':B],['Video',var_(m.video)],['Hava koruması',m.wr==null?B:m.wr?'Var':'Yok'],['Kumandalar',{klasik:'Enstantane ve ISO kadranı',karma:'Enstantane kadranı',psam:'Mod kadranı (PASM)'}[m.kumanda]||B],['Ağırlık',m.g?nf(m.g,0)+' g (pil ve kartla)':B],['Boyut',m.d?m.d.replace(/x/g,' x ')+' mm':B],['Pil',var_(m.pil)],['Kart',var_(m.kart)]]}
+function openCam(id){const m=byId.get(id);openId=id;$('shT').textContent=m.full;
+ const P=picks(m),nb=m.sabit?'':`<section><h4>Bu makineye daha uygun lensler</h4><p class="sm" style="margin-bottom:10px">Tüm X-mount lensler bu gövdeye takılır. Burada ${esc(m.n)} gövdesinin boyutuna, sabitlemesine, çözünürlüğüne ve otofokusuna en iyi eşleşenler var.</p>${P.length?P.map(g=>`<h5 style="margin:14px 0 8px;font-size:14px">${esc(g.is)}</h5><div class="minis">${g.A.map(x=>mini(x.l,{neden:x.neden,ek:x.uyari?'dikkat: '+x.uyari:'',link:'./'})).join('')}</div>`).join(''):'<p class="sm">Fiyat verisi yüklenemedi.</p>'}<p class="links" style="margin-top:12px"><a href="cantam.html">Çantama göre öneri al</a></p></section>`;
+ $('shB').innerHTML=`<div class="big"><div>${camPhoto(m)}<p class="sm" style="margin-top:6px">Temsili çizim</p></div><div><p class="sm">Fujifilm, ${esc(m.seri)} serisi</p><h3>${esc(m.n)}</h3>${tags(m)}${m.not?`<p style="margin-top:10px">${esc(m.not)}</p>`:''}</div></div>${nb}<section><h4>Tüm özellikler</h4><dl class="spec">${specs(m).map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></section>${uretici(m.id,m.full,U)}`;
+ $('shF').innerHTML=bagBtn(m,true);const d=$('sheet');if(!d.open)d.showModal();d.querySelector('.sb').scrollTop=0;history.replaceState(null,'','#m='+id)}
+$('sheet').addEventListener('close',()=>{openId=null;history.replaceState(null,'',location.pathname)});
+document.addEventListener('click',e=>{const t=e.target;
+ const cl=t.closest('[data-close]');if(cl){cl.closest('dialog').close();return}
+ const bg=t.closest('[data-bag]');if(bg){cantaDegis('m',bg.dataset.bag);go();if($('sheet').open)$('shF').innerHTML=bagBtn(byId.get(bg.dataset.bag),true);return}
+ const o=t.closest('[data-open]');if(o){openCam(o.dataset.open);return}
+ const h=t.closest('[data-hep]');if(h){S.hep=h.dataset.hep==='1';go();return}
+ const b=t.closest('button[data-k]');if(!b)return;const k=b.dataset.k,v=b.dataset.v;
+ if(Array.isArray(S[k]))S[k]=S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];else S[k]=S[k]===v?'':v;
+ go();[...document.querySelectorAll('button[data-k]')].find(x=>x.dataset.k===k&&x.dataset.v===v)?.focus({preventScroll:true})});
+$('sort').addEventListener('change',go);
+addEventListener('storage',e=>{if(e.key==='fujix-canta')go()});
+const cur=M.filter(m=>!m.old);$('stats').textContent=`${M.length} Fujifilm X makinesi: ${M.filter(m=>!m.sabit).length} lens değiştirilebilir gövde ve ${M.filter(m=>m.sabit).length} sabit lensli model. ${cur.length} tanesi güncel. Bir makineye dokun, ona daha uygun lensleri ve üreticinin içeriğini gör.`;
+go();if(openId)openCam(openId);
+addEventListener('hashchange',()=>{const i=new URLSearchParams(location.hash.slice(1)).get('m');if(i&&byId.has(i)&&i!==openId)openCam(i)});
+</script></body></html>

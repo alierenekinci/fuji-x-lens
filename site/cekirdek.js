@@ -111,7 +111,7 @@ export function alts(l, L) {
 }
 
 // Kullanım başına uygunluk puanı (0-10 civarı) ve gerekçesi
-const GOAL = {
+export const GOAL = {
   Portre: [l => USE.Portre(l) && !special(l), l => 6 - near(l.a, 56) * 4 - (l.o - 1.2) * 1.6, l => `${nf(l.a)} mm F${l.o} ile yüzü bozmadan arka planı eritir`],
   'Sokak ve günlük': [l => USE['Sokak ve günlük'](l) && !special(l) && !/Makro/.test(l.n), l => 6 - near(l.a, 26) * 4 - (l.o - 1.4) * .9 - (l.g || 250) / 220, l => `${nf(l.a)} mm, ${l.g ? nf(l.g, 0) + ' g ile' : ''} yanında taşıması kolay günlük lens`],
   'Manzara ve mimari': [l => USE['Manzara ve mimari'](l) && !special(l), l => 6 - near(Math.sqrt(l.a * Math.min(l.z, 20)), 11.5) * 3 + (zoom(l) ? .5 : 0) - (l.o > 3.6 ? .4 : 0), l => `${rng(l.a, l.z)} mm geniş açı, manzara ve dar mekânlar için`],
@@ -167,3 +167,72 @@ export function iris(l) {
     return `<figure><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" class="b"/><circle cx="50" cy="50" r="41" class="d"/><g class="y">${lines}</g>${hole}</svg><figcaption><b>F${n}</b> ${i ? (i === st.length - 1 ? 'en kısık' : '') : 'en açık'}</figcaption></figure>`; };
   return `<div class="iris">${st.map(one).join('')}</div>`;
 }
+
+// ---------- Makineler ----------
+export async function loadCams(base = '') {
+  const J = async f => { try { const r = await fetch(base + 'data/' + f, { cache: 'no-cache' }); if (!r.ok) throw 0; return await r.json(); } catch { return null; } };
+  const [c, u] = await Promise.all([J('cameras.json'), J('uretici.json')]);
+  return { M: (c || []).map(camBuild), U: u || {} };
+}
+const STIL = { 'X-T': 'dslr', 'X-H': 'dslr', 'X-S': 'dslr', 'X-T10': 'dslr', 'X-T100': 'dslr', 'X-S1': 'dslr' };
+export function camBuild(c, i) {
+  const v = c.video || '', mp = c.mp || 0;
+  return { ...c, i, full: 'Fujifilm ' + c.n, b: 'Fujifilm', old: c.st === 'eski', soon: c.st === 'yakinda', sabit: c.tip === 'sabit', stil: STIL[c.seri] || 'duz',
+    kucuk: (c.g || 400) <= 460 || ['X-E', 'X-M', 'X-A', 'X-T100'].includes(c.seri), buyuk: (c.g || 0) >= 550 || c.seri === 'X-H',
+    yuksek: mp >= 39, hizli: !!c.konu && (c.fps || c.fpse || 0) >= 15, videocu: /6\.2K|8K|DCI 4K|4K 60p|4K 120p/.test(v) && !/15p/.test(v), eskiAf: !c.pdaf, ibis: c.ibis || 0 };
+}
+// Fujifilm'in 40 MP gövdeler için önerdiği lensler ve 2019 sonrası XF'ler
+const HR = /xf-8mm-f3-5|xf-16mm-f1-4|xf-18mm-f1-4|xf-23mm-f1-4$|xf-33mm-f1-4|xf-50mm-f1$|xf-56mm-f1-2$|xf-80mm|xf-90mm|xf-30mm|xf-8-16mm|xf-16-55mm-f2-8-ii|xf-50-140mm|xf-70-300mm|xf-150-600mm|xf-200mm|xf-500mm|xf-16-50mm-f2-8-4-8|xf-23mm-f2-8/;
+const yuksekCoz = l => HR.test(l.id) || (l.b !== 'Fujifilm' && (l.r?.p || 0) >= 85 && (l.x.yil || 0) >= 2022);
+const boy = l => +(l.s?.d || '').split('x')[1] || null;
+/** Bir lensin bir makineye uyum puanı (yüksek iyi) ve gerekçeleri. Her lens her X-mount gövdeye takılır; bu yalnızca "daha uygun" sıralamasıdır. */
+export function camFit(m, l) {
+  let p = 0; const o = [], uy = [], g = l.g || 350, D = boy(l);
+  if (m.kucuk) { if (g <= 250) { p += 1.2; o.push(`${nf(g, 0)} g, küçük gövdede dengeli`); } else if (g >= 550) { p -= 1.8; uy.push('bu küçük gövdede öne ağır basar'); } else if (g >= 420) p -= .6; }
+  if (m.buyuk && g >= 500) { p += .6; o.push('büyük tutamakla rahat taşınır'); }
+  if (m.ovf && !m.sabit && D && D > 75) { p -= 1; uy.push('optik vizörde kadrajın köşesini kapatabilir'); } else if (m.ovf && !m.sabit && D && D <= 50) { p += .6; o.push('optik vizörü kapatmayan kısa gövde'); }
+  if (!m.ibis && l.z >= 90 && !l.s?.ois) { p -= 1.2; uy.push('gövdede ve lenste sabitleme yok, tele uçta titreme riski'); } else if (!m.ibis && l.s?.ois) { p += .7; o.push('gövdede olmayan sabitlemeyi lens sağlar'); } else if (m.ibis && !l.s?.ois && l.a === l.z && l.o <= 1.4) { p += .4; o.push('gövde içi sabitleme bu aydınlık lensi de sabitler'); }
+  if (m.yuksek) { if (yuksekCoz(l)) { p += 1.1; o.push(`${nf(m.mp, 0)} MP sensörün ayrıntısını verecek kadar keskin`); } else if (l.b === 'Fujifilm' && (l.x.yil || 2020) < 2016) { p -= .5; uy.push(`${nf(m.mp, 0)} MP'de köşelerde yumuşak kalabilir`); } }
+  if (m.hizli && l.mo === 'Lineer' && l.z >= 50) { p += 1; o.push('lineer motor, gövdenin hızlı takibine yetişir'); }
+  if (m.videocu && l.af) { if (l.s?.ois || /PZ/.test(l.n)) { p += .5; o.push('videoda sabit ve sessiz'); } else if (l.mo === 'Lineer') { p += .3; o.push('sessiz lineer motor'); } }
+  if (m.wr && l.s?.wr === 'V') { p += .6; o.push('ikisi de hava korumalı'); }
+  if (m.kumanda === 'klasik' && l.x.ring === 1 && !m.kucuk) { p += .3; o.push('diyafram halkası, gövdenin klasik kadranlarıyla uyumlu'); }
+  if (m.eskiAf && l.af) { if (l.b !== 'Fujifilm') { p -= 1.5; uy.push('eski gövdede üçüncü parti otofokus sorunlu olabilir'); } else if (l.mo === 'Lineer' || l.mo === 'STM') p -= .3; }
+  if (m.eskiAf && !l.af) { p += .5; o.push('manuel netleme bu gövdenin zayıf otofokusunu dert etmez'); }
+  if (!m.eskiAf && !l.af && m.hizli) p -= .5;
+  if (m.yil && l.x.yil && l.b !== 'Fujifilm' && l.af && m.yil < 2018) { p -= .5; if (!uy.length) uy.push('yeni üçüncü parti lensler için gövde yazılımını güncelle'); }
+  return { p, neden: o.slice(0, 2), uyari: uy[0] || '' };
+}
+/** Makineye göre kullanım başına en uygun lensler. */
+export function camPicks(m, L, { haric = [], isler = GOALS, n = 2 } = {}) {
+  if (m.sabit) return [];
+  return isler.map(u => { const [ok, sc, why] = GOAL[u];
+    const A = L.filter(l => l.p && !l.set && !l.soon && !l.old && !haric.includes(l.id) && ok(l)).map(l => { const f = camFit(m, l); return { l, f, s: sc(l) + f.p * 1.15 + ((l.r?.p ?? 78) - 80) / 7 - Math.log(l.p / 20000) * .5 }; }).sort((a, b) => b.s - a.s).slice(0, n);
+    return { is: u, A: A.map(x => ({ l: x.l, rol: u, neden: [why(x.l), ...x.f.neden].join('; '), uyari: x.f.uyari })) };
+  }).filter(x => x.A.length);
+}
+/** Bir lense en uygun güncel makineler. */
+export const bestCams = (l, M, n = 3) => M.filter(m => !m.sabit && !m.old && !m.soon).map(m => ({ m, f: camFit(m, l) })).sort((a, b) => b.f.p - a.f.p).slice(0, n);
+/** Temsili makine çizimi: gövde stili, vizör ve lens. */
+export function drawCam(m) {
+  const dslr = m.stil === 'dslr', W = m.kucuk ? 70 : 78, x = 50 - W / 2, y = dslr ? 40 : 36, H = m.sabit ? 30 : 34;
+  const hump = dslr ? `<path class="c1" d="M${38} ${y}l4-12h16l4 12z"/>` : m.vf || m.ovf ? `<rect class="c2" x="${x + 4}" y="${y + 4}" width="12" height="7" rx="1.5"/>` : '';
+  const lens = m.sabit ? `<rect class="c2" x="40" y="${y + H}" width="20" height="5" rx="1"/>` : `<rect class="c2" x="37" y="${y + H}" width="26" height="12" rx="2"/>`;
+  return `<svg class="cz" viewBox="0 0 100 104" role="img" aria-label="${esc(m.full)} temsili çizimi">${hump}<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="5" class="c1"/>${lens}<circle cx="50" cy="${y + H / 2 + 2}" r="${m.sabit ? 9 : 11}" class="c3" fill="none" stroke-width="2"/><text x="50" y="${y - (dslr ? 16 : 5)}" class="cn">${esc(m.n)}</text></svg>`;
+}
+export const camPhoto = m => `<span class="foto cizim">${drawCam(m)}</span>`;
+
+// ---------- Çantam: yalnızca bu tarayıcıda saklanır ----------
+const CK = 'fujix-canta';
+export function canta() { try { const o = JSON.parse(localStorage.getItem(CK) || 'null'); return { m: Array.isArray(o?.m) ? o.m.filter(x => typeof x === 'string') : [], l: Array.isArray(o?.l) ? o.l.filter(x => typeof x === 'string') : [] }; } catch { return { m: [], l: [] }; } }
+export function cantaYaz(c) { try { localStorage.setItem(CK, JSON.stringify({ m: [...new Set(c.m)].slice(0, 6), l: [...new Set(c.l)].slice(0, 40) })); return true; } catch { return false; } }
+export function cantaDegis(tur, id) { const c = canta(), on = !c[tur].includes(id); c[tur] = on ? [...c[tur], id] : c[tur].filter(x => x !== id); cantaYaz(c); return on; }
+
+// ---------- Üretici içeriği ----------
+/** Resmi ürün sayfası, örnek fotoğraflar ve üreticinin kendi sayfasında yayımladığı video. Video tıklanınca yüklenir. */
+export function uretici(id, ad, U) {
+  const e = U?.[id] || {}, q = encodeURIComponent(ad), v = (e.v || []).filter(x => /^[\w-]{11}$/.test(x));
+  const lk = [e.u && `<a href="${url(e.u)}" rel="noopener" target="_blank">Resmi ürün sayfası</a>`, e.o && `<a href="${url(e.o)}" rel="noopener" target="_blank">Üreticinin örnek fotoğrafları</a>`, `<a href="https://www.youtube.com/results?search_query=${q}%20official" rel="noopener" target="_blank">Üretici videolarını ara</a>`].filter(Boolean);
+  return `<section><h4>Üreticiden</h4>${v.map(x => `<div class="yt"><button type="button" data-yt="${x}" aria-label="${esc(ad)} tanıtım videosunu oynat"><img src="https://i.ytimg.com/vi/${x}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span>Tanıtım videosunu oynat</span></button></div>`).join('')}${e.u ? '' : '<p class="sm">Üreticinin bu model için güncel bir ürün sayfası bulunamadı.</p>'}<p class="links" style="margin-top:10px">${lk.join('')}</p>${v.length ? '<p class="sm" style="margin-top:6px">Video, üreticinin kendi ürün sayfasında yayımladığı tanıtım videosudur; oynatınca YouTube\'dan yüklenir.</p>' : ''}</section>`;
+}
+export const bindYt = () => document.addEventListener('click', e => { const b = e.target.closest?.('[data-yt]'); if (!b) return; const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; b.replaceWith(f); });
