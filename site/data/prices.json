@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-25T03:06:45.033Z",
+ "guncel": "2026-12-25T13:35:20.297Z",
  "fiyat": {
   "viltrox-27mm-f1-2-pro": [
    {
@@ -134,7 +134,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-27386",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/930/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-76665.jpeg?revision=1798167039"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/930/viltrox-af-15mm-f-1-7-air-xf-lens-fujifilm-x-76665.jpeg?revision=1798199849"
    },
    {
     "s": "Vizörfoto",
@@ -209,7 +209,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-24511",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/972/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-59434.jpeg?revision=1798167047"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/972/viltrox-af-35mm-f-1-7-xf-lens-fujifilm-x-59434.jpeg?revision=1798199858"
    },
    {
     "s": "Vizörfoto",
@@ -257,7 +257,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-23802",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/068/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-51128.jpeg?revision=1798167557"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/068/viltrox-af-56mm-f-1-7-xf-lens-fujifilm-x-51128.jpeg?revision=1798200477"
    },
    {
     "s": "Vizörfoto",
@@ -427,7 +427,7 @@
   "sirui-sniper-16mm-f1-2": [
    {
     "s": "Tripodfoto",
-    "p": 20243,
+    "p": 20260,
     "y": false,
     "on": "2026-12-25",
     "oto": true,
@@ -473,7 +473,7 @@
   "sirui-sniper-23-33-56mm-f1-2-set": [
    {
     "s": "Tripodfoto",
-    "p": 52211,
+    "p": 52254,
     "y": false,
     "on": "2026-12-25",
     "oto": true,
@@ -667,7 +667,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-23128",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/782/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-38793.jpeg?revision=1798151608"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/782/tamron-11-20mm-f2-8-di-iii-a-rxd-lens-fujifilm-38793.jpeg?revision=1798200916"
    },
    {
     "s": "Klasfoto",
@@ -761,7 +761,7 @@
   "samyang-af-12mm-f2": [
    {
     "s": "Fotografium",
-    "p": 31162,
+    "p": 37394,
     "y": false,
     "on": "2026-12-25",
     "oto": true,
@@ -1518,7 +1518,7 @@
     "oto": true,
     "stok": true,
     "url": "https://www.tripodfoto.com/urun/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-29593",
-    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/128/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-93290.jpeg?revision=1798166945"
+    "img": "https://www.tripodfoto.com/idea/ju/86/myassets/products/128/7artisans-af-25mm-f-1-8-aps-c-lens-fujifilm-x-93290.jpeg?revision=1798199721"
    }
   ],
   "7artisans-50mm-f1-4-tilt-shift-mf": [
@@ -1990,7 +1990,7 @@
   "voigtlander-nokton-23mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 41566,
+    "p": 49879,
     "y": true,
     "on": "2026-12-25",
     "oto": true,
@@ -2002,7 +2002,7 @@
   "voigtlander-ultron-27mm-f2": [
    {
     "s": "Fotografium",
-    "p": 36364,
+    "p": 43636,
     "y": true,
     "on": "2026-12-25",
     "oto": true,
@@ -2026,7 +2026,7 @@
   "voigtlander-nokton-35mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 40526,
+    "p": 48630,
     "y": true,
     "on": "2026-12-25",
     "oto": true,
@@ -2068,7 +2068,7 @@
    },
    {
     "s": "Fotografium",
-    "p": 43647,
+    "p": 52376,
     "y": true,
     "on": "2026-12-25",
     "oto": true,
@@ -2080,7 +2080,7 @@
   "voigtlander-nokton-50mm-f1-2": [
    {
     "s": "Fotografium",
-    "p": 43647,
+    "p": 52376,
     "y": true,
     "on": "2026-12-25",
     "oto": true,

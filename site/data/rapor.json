@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-25T03:06:45.033Z",
+ "calisma": "2026-12-25T13:35:20.297Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -88,74 +88,64 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52211,
+   "p": 52254,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20243,
+   "p": 20260,
    "stok": true
   },
   {
    "lens": "sigma-10-18mm-f2-8",
    "satici": "Klasfoto",
-   "p": 35784,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-50-120mm-f2-8",
    "satici": "Klasfoto",
-   "p": 43196,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-17-40mm-f1-8",
    "satici": "Klasfoto",
-   "p": 39949,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-15mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-12mm-f1-4",
    "satici": "Klasfoto",
-   "p": 28116,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-16-300mm-f3-5-6-7",
    "satici": "Klasfoto",
-   "p": 44730,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-30mm-f1-4",
    "satici": "Klasfoto",
-   "p": 19681,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-16mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-18-50mm-f2-8",
    "satici": "Klasfoto",
-   "p": 31183,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sigma-56mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "tamron-18-300mm-f3-5-6-3",
@@ -184,7 +174,7 @@
   {
    "lens": "samyang-af-12mm-f2",
    "satici": "Fotografium",
-   "p": 31162,
+   "p": 37394,
    "stok": true
   },
   {
@@ -369,8 +359,7 @@
   {
    "lens": "sirui-aurora-85mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25099,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "sirui-aurora-85mm-f1-4",
@@ -501,8 +490,7 @@
   {
    "lens": "7artisans-af-35mm-f1-4",
    "satici": "Klasfoto",
-   "p": 9750,
-   "stok": true
+   "hata": "The operation was aborted due to timeout"
   },
   {
    "lens": "7artisans-50mm-f1-4-tilt-shift-mf",
@@ -873,13 +861,13 @@
   {
    "lens": "voigtlander-nokton-23mm-f1-2",
    "satici": "Fotografium",
-   "p": 41566,
+   "p": 49879,
    "stok": true
   },
   {
    "lens": "voigtlander-ultron-27mm-f2",
    "satici": "Fotografium",
-   "p": 36364,
+   "p": 43636,
    "stok": false
   },
   {
@@ -891,7 +879,7 @@
   {
    "lens": "voigtlander-nokton-35mm-f1-2",
    "satici": "Fotografium",
-   "p": 40526,
+   "p": 48630,
    "stok": true
   },
   {
@@ -903,7 +891,7 @@
   {
    "lens": "voigtlander-apo-ultron-35mm-f2-makro",
    "satici": "Fotografium",
-   "p": 43647,
+   "p": 52376,
    "stok": false
   },
   {
@@ -921,7 +909,7 @@
   {
    "lens": "voigtlander-nokton-50mm-f1-2",
    "satici": "Fotografium",
-   "p": 43647,
+   "p": 52376,
    "stok": true
   },
   {
