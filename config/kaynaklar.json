@@ -1009,5 +1009,17 @@
   "satici": "Fotokolik",
   "url": "https://www.fotokolik.com/meike-mk-28mm-f2.8-lens-fuji-fx-mount1",
   "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-16-80mm-f4",
+  "satici": "Fujifilm Shop",
+  "url": "https://fujifilmshop.com/katalog/urun/xf16-80mmf4_r_ois_wr",
+  "yetkili": true
+ },
+ {
+  "lens": "fujifilm-xc-15-45mm-f3-5-5-6",
+  "satici": "Fujifilm Shop",
+  "url": "https://fujifilmshop.com/katalog/urun/xc_15-45mm_f3,5-5,6_ois_siyah",
+  "yetkili": true
  }
 ]
