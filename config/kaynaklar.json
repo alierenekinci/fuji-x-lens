@@ -1021,5 +1021,23 @@
   "satici": "Fujifilm Shop",
   "url": "https://fujifilmshop.com/katalog/urun/xc_15-45mm_f3,5-5,6_ois_siyah",
   "yetkili": true
+ },
+ {
+  "lens": "meike-50mm-f1-7-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-50mm-f-1-7-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "meike-50mm-f2-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-50mm-f-2-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "meike-85mm-f2-8-makro-mf",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/meike-mk-85mm-f-2-8-macro-lens-fujifilm-x",
+  "yetkili": true
  }
 ]
