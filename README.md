@@ -22,7 +22,7 @@ Türkiye'de satılan Fujifilm X uyumlu lensleri karşılaştıran, fiyatları g�
 
 1. GitHub Actions her gün Türkiye saatiyle 09:10, 14:10 ve 20:10'da satıcı sayfalarını okur.
 2. Fiyatlar, geçmiş ve fırsatlar `site/data` klasörüne yazılır.
-3. Site GitHub Pages'te yeniden yayınlanır.
+3. Site derlenir ve GitHub Pages'te yeniden yayınlanır.
 
 GitHub zamanlanmış çalışmaları geciktirebilir.
 
@@ -33,7 +33,10 @@ GitHub zamanlanmış çalışmaları geciktirebilir.
 | `config/kaynaklar.json` | Okunan satıcı sayfaları |
 | `config/tarama.json` | Fiyatı bulunamayan lensler için satıcı taramasının kaydı |
 | `config/ayarlar.json` | Fırsat eşikleri ve isteğe bağlı hedef fiyatlar |
-| `site/cekirdek.js` | Ortak çekirdek: veri yükleme, indirim hesabı ve öneri motoru |
+| `site/cekirdek.js` | Ortak çekirdek: veri yükleme, indirim hesabı ve öneri motoru (arayüzden bağımsız) |
+| `site/src/` | React arayüzü: `sayfalar/`, `yazilar/` ve ortak parçalar; bileşenler [avlu-kit](https://github.com/alierenekinci/avlu)'ten gelir |
+| `site/src/sayfalar.ts` | Sayfaların adresi, başlığı ve açıklaması |
+| `scripts/derle.mjs` | Siteyi `dist/` klasörüne derler; başlıkları ve yazıları HTML olarak önceden çizer |
 | `site/data/lenses.json` | Lensler ve teknik özellikler (`x`: optik yapı, yaprak, en kısık diyafram, büyütme, motor, halka, yıl) |
 | `site/data/cameras.json` | Fujifilm X makineleri ve teknik özellikleri |
 | `site/data/uretici.json` | Üreticinin resmi ürün sayfası (`u`), örnek fotoğraf sayfası (`o`) ve tanıtım videosu (`v`, YouTube kimliği) |
@@ -69,10 +72,20 @@ Teknik veriler üretici sayfalarından, İngilizce Wikipedia'nın Fujifilm X-mou
 2. **Settings > Pages > Source** bölümünde **GitHub Actions** seç.
 3. **Actions** sekmesinden iş akışını bir kez elle çalıştır.
 
-Yerelde okuma için Node 20 veya üstü yeterli, ek paket gerekmez:
+Fiyat okuma için Node 20 veya üstü yeterli, ek paket gerekmez:
 
 ```
 node scripts/update.mjs
+```
+
+Arayüz için Node 22.12 veya üstü gerekir:
+
+```
+npm install
+npm run dev        # geliştirme
+npm run build      # dist/ klasörüne derler
+node scripts/sun.mjs   # derlenen siteyi http://localhost:4180 adresinde açar
+npm test           # veri denetimi ve tarayıcı testleri
 ```
 
 ## Yeni satıcı eklemek

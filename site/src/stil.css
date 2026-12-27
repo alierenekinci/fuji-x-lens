@@ -1,0 +1,62 @@
+@import 'tailwindcss' source('.');
+@import 'avlu-kit/styles.css';
+@import '@fontsource-variable/archivo/wdth.css';
+
+@theme {
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+}
+
+/* Sitenin renkleri: mor vurgu, serin kâğıt zemin */
+:root,
+[data-theme='light'] {
+  --avlu-ground: #f3f4f2;
+  --avlu-surface: #ffffff;
+  --avlu-sunken: #e8eae8;
+  --avlu-line: #d8dbdd;
+  --avlu-line-strong: #7d848a;
+  --avlu-ink: #1a1d21;
+  --avlu-ink-2: #565c63;
+  --avlu-accent: #4b32c3;
+  --avlu-accent-hover: #3b259f;
+  --avlu-accent-ink: #ffffff;
+  --avlu-accent-soft: #e6e2f8;
+  --avlu-ok: #0b6a4c;
+  --avlu-ok-soft: #dcf1e8;
+}
+
+.dark,
+[data-theme='dark'] {
+  --avlu-ground: #141619;
+  --avlu-surface: #1c1f23;
+  --avlu-sunken: #0e1012;
+  --avlu-line: #2e3238;
+  --avlu-line-strong: #7b838c;
+  --avlu-ink: #eceef0;
+  --avlu-ink-2: #9ea5ad;
+  --avlu-accent: #9c8bff;
+  --avlu-accent-hover: #b7abff;
+  --avlu-accent-ink: #141619;
+  --avlu-accent-soft: #2a2550;
+  --avlu-ok: #45cb9e;
+  --avlu-ok-soft: #12301f;
+}
+
+@layer base {
+  /* Archivo'nun geniş kesimi: başlıkların karakteri buradan gelir */
+  h1, h2 {
+    font-stretch: 122%;
+  }
+}
+
+@layer components {
+  /* Kısa sayfada da altbilgi ekranın dibinde durur */
+  #kok { @apply flex min-h-dvh flex-col; }
+  #kok > header, #kok > main { width: 100%; }
+  #kok > main { flex: 1; }
+
+  /* Rehber yazısının gövdesi */
+  .yazi > h2 { @apply mt-12 mb-3 text-title-3 font-semibold; }
+  .yazi > p { @apply my-4 max-w-read text-body; }
+  .yazi > ul { @apply my-4 max-w-read list-disc space-y-1.5 pl-5 text-body; }
+  .yazi > ul > li::marker { color: var(--avlu-ink-2); }
+}
