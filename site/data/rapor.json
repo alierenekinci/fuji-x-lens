@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-26T20:49:33.660Z",
+ "calisma": "2026-12-27T00:25:18.587Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -969,6 +969,24 @@
    "lens": "fujifilm-xc-15-45mm-f3-5-5-6",
    "satici": "Fujifilm Shop",
    "p": 16999,
+   "stok": true
+  },
+  {
+   "lens": "meike-50mm-f1-7-mf",
+   "satici": "Klasfoto",
+   "p": 8434,
+   "stok": false
+  },
+  {
+   "lens": "meike-50mm-f2-mf",
+   "satici": "Klasfoto",
+   "p": 6390,
+   "stok": true
+  },
+  {
+   "lens": "meike-85mm-f2-8-makro-mf",
+   "satici": "Klasfoto",
+   "p": 17380,
    "stok": true
   }
  ]
