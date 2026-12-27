@@ -2,8 +2,8 @@
 // Tüm sayfalar bu dosyayı kullanır; tarayıcıya bağlı olmayan işlevler Node'da da çalışır (scripts/dogrula.mjs).
 export const tl = n => Math.round(n).toLocaleString('tr-TR') + ' TL';
 export const low = s => String(s).toLocaleLowerCase('tr');
-export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
-export const url = u => /^https:\/\//.test(u || '') ? esc(u) : '';
+/** Veriden gelen adres yalnızca https ise kullanılır. */
+export const url = u => /^https:\/\//.test(u || '') ? u : '';
 export const nf = (x, d = 1) => x.toLocaleString('tr-TR', { maximumFractionDigits: d });
 export const rng = (a, z, u = '') => a === z ? nf(a) + u : nf(a) + '–' + nf(z) + u;
 
@@ -144,30 +144,6 @@ export function sets({ butce, isler, elde = [], af = true, hafif = false }, L) {
   return { setler: res, elinde: covered.map(u => [u, own.find(GOAL[u][0])]), eksik: missing, enAz: min };
 }
 
-// ---------- Görsel parçalar ----------
-/** Ürün görseli yoksa lensin en-boy oranına göre çizimi. */
-export function draw(l) {
-  const [D, H] = (l.s?.d || '66x' + Math.round(40 + l.z * .35 + 20 / l.o)).split('x').map(Number), k = 84 / Math.max(D, H, 70), w = Math.max(20, D * k), h = Math.max(12, H * k), x = 50 - w / 2, y = 52 - h / 2, r = Math.min(4, h / 5), ribs = h > 26 ? Array.from({ length: Math.floor(w / 4) }, (_, i) => `<path d="M${(x + 2 + i * 4).toFixed(1)} ${(y + h * .3).toFixed(1)}v${(h * .26).toFixed(1)}"/>`).join('') : '';
-  return `<svg class="cz" viewBox="0 0 100 104" role="img" aria-label="${esc(l.full)} temsili çizimi"><rect x="${x + w * .1}" y="${y + h - 1}" width="${w * .8}" height="5" rx="1" class="c2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" class="c1"/>${ribs && `<g class="c3">${ribs}</g>`}${l.x.ring && h > 26 ? `<path class="c4" d="M${x} ${y + h * .78}h${w}"/>` : ''}<text x="50" y="${y + (h > 26 ? h * .2 : h / 2 + 3)}" class="ct">${nf(l.a)}${zoom(l) ? '-' + l.z : ''}</text></svg>`;
-}
-/** Satıcının sayfasındaki ürün görseli; açılmazsa çizime döner (bindPhotos). */
-export const photo = (l, big) => l.img ? `<span class="foto" data-f="${l.i}"><img src="${url(l.img.img)}" alt="${esc(l.full)}" loading="${big ? 'eager' : 'lazy'}" decoding="async" referrerpolicy="no-referrer"></span>` : `<span class="foto cizim">${draw(l)}</span>`;
-export const bindPhotos = L => document.addEventListener('error', e => { const f = e.target.closest?.('.foto[data-f]'); if (f) { f.classList.add('cizim'); f.innerHTML = draw(L[f.dataset.f]); } }, true);
-export const badge = l => l.d ? `<span class="ind">%${l.d.yuzde} indirim</span>` : '';
-/** Küçük lens kutusu: öneriler, rehber yazıları ve şeritler. link verilirse bağlantı, yoksa düğme olur. */
-export function mini(l, { rol = '', neden = '', ek = '', link = null } = {}) {
-  const t = link === null ? `button type="button" data-open="${l.i}"` : `a href="${link}#l=${l.id}"`;
-  return `<${t} class="mini">${photo(l)}<span class="mt">${rol ? `<span class="rol">${esc(rol)}</span>` : ''}<span class="mn">${esc(l.full)}</span>${neden ? `<span class="why">${esc(neden)}${ek ? '; ' + esc(ek) : ''}.</span>` : ''}<span class="mp"><span class="num">${l.p ? tl(l.p) : 'Satışta değil'}</span>${badge(l)}</span></span></${link === null ? 'button' : 'a'}>`;
-}
-/** Diyafram çizimi: açıklığın gerçek oranı ve yaprak sayısı. */
-export function iris(l) {
-  const f = l.z, mm = n => f / n, max = mm(l.e === l.o ? l.o : l.e), O = l.e === l.o ? l.o : l.e, st = [O, ...(l.x.min > O ? [...(O < 4 && l.x.min > 8 ? [5.6] : []), l.x.min] : [])];
-  const one = (n, i) => { const r = Math.max(1.4, 34 * mm(n) / max), b = l.x.bl; let hole = `<circle cx="50" cy="50" r="${r}" class="h"/>`, lines = '';
-    if (b >= 3 && i) { const p = Array.from({ length: b }, (_, j) => { const a = j / b * 2 * Math.PI - Math.PI / 2; return [50 + r * Math.cos(a), 50 + r * Math.sin(a), 50 + 41 * Math.cos(a + 1.1), 50 + 41 * Math.sin(a + 1.1)]; }); hole = `<polygon points="${p.map(v => v[0].toFixed(1) + ',' + v[1].toFixed(1)).join(' ')}" class="h"/>`; lines = p.map(v => `<path d="M${v[0].toFixed(1)} ${v[1].toFixed(1)}L${v[2].toFixed(1)} ${v[3].toFixed(1)}"/>`).join(''); }
-    return `<figure><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" class="b"/><circle cx="50" cy="50" r="41" class="d"/><g class="y">${lines}</g>${hole}</svg><figcaption><b>F${n}</b> ${i ? (i === st.length - 1 ? 'en kısık' : '') : 'en açık'}</figcaption></figure>`; };
-  return `<div class="iris">${st.map(one).join('')}</div>`;
-}
-
 // ---------- Makineler ----------
 export async function loadCams(base = '') {
   const J = async f => { try { const r = await fetch(base + 'data/' + f, { cache: 'no-cache' }); if (!r.ok) throw 0; return await r.json(); } catch { return null; } };
@@ -213,30 +189,5 @@ export function camPicks(m, L, { haric = [], isler = GOALS, n = 2 } = {}) {
 }
 /** Bir lense en uygun güncel makineler. */
 export const bestCams = (l, M, n = 3) => M.filter(m => !m.sabit && !m.old && !m.soon).map(m => ({ m, f: camFit(m, l) })).sort((a, b) => b.f.p - a.f.p).slice(0, n);
-/** Temsili makine çizimi: gövde stili, vizör ve lens. */
-export function drawCam(m) {
-  const dslr = m.stil === 'dslr', W = m.kucuk ? 70 : 78, x = 50 - W / 2, y = dslr ? 40 : 36, H = m.sabit ? 30 : 34;
-  const hump = dslr ? `<path class="c1" d="M${38} ${y}l4-12h16l4 12z"/>` : m.vf || m.ovf ? `<rect class="c2" x="${x + 4}" y="${y + 4}" width="12" height="7" rx="1.5"/>` : '';
-  const lens = m.sabit ? `<rect class="c2" x="40" y="${y + H}" width="20" height="5" rx="1"/>` : `<rect class="c2" x="37" y="${y + H}" width="26" height="12" rx="2"/>`;
-  return `<svg class="cz" viewBox="0 0 100 104" role="img" aria-label="${esc(m.full)} temsili çizimi">${hump}<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="5" class="c1"/>${lens}<circle cx="50" cy="${y + H / 2 + 2}" r="${m.sabit ? 9 : 11}" class="c3" fill="none" stroke-width="2"/><text x="50" y="${y - (dslr ? 16 : 5)}" class="cn">${esc(m.n)}</text></svg>`;
-}
-/** Wikimedia Commons'taki açık lisanslı fotoğraf; yoksa ya da açılmazsa çizim (bindCamPhotos). */
+/** Wikimedia Commons'taki açık lisanslı fotoğrafın adresi; yoksa boş. */
 export const camImg = (m, w = 480) => m.foto ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(m.foto.f) + '?width=' + w : '';
-export const camPhoto = (m, big) => m.foto ? `<span class="foto mfoto" data-m="${esc(m.id)}"><img src="${url(camImg(m, big ? 800 : 400))}" alt="${esc(m.full)}" loading="${big ? 'eager' : 'lazy'}" decoding="async" title="Fotoğraf: ${esc(m.foto.a)}, ${esc(m.foto.lic)}, Wikimedia Commons"></span>` : `<span class="foto cizim">${drawCam(m)}</span>`;
-export const camCredit = m => m.foto ? `Fotoğraf: <a href="${url(m.foto.p)}" rel="noopener" target="_blank">${esc(m.foto.a || 'Wikimedia Commons')}</a>, ${esc(m.foto.lic)}, Wikimedia Commons` : 'Temsili çizim';
-export const bindCamPhotos = M => document.addEventListener('error', e => { const f = e.target.closest?.('.mfoto[data-m]'); if (f) { const m = M.find(x => x.id === f.dataset.m); f.className = 'foto cizim'; f.innerHTML = m ? drawCam(m) : ''; } }, true);
-
-// ---------- Çantam: yalnızca bu tarayıcıda saklanır ----------
-const CK = 'fujix-canta';
-export function canta() { try { const o = JSON.parse(localStorage.getItem(CK) || 'null'); return { m: Array.isArray(o?.m) ? o.m.filter(x => typeof x === 'string') : [], l: Array.isArray(o?.l) ? o.l.filter(x => typeof x === 'string') : [] }; } catch { return { m: [], l: [] }; } }
-export function cantaYaz(c) { try { localStorage.setItem(CK, JSON.stringify({ m: [...new Set(c.m)].slice(0, 6), l: [...new Set(c.l)].slice(0, 40) })); return true; } catch { return false; } }
-export function cantaDegis(tur, id) { const c = canta(), on = !c[tur].includes(id); c[tur] = on ? [...c[tur], id] : c[tur].filter(x => x !== id); cantaYaz(c); return on; }
-
-// ---------- Üretici içeriği ----------
-/** Resmi ürün sayfası, örnek fotoğraflar ve üreticinin kendi sayfasında yayımladığı video. Video tıklanınca yüklenir. */
-export function uretici(id, ad, U) {
-  const e = U?.[id] || {}, q = encodeURIComponent(ad), v = (e.v || []).filter(x => /^[\w-]{11}$/.test(x));
-  const lk = [e.u && `<a href="${url(e.u)}" rel="noopener" target="_blank">Resmi ürün sayfası</a>`, e.o && `<a href="${url(e.o)}" rel="noopener" target="_blank">Üreticinin örnek fotoğrafları</a>`, `<a href="https://www.youtube.com/results?search_query=${q}%20official" rel="noopener" target="_blank">Üretici videolarını ara</a>`].filter(Boolean);
-  return `<section><h4>Üreticiden</h4>${v.map(x => `<div class="yt"><button type="button" data-yt="${x}" aria-label="${esc(ad)} tanıtım videosunu oynat"><img src="https://i.ytimg.com/vi/${x}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span>Tanıtım videosunu oynat</span></button></div>`).join('')}${e.u ? '' : '<p class="sm">Üreticinin bu model için güncel bir ürün sayfası bulunamadı.</p>'}<p class="links" style="margin-top:10px">${lk.join('')}</p>${v.length ? '<p class="sm" style="margin-top:6px">Video, üreticinin kendi ürün sayfasında yayımladığı tanıtım videosudur; oynatınca YouTube\'dan yüklenir.</p>' : ''}</section>`;
-}
-export const bindYt = () => document.addEventListener('click', e => { const b = e.target.closest?.('[data-yt]'); if (!b) return; const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; b.replaceWith(f); });

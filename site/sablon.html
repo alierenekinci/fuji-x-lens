@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="tr" data-sayfa="%SAYFA%" data-density="%YOGUNLUK%">
+  <head>
+    <meta charset="utf-8" />
+    <title>%BASLIK%</title>
+    <meta name="description" content="%ACIKLAMA%" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3f4f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)" />
+    <script>
+      ;((m, s = () => document.documentElement.classList.toggle('dark', m.matches)) => (s(), m.addEventListener('change', s)))(matchMedia('(prefers-color-scheme: dark)'))
+    </script>
+    <script type="module" src="./src/giris.tsx"></script>
+  </head>
+  <body>
+    <div id="kok"></div>
+  </body>
+</html>
