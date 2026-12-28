@@ -1039,5 +1039,11 @@
   "satici": "Klasfoto",
   "url": "https://www.klasfoto.com.tr/urun/meike-mk-85mm-f-2-8-macro-lens-fujifilm-x",
   "yetkili": true
+ },
+ {
+  "lens": "nisi-15mm-f4-sunstar",
+  "satici": "NiSi Optics Turkey",
+  "url": "https://nisioptics.com.tr/urun/nisi-15mm-f-4-sunstar-wide-angle-asph-lens-fujifilm-x-mount/",
+  "yetkili": false
  }
 ]
