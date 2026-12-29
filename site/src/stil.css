@@ -2,8 +2,35 @@
 @import 'avlu-kit/styles.css';
 @import '@fontsource-variable/archivo/wdth.css';
 
+/* Archivo inene kadar görünen yedek. Arial'ın genişliği Archivo'ya eşitlenir (metin, kalın, geniş başlık); font gelince satırlar yeniden kırılmaz. */
+@font-face {
+  font-family: 'Archivo Yedek';
+  font-weight: 100 500;
+  font-stretch: 62% 110%;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto');
+  size-adjust: 98%;
+}
+
+@font-face {
+  font-family: 'Archivo Yedek';
+  font-weight: 600 900;
+  font-stretch: 62% 110%;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Roboto Bold');
+  size-adjust: 96%;
+}
+
+@font-face {
+  font-family: 'Archivo Yedek';
+  font-weight: 600 900;
+  font-stretch: 111% 125%;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Roboto Bold');
+  size-adjust: 119%;
+}
+
 @theme {
-  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --font-sans: 'Archivo Variable', 'Archivo Yedek', system-ui, sans-serif;
+  /* Archivo dar bir font: kitin 42rem'lik metin genişliğinde satır 112 karaktere çıkıyordu. ch, yazının kendi boyuna uyar; satır 80 karakter dolayında kalır. */
+  --container-read: 60ch;
 }
 
 /* Sitenin renkleri: mor vurgu, serin kâğıt zemin */

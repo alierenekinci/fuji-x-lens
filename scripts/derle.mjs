@@ -1,5 +1,5 @@
 // Siteyi dist/ klasörüne derler: tarayıcı paketi, her sayfanın ön çizilmiş HTML'i ve veri dosyaları.
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { build } from 'vite'
@@ -19,9 +19,14 @@ const parcalar = (ad) => {
   return [...gorulen].filter((k) => k !== 'sablon.html').map((k) => `./${manifest[k].file}`).filter((f) => !sablon.includes(f))
 }
 
+/** Türkçe metin iki dosyadan okunur (ş, ğ ve İ ikincide). CSS'i beklemeden istenir; yazı geç gelip satırları oynatmasın. */
+const fontlar = (await readdir('dist/assets')).filter((f) => /^archivo-latin(-ext)?-wdth-normal-.*\.woff2$/.test(f))
+if (fontlar.length !== 2) throw new Error(`Önden istenecek 2 font bekleniyordu, ${fontlar.length} bulundu`)
+const fontIstekleri = fontlar.map((f) => `<link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/${f}">`).join('')
+
 for (const [ad, sayfa] of Object.entries(SAYFALAR)) {
   let html = sayfaHtml(sablon, ad, sayfa)
-  html = html.replace('</head>', `${parcalar(ad).map((f) => `<link rel="modulepreload" crossorigin href="${f}">`).join('')}</head>`)
+  html = html.replace('</head>', `${fontIstekleri}${parcalar(ad).map((f) => `<link rel="modulepreload" crossorigin href="${f}">`).join('')}</head>`)
   if (sayfa.dosya.includes('/')) html = html.replaceAll('"./assets/', '"../assets/')
   html = html.replace('<div id="kok">', (m) => m + ciz(ad))
   await mkdir(dirname(`dist/${sayfa.dosya}`), { recursive: true })

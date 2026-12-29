@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^6.0.1",
-    "avlu-kit": "github:alierenekinci/avlu#6f1778e0d1f541179428a364184f672d52610bed",
+    "avlu-kit": "github:alierenekinci/avlu#cb0b3d3018e46cea090c66d0381af81a3cfa60b1",
     "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

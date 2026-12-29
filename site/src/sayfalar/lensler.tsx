@@ -115,7 +115,7 @@ function Rehber({ veri, secili, listeAcik, setListeAcik }: { veri: Veri; secili:
           <section aria-labelledby="oneri">
             <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4">
               <h2 id="oneri" className="text-lead font-semibold">{ek.length ? 'Listendekilerin yanına' : 'Nereden başlamalı'}</h2>
-              <a href="oneri.html" className="text-small text-accent underline underline-offset-4 hover:text-accent-hover">Bütçene göre set öner</a>
+              <a href="oneri.html" className="avlu-hit text-small text-accent underline underline-offset-4 hover:text-accent-hover">Bütçene göre set öner</a>
             </div>
             <Rail aria-label={ek.length ? 'Listendekilerin yanına' : 'Nereden başlamalı'}>
               {ek.length ? ek.map((x) => <li key={x.l.id}><LensKutu {...x} onAc={ac} className="h-full" /></li>) : BASLANGIC.map(([id, neden]) => { const l = veri.lens.get(id); return l && <li key={id}><LensKutu l={l} neden={neden} onAc={ac} className="h-full" /></li> })}

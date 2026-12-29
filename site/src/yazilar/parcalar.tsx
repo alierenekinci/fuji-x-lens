@@ -36,7 +36,7 @@ export function Tablo({ ids }: { ids: string[] }) {
   if (!A.length) return null
   const satirlar = A.map((l) => ({ l }))
   const columns: Column<{ l: Lens }>[] = [
-    { id: 'lens', header: 'Lens', className: 'min-w-40', cell: ({ l }) => <a href={`${kok}#l=${l.id}`} className="font-medium text-accent underline-offset-4 hover:underline">{l.full}</a> },
+    { id: 'lens', header: 'Lens', className: 'min-w-40', cell: ({ l }) => <a href={`${kok}#l=${l.id}`} className="avlu-hit inline-block font-medium text-accent underline-offset-4 hover:underline">{l.full}</a> },
     ...SATIRLAR.map(([ad, f]) => ({ id: ad, header: ad, cell: ({ l }: { l: Lens }) => f(l) })),
   ]
   return <DataTable className="my-6 overflow-hidden rounded-panel border border-line bg-surface" label="Lens karşılaştırması" columns={columns} rows={satirlar} rowKey={(r) => r.l.id} pinned />
