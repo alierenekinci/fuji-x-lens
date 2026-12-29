@@ -40,6 +40,22 @@ test('yazılar JavaScript olmadan da okunur', async ({ browser }) => {
   await c.close()
 })
 
+test('font geç gelince yazılar yerinden oynamaz', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 844 })
+  await page.route(/\.woff2$/, async (r) => { await new Promise((k) => setTimeout(k, 400)); await r.continue() })
+  await page.addInitScript(() => {
+    const w = window as unknown as { kayma: number }
+    w.kayma = 0
+    new PerformanceObserver((l) => { for (const e of l.getEntries()) w.kayma += (e as unknown as { value: number }).value }).observe({ type: 'layout-shift', buffered: true })
+  })
+  for (const yol of ['oneri.html', 'rehber.html']) {
+    await ac(page, yol)
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(300) // yeniden çizim ölçüme düşsün
+    expect(await page.evaluate(() => (window as unknown as { kayma: number }).kayma), yol).toBeLessThan(0.05)
+  }
+})
+
 test('süzgeç listeyi daraltır, adrese yazılır ve yenileyince kalır', async ({ page }) => {
   await ac(page, '')
   const sigma = page.getByRole('button', { name: /^Sigma/ }).first()
