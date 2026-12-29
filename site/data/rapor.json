@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-29T01:02:22.781Z",
+ "calisma": "2026-12-29T13:48:13.908Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -88,13 +88,13 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52356,
+   "p": 52382,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20300,
+   "p": 20310,
    "stok": true
   },
   {
@@ -428,20 +428,17 @@
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nartaş",
-   "p": 26536,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nartaş",
-   "p": 23582,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "tokina-atx-m-56mm-f1-4",
    "satici": "Nartaş",
-   "p": 22856,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "7artisans-4mm-f2-8-balikgozu-mf",
@@ -572,7 +569,7 @@
   {
    "lens": "viltrox-9mm-f2-8-air",
    "satici": "Klasfoto",
-   "p": 12999,
+   "p": 12499,
    "stok": true
   },
   {
@@ -710,14 +707,12 @@
   {
    "lens": "yongnuo-50mm-f1-8-da-dsm",
    "satici": "Fotografium",
-   "p": 9899,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "yongnuo-50mm-f1-8-da-dsm-pro",
    "satici": "Fotografium",
-   "p": 18699,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "samyang-8mm-f2-8-ii-balikgozu-mf",
