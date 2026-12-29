@@ -4,6 +4,8 @@
 
 @theme {
   --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  /* Archivo dar bir font: kitin 42rem'lik metin genişliğinde satır 112 karaktere çıkıyordu. ch, yazının kendi boyuna uyar; satır 80 karakter dolayında kalır. */
+  --container-read: 60ch;
 }
 
 /* Sitenin renkleri: mor vurgu, serin kâğıt zemin */
