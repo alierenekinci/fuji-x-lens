@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-29T14:54:38.137Z",
+ "calisma": "2026-12-29T22:41:00.312Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -179,7 +179,7 @@
   {
    "lens": "samyang-af-12mm-f2",
    "satici": "Fotografium",
-   "p": 37516,
+   "p": 31264,
    "stok": true
   },
   {
@@ -418,7 +418,7 @@
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Fotokolik",
-   "p": 28287,
+   "p": 28484,
    "stok": true
   },
   {
@@ -700,7 +700,7 @@
   {
    "lens": "sirui-sniper-56mm-f1-2",
    "satici": "Fotokolik",
-   "p": 20419,
+   "p": 20562,
    "stok": false
   },
   {
@@ -722,31 +722,31 @@
   {
    "lens": "samyang-21mm-f1-4-mf",
    "satici": "Fotokolik",
-   "p": 15184,
+   "p": 15290,
    "stok": false
   },
   {
    "lens": "samyang-16mm-f2-mf",
    "satici": "Fotokolik",
-   "p": 13389,
+   "p": 13482,
    "stok": false
   },
   {
    "lens": "samyang-35mm-f1-2-mf",
    "satici": "Fotokolik",
-   "p": 15390,
+   "p": 15497,
    "stok": false
   },
   {
    "lens": "samyang-50mm-f1-2-mf",
    "satici": "Fotokolik",
-   "p": 16723,
+   "p": 16840,
    "stok": false
   },
   {
    "lens": "samyang-100mm-f2-8-makro-mf",
    "satici": "Fotokolik",
-   "p": 27291,
+   "p": 27481,
    "stok": false
   },
   {
@@ -866,13 +866,13 @@
   {
    "lens": "voigtlander-nokton-23mm-f1-2",
    "satici": "Fotografium",
-   "p": 50043,
+   "p": 41702,
    "stok": true
   },
   {
    "lens": "voigtlander-ultron-27mm-f2",
    "satici": "Fotografium",
-   "p": 43779,
+   "p": 36483,
    "stok": false
   },
   {
@@ -884,7 +884,7 @@
   {
    "lens": "voigtlander-nokton-35mm-f1-2",
    "satici": "Fotografium",
-   "p": 48790,
+   "p": 40658,
    "stok": true
   },
   {
@@ -896,7 +896,7 @@
   {
    "lens": "voigtlander-apo-ultron-35mm-f2-makro",
    "satici": "Fotografium",
-   "p": 52548,
+   "p": 43790,
    "stok": false
   },
   {
@@ -914,7 +914,7 @@
   {
    "lens": "voigtlander-nokton-50mm-f1-2",
    "satici": "Fotografium",
-   "p": 52548,
+   "p": 43790,
    "stok": true
   },
   {
@@ -950,7 +950,7 @@
   {
    "lens": "meike-28mm-f2-8-mf",
    "satici": "Fotokolik",
-   "p": 6669,
+   "p": 6715,
    "stok": true
   },
   {
