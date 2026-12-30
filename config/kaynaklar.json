@@ -1045,5 +1045,41 @@
   "satici": "NiSi Optics Turkey",
   "url": "https://nisioptics.com.tr/urun/nisi-15mm-f-4-sunstar-wide-angle-asph-lens-fujifilm-x-mount/",
   "yetkili": false
+ },
+ {
+  "lens": "astrhori-10mm-f8-ii",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/astrhori-10mm-f/8-ii-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "astrhori-10mm-f8-ii",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/astrhori-10mm-f-8-ii-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "astrhori-10mm-f8-ii",
+  "satici": "Tripodfoto",
+  "url": "https://www.tripodfoto.com/urun/astrhori-10mm-f-8-ii-aps-c-manuel-focus-lens-fujifilm-x-24035",
+  "yetkili": false
+ },
+ {
+  "lens": "astrhori-14mm-f4-5",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/astrhori-14mm-f/45-lens-sony-e-24209",
+  "yetkili": true
+ },
+ {
+  "lens": "astrhori-25mm-f2-8-ultra-makro",
+  "satici": "Fotografium",
+  "url": "https://fotografium.com/astrhori-25mm-f/28-2-5x-ultra-macro-lens-fujifilm-x",
+  "yetkili": true
+ },
+ {
+  "lens": "astrhori-25mm-f2-8-ultra-makro",
+  "satici": "Klasfoto",
+  "url": "https://www.klasfoto.com.tr/urun/astrhori-25mm-f-2-8-2-5x-ultra-macro-lens-fuji-x",
+  "yetkili": true
  }
 ]
