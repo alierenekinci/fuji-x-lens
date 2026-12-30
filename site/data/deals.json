@@ -1,43 +1,43 @@
 {
- "calisma": "2026-12-30T14:08:12.231Z",
+ "calisma": "2026-12-30T23:32:14.014Z",
  "okunan": 163,
  "toplam": 172,
  "firsatlar": [
   {
-   "id": "voigtlander-nokton-23mm-f1-2|Fotografium|41702",
+   "id": "voigtlander-nokton-23mm-f1-2|Fotografium|41722",
    "lens": "Voigtländer Nokton 23mm F1.2",
    "satici": "Fotografium",
    "yetkili": true,
-   "fiyat": 41702,
+   "fiyat": 41722,
    "neden": [
     "son 30 günün olağan fiyatından %16 ucuz"
    ],
    "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/23mm-x-mount-nokton",
-   "ilkGorulme": "2026-12-29T22:41:00.312Z"
+   "ilkGorulme": "2026-12-30T23:32:14.014Z"
   },
   {
-   "id": "voigtlander-nokton-35mm-f1-2|Fotografium|40658",
+   "id": "voigtlander-nokton-35mm-f1-2|Fotografium|40678",
    "lens": "Voigtländer Nokton 35mm F1.2",
    "satici": "Fotografium",
    "yetkili": true,
-   "fiyat": 40658,
+   "fiyat": 40678,
    "neden": [
     "son 30 günün olağan fiyatından %16 ucuz"
    ],
    "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/35mm-x-mount-nokton",
-   "ilkGorulme": "2026-12-29T22:41:00.312Z"
+   "ilkGorulme": "2026-12-30T23:32:14.014Z"
   },
   {
-   "id": "voigtlander-nokton-50mm-f1-2|Fotografium|43790",
+   "id": "voigtlander-nokton-50mm-f1-2|Fotografium|43811",
    "lens": "Voigtländer Nokton 50mm F1.2",
    "satici": "Fotografium",
    "yetkili": true,
-   "fiyat": 43790,
+   "fiyat": 43811,
    "neden": [
     "son 30 günün olağan fiyatından %16 ucuz"
    ],
    "url": "https://fotografium.com/voigtl%C3%A4nder-lens-f12/50mm-x-mount-nokton",
-   "ilkGorulme": "2026-12-29T22:41:00.312Z"
+   "ilkGorulme": "2026-12-30T23:32:14.014Z"
   }
  ]
 }
