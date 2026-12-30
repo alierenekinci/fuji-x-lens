@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-29T22:41:00.312Z",
+ "calisma": "2026-12-30T00:30:49.060Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -987,6 +987,42 @@
    "lens": "nisi-15mm-f4-sunstar",
    "satici": "NiSi Optics Turkey",
    "p": 37527,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-10mm-f8-ii",
+   "satici": "Fotografium",
+   "p": 4650,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-10mm-f8-ii",
+   "satici": "Klasfoto",
+   "p": 3850,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-10mm-f8-ii",
+   "satici": "Tripodfoto",
+   "p": 3850,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-14mm-f4-5",
+   "satici": "Fotografium",
+   "p": 7500,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-25mm-f2-8-ultra-makro",
+   "satici": "Fotografium",
+   "p": 21000,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-25mm-f2-8-ultra-makro",
+   "satici": "Klasfoto",
+   "p": 17500,
    "stok": true
   }
  ]
