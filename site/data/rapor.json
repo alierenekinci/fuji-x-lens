@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-31T14:21:55.599Z",
+ "calisma": "2026-12-31T22:37:56.278Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -96,7 +96,7 @@
   {
    "lens": "sigma-10-18mm-f2-8",
    "satici": "Klasfoto",
-   "p": 35784,
+   "p": 36344,
    "stok": true
   },
   {
@@ -112,43 +112,43 @@
   {
    "lens": "sigma-15mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
+   "p": 25960,
    "stok": true
   },
   {
    "lens": "sigma-12mm-f1-4",
    "satici": "Klasfoto",
-   "p": 28116,
+   "p": 28556,
    "stok": true
   },
   {
    "lens": "sigma-16-300mm-f3-5-6-7",
    "satici": "Klasfoto",
-   "p": 44730,
+   "p": 45430,
    "stok": true
   },
   {
    "lens": "sigma-30mm-f1-4",
    "satici": "Klasfoto",
-   "p": 19681,
+   "p": 19989,
    "stok": true
   },
   {
    "lens": "sigma-16mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
+   "p": 25960,
    "stok": true
   },
   {
    "lens": "sigma-18-50mm-f2-8",
    "satici": "Klasfoto",
-   "p": 31183,
+   "p": 31671,
    "stok": true
   },
   {
    "lens": "sigma-56mm-f1-4",
    "satici": "Klasfoto",
-   "p": 25560,
+   "p": 25960,
    "stok": true
   },
   {
@@ -178,7 +178,7 @@
   {
    "lens": "samyang-af-12mm-f2",
    "satici": "Fotografium",
-   "p": 31279,
+   "p": 31273,
    "stok": true
   },
   {
@@ -663,7 +663,7 @@
   {
    "lens": "sigma-23mm-f1-4",
    "satici": "Fotografium",
-   "p": 29190,
+   "p": 29185,
    "stok": false
   },
   {
@@ -865,13 +865,13 @@
   {
    "lens": "voigtlander-nokton-23mm-f1-2",
    "satici": "Fotografium",
-   "p": 41722,
+   "p": 41715,
    "stok": true
   },
   {
    "lens": "voigtlander-ultron-27mm-f2",
    "satici": "Fotografium",
-   "p": 36500,
+   "p": 36494,
    "stok": false
   },
   {
@@ -883,7 +883,7 @@
   {
    "lens": "voigtlander-nokton-35mm-f1-2",
    "satici": "Fotografium",
-   "p": 40678,
+   "p": 40671,
    "stok": true
   },
   {
@@ -895,7 +895,7 @@
   {
    "lens": "voigtlander-apo-ultron-35mm-f2-makro",
    "satici": "Fotografium",
-   "p": 43811,
+   "p": 43804,
    "stok": false
   },
   {
@@ -913,37 +913,37 @@
   {
    "lens": "voigtlander-nokton-50mm-f1-2",
    "satici": "Fotografium",
-   "p": 43811,
+   "p": 43804,
    "stok": true
   },
   {
    "lens": "laowa-4mm-f2-8-balikgozu",
    "satici": "Fotografium",
-   "p": 18276,
+   "p": 18273,
    "stok": false
   },
   {
    "lens": "laowa-65mm-f2-8-2x-makro",
    "satici": "Fotografium",
-   "p": 30025,
+   "p": 30020,
    "stok": false
   },
   {
    "lens": "meike-6-11mm-f3-5-balikgozu-mf",
    "satici": "Klasfoto",
-   "p": 17892,
+   "p": 18172,
    "stok": true
   },
   {
    "lens": "meike-12mm-f2-8-mf",
    "satici": "Klasfoto",
-   "p": 14058,
+   "p": 14278,
    "stok": true
   },
   {
    "lens": "meike-28mm-f2-8-mf",
    "satici": "Klasfoto",
-   "p": 6134,
+   "p": 6230,
    "stok": true
   },
   {
@@ -967,19 +967,19 @@
   {
    "lens": "meike-50mm-f1-7-mf",
    "satici": "Klasfoto",
-   "p": 8434,
+   "p": 8566,
    "stok": false
   },
   {
    "lens": "meike-50mm-f2-mf",
    "satici": "Klasfoto",
-   "p": 6390,
+   "p": 6490,
    "stok": true
   },
   {
    "lens": "meike-85mm-f2-8-makro-mf",
    "satici": "Klasfoto",
-   "p": 17380,
+   "p": 17652,
    "stok": true
   },
   {
@@ -1051,13 +1051,13 @@
   {
    "lens": "tokina-sz-300mm-f7-1-aynali-mf",
    "satici": "Fotografium",
-   "p": 22976,
+   "p": 22972,
    "stok": true
   },
   {
    "lens": "tokina-szx-400mm-f8-aynali-mf",
    "satici": "Fotografium",
-   "p": 19060,
+   "p": 19056,
    "stok": false
   },
   {
