@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-30T23:32:14.014Z",
+ "calisma": "2026-12-31T00:31:55.025Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -1023,6 +1023,54 @@
    "satici": "Klasfoto",
    "p": 17500,
    "stok": true
+  },
+  {
+   "lens": "astrhori-50mm-f2",
+   "satici": "Klasfoto",
+   "p": 6000,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-50mm-f2",
+   "satici": "Fotografium",
+   "p": 7000,
+   "stok": true
+  },
+  {
+   "lens": "astrhori-50mm-f1-4-tilt",
+   "satici": "Fotografium",
+   "p": 16500,
+   "stok": false
+  },
+  {
+   "lens": "astrhori-85mm-f2-8-tilt-makro",
+   "satici": "Klasfoto",
+   "p": 19500,
+   "stok": true
+  },
+  {
+   "lens": "tokina-sz-300mm-f7-1-aynali-mf",
+   "satici": "Fotografium",
+   "p": 22976,
+   "stok": true
+  },
+  {
+   "lens": "tokina-szx-400mm-f8-aynali-mf",
+   "satici": "Fotografium",
+   "p": 19060,
+   "stok": false
+  },
+  {
+   "lens": "tokina-szx-400mm-f8-aynali-mf",
+   "satici": "Nova Fotoğraf",
+   "p": 21027,
+   "stok": true
+  },
+  {
+   "lens": "tokina-szx-400mm-f8-aynali-mf",
+   "satici": "Fotokolik",
+   "p": 18293,
+   "stok": false
   }
  ]
 }
