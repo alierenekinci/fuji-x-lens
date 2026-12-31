@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-31T00:31:55.025Z",
+ "calisma": "2026-12-31T14:21:55.599Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -60,7 +60,7 @@
   {
    "lens": "samyang-af-75mm-f1-8",
    "satici": "Nova Fotoğraf",
-   "p": 29818,
+   "p": 30108,
    "stok": false
   },
   {
@@ -84,13 +84,13 @@
   {
    "lens": "sirui-sniper-23-33-56mm-f1-2-set",
    "satici": "Tripodfoto",
-   "p": 52408,
+   "p": 52399,
    "stok": true
   },
   {
    "lens": "sirui-sniper-16mm-f1-2",
    "satici": "Tripodfoto",
-   "p": 20319,
+   "p": 20316,
    "stok": true
   },
   {
@@ -369,13 +369,13 @@
   {
    "lens": "sirui-aurora-85mm-f1-4",
    "satici": "Nova Fotoğraf",
-   "p": 33938,
+   "p": 34268,
    "stok": true
   },
   {
    "lens": "ttartisan-af-35mm-f1-8-ii",
    "satici": "Nova Fotoğraf",
-   "p": 9270,
+   "p": 9360,
    "stok": true
   },
   {
@@ -405,13 +405,13 @@
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nova Fotoğraf",
-   "p": 32722,
+   "p": 33040,
    "stok": true
   },
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nova Fotoğraf",
-   "p": 36870,
+   "p": 37228,
    "stok": true
   },
   {
@@ -423,19 +423,19 @@
   {
    "lens": "tokina-atx-m-23mm-f1-4",
    "satici": "Nartaş",
-   "p": 26717,
+   "p": 26725,
    "stok": true
   },
   {
    "lens": "tokina-atx-m-33mm-f1-4",
    "satici": "Nartaş",
-   "p": 23742,
+   "p": 23750,
    "stok": true
   },
   {
    "lens": "tokina-atx-m-56mm-f1-4",
    "satici": "Nartaş",
-   "p": 23012,
+   "p": 23019,
    "stok": true
   },
   {
@@ -715,7 +715,7 @@
   {
    "lens": "samyang-8mm-f2-8-ii-balikgozu-mf",
    "satici": "Nova Fotoğraf",
-   "p": 21944,
+   "p": 22157,
    "stok": true
   },
   {
@@ -829,7 +829,7 @@
   {
    "lens": "ttartisan-40mm-f2-8-makro-mf",
    "satici": "Nova Fotoğraf",
-   "p": 8652,
+   "p": 8736,
    "stok": true
   },
   {
@@ -1063,7 +1063,7 @@
   {
    "lens": "tokina-szx-400mm-f8-aynali-mf",
    "satici": "Nova Fotoğraf",
-   "p": 21027,
+   "p": 21231,
    "stok": true
   },
   {
