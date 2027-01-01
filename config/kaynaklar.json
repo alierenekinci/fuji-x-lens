@@ -1129,5 +1129,29 @@
   "satici": "Fotokolik",
   "url": "https://www.fotokolik.com/tokina-szx-super-tele-400mm-f8-reflex-mf-fujifilm-x-mount",
   "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-56mm-f1-2-i",
+  "satici": "Fujifilm Shop",
+  "url": "https://www.fujifilmshop.com/katalog/urun/xf_56mm_f1,2_r",
+  "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-56mm-f1-2-apd",
+  "satici": "Fujifilm Shop",
+  "url": "https://www.fujifilmshop.com/katalog/urun/xf_56mm_f1,2_r_apd",
+  "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-56mm-f1-2-apd",
+  "satici": "Ak Elektronik",
+  "url": "https://www.akelektronik.com/urun/fujifilm-xf-56mm-apd-f-1-2",
+  "yetkili": false
+ },
+ {
+  "lens": "fujifilm-xf-23mm-f1-4-i",
+  "satici": "Fujifilm Shop",
+  "url": "https://www.fujifilmshop.com/katalog/urun/xf_23mm_f1,4_r",
+  "yetkili": false
  }
 ]
