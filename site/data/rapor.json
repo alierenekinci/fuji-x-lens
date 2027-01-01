@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-31T22:37:56.278Z",
+ "calisma": "2027-01-01T00:25:44.980Z",
  "satirlar": [
   {
    "lens": "viltrox-56mm-f1-4",
@@ -985,8 +985,7 @@
   {
    "lens": "nisi-15mm-f4-sunstar",
    "satici": "NiSi Optics Turkey",
-   "p": 37527,
-   "stok": true
+   "hata": "fiyat bulunamadı"
   },
   {
    "lens": "astrhori-10mm-f8-ii",
@@ -1070,6 +1069,30 @@
    "lens": "tokina-szx-400mm-f8-aynali-mf",
    "satici": "Fotokolik",
    "p": 18293,
+   "stok": false
+  },
+  {
+   "lens": "fujifilm-xf-56mm-f1-2-i",
+   "satici": "Fujifilm Shop",
+   "p": 32799,
+   "stok": false
+  },
+  {
+   "lens": "fujifilm-xf-56mm-f1-2-apd",
+   "satici": "Fujifilm Shop",
+   "p": 39999,
+   "stok": false
+  },
+  {
+   "lens": "fujifilm-xf-56mm-f1-2-apd",
+   "satici": "Ak Elektronik",
+   "p": 31075,
+   "stok": true
+  },
+  {
+   "lens": "fujifilm-xf-23mm-f1-4-i",
+   "satici": "Fujifilm Shop",
+   "p": 18999,
    "stok": false
   }
  ]
